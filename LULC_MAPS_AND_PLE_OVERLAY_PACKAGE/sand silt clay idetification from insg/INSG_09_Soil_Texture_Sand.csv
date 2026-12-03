@@ -1,0 +1,1072 @@
+Location_Type,Gat_Number,Sample_ID,Longitude,Latitude,UTM_Easting_m,UTM_Northing_m,Depth_Interval,Depth_Horizon,Sand_pct,Sand_Uncertainty_pct,Unit,Data_Source
+Cadastral_Gat_Centroid,Gat 1,None,74.511604,18.146365,448339.41,2006447.52,0-15 cm,Topsoil,31.52,4.41,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 1,None,74.511604,18.146365,448339.41,2006447.52,15-30 cm,Subsurface,29.94,4.19,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 1,None,74.511604,18.146365,448339.41,2006447.52,30-60 cm,Subsoil,28.75,4.03,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 2,None,74.509054,18.147856,448070.1,2006613.13,0-15 cm,Topsoil,31.03,4.34,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 2,None,74.509054,18.147856,448070.1,2006613.13,15-30 cm,Subsurface,29.45,4.12,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 2,None,74.509054,18.147856,448070.1,2006613.13,30-60 cm,Subsoil,28.26,3.96,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 4,None,74.510523,18.14112,448223.53,2005867.43,0-15 cm,Topsoil,31.27,4.38,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 4,None,74.510523,18.14112,448223.53,2005867.43,15-30 cm,Subsurface,29.64,4.15,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 4,None,74.510523,18.14112,448223.53,2005867.43,30-60 cm,Subsoil,28.41,3.98,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 5,None,74.510622,18.141706,448234.23,2005932.26,0-15 cm,Topsoil,31.23,4.37,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 5,None,74.510622,18.141706,448234.23,2005932.26,15-30 cm,Subsurface,29.6,4.14,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 5,None,74.510622,18.141706,448234.23,2005932.26,30-60 cm,Subsoil,28.38,3.97,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 6,None,74.509981,18.14244,448166.64,2006013.73,0-15 cm,Topsoil,31.13,4.36,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 6,None,74.509981,18.14244,448166.64,2006013.73,15-30 cm,Subsurface,29.5,4.13,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 6,None,74.509981,18.14244,448166.64,2006013.73,30-60 cm,Subsoil,28.27,3.96,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 7,None,74.509249,18.142926,448089.32,2006067.71,0-15 cm,Topsoil,30.99,4.34,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 7,None,74.509249,18.142926,448089.32,2006067.71,15-30 cm,Subsurface,29.36,4.11,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 7,None,74.509249,18.142926,448089.32,2006067.71,30-60 cm,Subsoil,28.14,3.94,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 8,None,74.508101,18.143499,447968.09,2006131.41,0-15 cm,Topsoil,31.03,4.34,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 8,None,74.508101,18.143499,447968.09,2006131.41,15-30 cm,Subsurface,29.4,4.12,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 8,None,74.508101,18.143499,447968.09,2006131.41,30-60 cm,Subsoil,28.18,3.95,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 9,None,74.50815,18.143404,447973.19,2006120.88,0-15 cm,Topsoil,30.98,4.34,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 9,None,74.50815,18.143404,447973.19,2006120.88,15-30 cm,Subsurface,29.35,4.11,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 9,None,74.50815,18.143404,447973.19,2006120.88,30-60 cm,Subsoil,28.13,3.94,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 10,None,74.504071,18.146092,447542.55,2006419.45,0-15 cm,Topsoil,31.47,4.41,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 10,None,74.504071,18.146092,447542.55,2006419.45,15-30 cm,Subsurface,29.87,4.18,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 10,None,74.504071,18.146092,447542.55,2006419.45,30-60 cm,Subsoil,28.67,4.01,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 11,None,74.506175,18.146724,447765.32,2006488.79,0-15 cm,Topsoil,31.33,4.39,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 11,None,74.506175,18.146724,447765.32,2006488.79,15-30 cm,Subsurface,29.73,4.16,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 11,None,74.506175,18.146724,447765.32,2006488.79,30-60 cm,Subsoil,28.53,3.99,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 13,None,74.504685,18.145687,447607.32,2006374.47,0-15 cm,Topsoil,31.42,4.4,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 13,None,74.504685,18.145687,447607.32,2006374.47,15-30 cm,Subsurface,29.81,4.17,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 13,None,74.504685,18.145687,447607.32,2006374.47,30-60 cm,Subsoil,28.61,4.01,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 14,None,74.504368,18.14671,447574.12,2006487.73,0-15 cm,Topsoil,31.49,4.41,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 14,None,74.504368,18.14671,447574.12,2006487.73,15-30 cm,Subsurface,29.89,4.18,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 14,None,74.504368,18.14671,447574.12,2006487.73,30-60 cm,Subsoil,28.69,4.02,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 15,None,74.503339,18.146354,447465.19,2006448.64,0-15 cm,Topsoil,31.57,4.42,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 15,None,74.503339,18.146354,447465.19,2006448.64,15-30 cm,Subsurface,29.97,4.2,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 15,None,74.503339,18.146354,447465.19,2006448.64,30-60 cm,Subsoil,28.78,4.03,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 16,None,74.502386,18.146394,447364.36,2006453.36,0-15 cm,Topsoil,31.7,4.44,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 16,None,74.502386,18.146394,447364.36,2006453.36,15-30 cm,Subsurface,30.11,4.22,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 16,None,74.502386,18.146394,447364.36,2006453.36,30-60 cm,Subsoil,28.91,4.05,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 17,None,74.501028,18.148228,447221.3,2006656.58,0-15 cm,Topsoil,31.41,4.4,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 17,None,74.501028,18.148228,447221.3,2006656.58,15-30 cm,Subsurface,29.82,4.17,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 17,None,74.501028,18.148228,447221.3,2006656.58,30-60 cm,Subsoil,28.63,4.01,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 18,None,74.500522,18.147259,447167.44,2006549.58,0-15 cm,Topsoil,31.72,4.44,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 18,None,74.500522,18.147259,447167.44,2006549.58,15-30 cm,Subsurface,30.13,4.22,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 18,None,74.500522,18.147259,447167.44,2006549.58,30-60 cm,Subsoil,28.94,4.05,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 19,None,74.503419,18.149162,447474.44,2006759.31,0-15 cm,Topsoil,30.85,4.32,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 19,None,74.503419,18.149162,447474.44,2006759.31,15-30 cm,Subsurface,29.26,4.1,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 19,None,74.503419,18.149162,447474.44,2006759.31,30-60 cm,Subsoil,28.06,3.93,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 20,None,74.50401,18.14971,447537.13,2006819.77,0-15 cm,Topsoil,30.57,4.28,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 20,None,74.50401,18.14971,447537.13,2006819.77,15-30 cm,Subsurface,28.97,4.06,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 20,None,74.50401,18.14971,447537.13,2006819.77,30-60 cm,Subsoil,27.78,3.89,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 21,None,74.504987,18.149339,447640.34,2006778.43,0-15 cm,Topsoil,30.35,4.25,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 21,None,74.504987,18.149339,447640.34,2006778.43,15-30 cm,Subsurface,28.75,4.03,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 21,None,74.504987,18.149339,447640.34,2006778.43,30-60 cm,Subsoil,27.54,3.86,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 22,None,74.506575,18.149241,447808.28,2006767.1,0-15 cm,Topsoil,30.24,4.23,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 22,None,74.506575,18.149241,447808.28,2006767.1,15-30 cm,Subsurface,28.63,4.01,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 22,None,74.506575,18.149241,447808.28,2006767.1,30-60 cm,Subsoil,27.42,3.84,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 23,None,74.503278,18.151802,447460.37,2007051.42,0-15 cm,Topsoil,30.17,4.22,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 23,None,74.503278,18.151802,447460.37,2007051.42,15-30 cm,Subsurface,28.57,4.0,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 23,None,74.503278,18.151802,447460.37,2007051.42,30-60 cm,Subsoil,27.37,3.83,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 23,None,74.506777,18.151129,447830.3,2006975.9,0-15 cm,Topsoil,29.91,4.19,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 23,None,74.506777,18.151129,447830.3,2006975.9,15-30 cm,Subsurface,28.3,3.96,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 23,None,74.506777,18.151129,447830.3,2006975.9,30-60 cm,Subsoil,27.09,3.79,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 24,None,74.506864,18.153676,447840.17,2007257.74,0-15 cm,Topsoil,29.67,4.15,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 24,None,74.506864,18.153676,447840.17,2007257.74,15-30 cm,Subsurface,28.04,3.93,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 24,None,74.506864,18.153676,447840.17,2007257.74,30-60 cm,Subsoil,26.82,3.75,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 25,None,74.503516,18.153177,447485.89,2007203.53,0-15 cm,Topsoil,29.99,4.2,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 25,None,74.503516,18.153177,447485.89,2007203.53,15-30 cm,Subsurface,28.37,3.97,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 25,None,74.503516,18.153177,447485.89,2007203.53,30-60 cm,Subsoil,27.15,3.8,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 26,None,74.503843,18.153822,447520.75,2007274.74,0-15 cm,Topsoil,29.77,4.17,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 26,None,74.503843,18.153822,447520.75,2007274.74,15-30 cm,Subsurface,28.12,3.94,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 26,None,74.503843,18.153822,447520.75,2007274.74,30-60 cm,Subsoil,26.88,3.76,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 28,None,74.503809,18.154894,447517.44,2007393.35,0-15 cm,Topsoil,29.43,4.12,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 28,None,74.503809,18.154894,447517.44,2007393.35,15-30 cm,Subsurface,27.73,3.88,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 28,None,74.503809,18.154894,447517.44,2007393.35,30-60 cm,Subsoil,26.45,3.7,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 29,None,74.506426,18.156798,447794.84,2007603.25,0-15 cm,Topsoil,29.85,4.18,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 29,None,74.506426,18.156798,447794.84,2007603.25,15-30 cm,Subsurface,28.15,3.94,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 29,None,74.506426,18.156798,447794.84,2007603.25,30-60 cm,Subsoil,26.87,3.76,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 30,None,74.506184,18.159752,447770.11,2007930.16,0-15 cm,Topsoil,30.26,4.24,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 30,None,74.506184,18.159752,447770.11,2007930.16,15-30 cm,Subsurface,28.57,4.0,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 30,None,74.506184,18.159752,447770.11,2007930.16,30-60 cm,Subsoil,27.3,3.82,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 31,None,74.505159,18.163432,447662.75,2008337.65,0-15 cm,Topsoil,30.13,4.22,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 31,None,74.505159,18.163432,447662.75,2008337.65,15-30 cm,Subsurface,28.45,3.98,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 31,None,74.505159,18.163432,447662.75,2008337.65,30-60 cm,Subsoil,27.18,3.81,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 32,None,74.502396,18.162847,447370.35,2008273.65,0-15 cm,Topsoil,29.73,4.16,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 32,None,74.502396,18.162847,447370.35,2008273.65,15-30 cm,Subsurface,28.03,3.92,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 32,None,74.502396,18.162847,447370.35,2008273.65,30-60 cm,Subsoil,26.76,3.75,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 33,None,74.50017,18.162212,447134.71,2008204.1,0-15 cm,Topsoil,29.17,4.08,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 33,None,74.50017,18.162212,447134.71,2008204.1,15-30 cm,Subsurface,27.46,3.84,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 33,None,74.50017,18.162212,447134.71,2008204.1,30-60 cm,Subsoil,26.17,3.66,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 34,None,74.498714,18.162184,446980.76,2008201.41,0-15 cm,Topsoil,28.84,4.04,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 34,None,74.498714,18.162184,446980.76,2008201.41,15-30 cm,Subsurface,27.11,3.8,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 34,None,74.498714,18.162184,446980.76,2008201.41,30-60 cm,Subsoil,25.82,3.61,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 35,None,74.499742,18.155761,447087.51,2007490.41,0-15 cm,Topsoil,29.12,4.08,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 35,None,74.499742,18.155761,447087.51,2007490.41,15-30 cm,Subsurface,27.39,3.83,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 35,None,74.499742,18.155761,447087.51,2007490.41,30-60 cm,Subsoil,26.1,3.65,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 37,None,74.496575,18.150677,446751.04,2006928.87,0-15 cm,Topsoil,30.04,4.21,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 37,None,74.496575,18.150677,446751.04,2006928.87,15-30 cm,Subsurface,28.44,3.98,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 37,None,74.496575,18.150677,446751.04,2006928.87,30-60 cm,Subsoil,27.24,3.81,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 38,None,74.49688,18.151557,446783.55,2007026.12,0-15 cm,Topsoil,29.96,4.19,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 38,None,74.49688,18.151557,446783.55,2007026.12,15-30 cm,Subsurface,28.36,3.97,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 38,None,74.49688,18.151557,446783.55,2007026.12,30-60 cm,Subsoil,27.16,3.8,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 40,None,74.495147,18.163858,446603.95,2008387.62,0-15 cm,Topsoil,28.7,4.02,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 40,None,74.495147,18.163858,446603.95,2008387.62,15-30 cm,Subsurface,26.98,3.78,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 40,None,74.495147,18.163858,446603.95,2008387.62,30-60 cm,Subsoil,25.69,3.6,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 41,None,74.496529,18.16461,446750.32,2008470.49,0-15 cm,Topsoil,28.73,4.02,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 41,None,74.496529,18.16461,446750.32,2008470.49,15-30 cm,Subsurface,27.0,3.78,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 41,None,74.496529,18.16461,446750.32,2008470.49,30-60 cm,Subsoil,25.71,3.6,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 42,None,74.495171,18.165376,446606.93,2008555.59,0-15 cm,Topsoil,28.68,4.02,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 42,None,74.495171,18.165376,446606.93,2008555.59,15-30 cm,Subsurface,26.96,3.77,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 42,None,74.495171,18.165376,446606.93,2008555.59,30-60 cm,Subsoil,25.66,3.59,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 43,None,74.497433,18.16702,446846.65,2008736.78,0-15 cm,Topsoil,28.95,4.05,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 43,None,74.497433,18.16702,446846.65,2008736.78,15-30 cm,Subsurface,27.23,3.81,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 43,None,74.497433,18.16702,446846.65,2008736.78,30-60 cm,Subsoil,25.95,3.63,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 44,None,74.49817,18.164644,446923.89,2008473.71,0-15 cm,Topsoil,29.05,4.07,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 44,None,74.49817,18.164644,446923.89,2008473.71,15-30 cm,Subsurface,27.33,3.83,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 44,None,74.49817,18.164644,446923.89,2008473.71,30-60 cm,Subsoil,26.05,3.65,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 45,None,74.498782,18.16464,446988.63,2008473.07,0-15 cm,Topsoil,29.05,4.07,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 45,None,74.498782,18.16464,446988.63,2008473.07,15-30 cm,Subsurface,27.34,3.83,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 45,None,74.498782,18.16464,446988.63,2008473.07,30-60 cm,Subsoil,26.05,3.65,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 46,None,74.500278,18.164622,447146.93,2008470.69,0-15 cm,Topsoil,29.06,4.07,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 46,None,74.500278,18.164622,447146.93,2008470.69,15-30 cm,Subsurface,27.34,3.83,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 46,None,74.500278,18.164622,447146.93,2008470.69,30-60 cm,Subsoil,26.06,3.65,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 47,None,74.500966,18.166841,447220.31,2008715.98,0-15 cm,Topsoil,29.45,4.12,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 47,None,74.500966,18.166841,447220.31,2008715.98,15-30 cm,Subsurface,27.77,3.89,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 47,None,74.500966,18.166841,447220.31,2008715.98,30-60 cm,Subsoil,26.51,3.71,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 48,None,74.503512,18.166738,447489.58,2008703.9,0-15 cm,Topsoil,29.46,4.12,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 48,None,74.503512,18.166738,447489.58,2008703.9,15-30 cm,Subsurface,27.78,3.89,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 48,None,74.503512,18.166738,447489.58,2008703.9,30-60 cm,Subsoil,26.53,3.71,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 49,None,74.50597,18.166529,447749.43,2008680.06,0-15 cm,Topsoil,29.48,4.13,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 49,None,74.50597,18.166529,447749.43,2008680.06,15-30 cm,Subsurface,27.8,3.89,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 49,None,74.50597,18.166529,447749.43,2008680.06,30-60 cm,Subsoil,26.54,3.72,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 50,None,74.507982,18.164371,447961.65,2008440.68,0-15 cm,Topsoil,29.58,4.14,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 50,None,74.507982,18.164371,447961.65,2008440.68,15-30 cm,Subsurface,27.9,3.91,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 50,None,74.507982,18.164371,447961.65,2008440.68,30-60 cm,Subsoil,26.64,3.73,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 51,None,74.509984,18.164908,448173.53,2008499.56,0-15 cm,Topsoil,29.58,4.14,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 51,None,74.509984,18.164908,448173.53,2008499.56,15-30 cm,Subsurface,27.9,3.91,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 51,None,74.509984,18.164908,448173.53,2008499.56,30-60 cm,Subsoil,26.64,3.73,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 52,None,74.509462,18.156781,448115.93,2007600.57,0-15 cm,Topsoil,29.77,4.17,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 52,None,74.509462,18.156781,448115.93,2007600.57,15-30 cm,Subsurface,28.05,3.93,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 52,None,74.509462,18.156781,448115.93,2007600.57,30-60 cm,Subsoil,26.77,3.75,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 53,None,74.510287,18.157191,448203.36,2007645.68,0-15 cm,Topsoil,29.78,4.17,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 53,None,74.510287,18.157191,448203.36,2007645.68,15-30 cm,Subsurface,28.06,3.93,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 53,None,74.510287,18.157191,448203.36,2007645.68,30-60 cm,Subsoil,26.78,3.75,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 54,None,74.510783,18.156801,448255.63,2007602.33,0-15 cm,Topsoil,29.69,4.16,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 54,None,74.510783,18.156801,448255.63,2007602.33,15-30 cm,Subsurface,27.97,3.92,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 54,None,74.510783,18.156801,448255.63,2007602.33,30-60 cm,Subsoil,26.69,3.74,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 55,None,74.510866,18.164935,448266.82,2008502.32,0-15 cm,Topsoil,29.55,4.14,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 55,None,74.510866,18.164935,448266.82,2008502.32,15-30 cm,Subsurface,27.87,3.9,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 55,None,74.510866,18.164935,448266.82,2008502.32,30-60 cm,Subsoil,26.61,3.73,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 56,None,74.511457,18.164925,448329.35,2008501.01,0-15 cm,Topsoil,29.5,4.13,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 56,None,74.511457,18.164925,448329.35,2008501.01,15-30 cm,Subsurface,27.82,3.89,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 56,None,74.511457,18.164925,448329.35,2008501.01,30-60 cm,Subsoil,26.56,3.72,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 57,None,74.512924,18.164871,448484.52,2008494.68,0-15 cm,Topsoil,29.31,4.1,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 57,None,74.512924,18.164871,448484.52,2008494.68,15-30 cm,Subsurface,27.63,3.87,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 57,None,74.512924,18.164871,448484.52,2008494.68,30-60 cm,Subsoil,26.37,3.69,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 58,None,74.512562,18.160716,448444.99,2008035.09,0-15 cm,Topsoil,29.69,4.16,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 58,None,74.512562,18.160716,448444.99,2008035.09,15-30 cm,Subsurface,27.99,3.92,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 58,None,74.512562,18.160716,448444.99,2008035.09,30-60 cm,Subsoil,26.72,3.74,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 59,None,74.512092,18.15625,448393.99,2007541.04,0-15 cm,Topsoil,29.64,4.15,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 59,None,74.512092,18.15625,448393.99,2007541.04,15-30 cm,Subsurface,27.94,3.91,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 59,None,74.512092,18.15625,448393.99,2007541.04,30-60 cm,Subsoil,26.66,3.73,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 60,None,74.511879,18.150718,448369.75,2006929.02,0-15 cm,Topsoil,30.12,4.22,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 60,None,74.511879,18.150718,448369.75,2006929.02,15-30 cm,Subsurface,28.52,3.99,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 60,None,74.511879,18.150718,448369.75,2006929.02,30-60 cm,Subsoil,27.33,3.83,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 61,None,74.513407,18.154257,448532.43,2007320.17,0-15 cm,Topsoil,29.81,4.17,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 61,None,74.513407,18.154257,448532.43,2007320.17,15-30 cm,Subsurface,28.18,3.95,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 61,None,74.513407,18.154257,448532.43,2007320.17,30-60 cm,Subsoil,26.97,3.78,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 62,None,74.514231,18.160269,448621.43,2007985.13,0-15 cm,Topsoil,29.63,4.15,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 62,None,74.514231,18.160269,448621.43,2007985.13,15-30 cm,Subsurface,27.93,3.91,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 62,None,74.514231,18.160269,448621.43,2007985.13,30-60 cm,Subsoil,26.65,3.73,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 63,None,74.513436,18.1505,448534.45,2006904.45,0-15 cm,Topsoil,30.18,4.23,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 63,None,74.513436,18.1505,448534.45,2006904.45,15-30 cm,Subsurface,28.59,4.0,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 63,None,74.513436,18.1505,448534.45,2006904.45,30-60 cm,Subsoil,27.4,3.84,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 64,None,74.513791,18.150432,448571.91,2006896.86,0-15 cm,Topsoil,30.17,4.22,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 64,None,74.513791,18.150432,448571.91,2006896.86,15-30 cm,Subsurface,28.59,4.0,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 64,None,74.513791,18.150432,448571.91,2006896.86,30-60 cm,Subsoil,27.4,3.84,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 65,None,74.514745,18.156611,448674.67,2007580.24,0-15 cm,Topsoil,29.66,4.15,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 65,None,74.514745,18.156611,448674.67,2007580.24,15-30 cm,Subsurface,27.96,3.91,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 65,None,74.514745,18.156611,448674.67,2007580.24,30-60 cm,Subsoil,26.69,3.74,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 66,None,74.514997,18.162622,448703.07,2008245.2,0-15 cm,Topsoil,29.62,4.15,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 66,None,74.514997,18.162622,448703.07,2008245.2,15-30 cm,Subsurface,27.93,3.91,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 66,None,74.514997,18.162622,448703.07,2008245.2,30-60 cm,Subsoil,26.67,3.73,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 68,None,74.515475,18.150772,448750.18,2006934.05,0-15 cm,Topsoil,30.16,4.22,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 68,None,74.515475,18.150772,448750.18,2006934.05,15-30 cm,Subsurface,28.57,4.0,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 68,None,74.515475,18.150772,448750.18,2006934.05,30-60 cm,Subsoil,27.38,3.83,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 69,None,74.513702,18.145273,448560.99,2006326.11,0-15 cm,Topsoil,31.34,4.39,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 69,None,74.513702,18.145273,448560.99,2006326.11,15-30 cm,Subsurface,29.75,4.16,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 69,None,74.513702,18.145273,448560.99,2006326.11,30-60 cm,Subsoil,28.55,4.0,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 70,None,74.515714,18.145654,448774.02,2006367.63,0-15 cm,Topsoil,31.41,4.4,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 70,None,74.515714,18.145654,448774.02,2006367.63,15-30 cm,Subsurface,29.82,4.17,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 70,None,74.515714,18.145654,448774.02,2006367.63,30-60 cm,Subsoil,28.63,4.01,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 71,None,74.516675,18.149152,448876.65,2006754.46,0-15 cm,Topsoil,30.74,4.3,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 71,None,74.516675,18.149152,448876.65,2006754.46,15-30 cm,Subsurface,29.16,4.08,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 71,None,74.516675,18.149152,448876.65,2006754.46,30-60 cm,Subsoil,27.99,3.92,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 72,None,74.518696,18.149571,449090.59,2006800.28,0-15 cm,Topsoil,30.88,4.32,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 72,None,74.518696,18.149571,449090.59,2006800.28,15-30 cm,Subsurface,29.3,4.1,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 72,None,74.518696,18.149571,449090.59,2006800.28,30-60 cm,Subsoil,28.11,3.94,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 73,None,74.51744,18.156898,448959.79,2007611.29,0-15 cm,Topsoil,29.52,4.13,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 73,None,74.51744,18.156898,448959.79,2007611.29,15-30 cm,Subsurface,27.81,3.89,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 73,None,74.51744,18.156898,448959.79,2007611.29,30-60 cm,Subsoil,26.52,3.71,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 74,None,74.519139,18.15277,449138.33,2007154.1,0-15 cm,Topsoil,30.0,4.2,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 74,None,74.519139,18.15277,449138.33,2007154.1,15-30 cm,Subsurface,28.42,3.98,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 74,None,74.519139,18.15277,449138.33,2007154.1,30-60 cm,Subsoil,27.24,3.81,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 75,None,74.518541,18.159134,449076.88,2007858.36,0-15 cm,Topsoil,29.21,4.09,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 75,None,74.518541,18.159134,449076.88,2007858.36,15-30 cm,Subsurface,27.49,3.85,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 75,None,74.518541,18.159134,449076.88,2007858.36,30-60 cm,Subsoil,26.21,3.67,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 76,None,74.519524,18.158989,449180.83,2007841.97,0-15 cm,Topsoil,29.23,4.09,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 76,None,74.519524,18.158989,449180.83,2007841.97,15-30 cm,Subsurface,27.51,3.85,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 76,None,74.519524,18.158989,449180.83,2007841.97,30-60 cm,Subsoil,26.23,3.67,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 77,None,74.520398,18.158956,449273.3,2007838.12,0-15 cm,Topsoil,29.25,4.1,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 77,None,74.520398,18.158956,449273.3,2007838.12,15-30 cm,Subsurface,27.54,3.86,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 77,None,74.520398,18.158956,449273.3,2007838.12,30-60 cm,Subsoil,26.25,3.68,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 78,None,74.520361,18.15428,449268.0,2007320.78,0-15 cm,Topsoil,29.76,4.17,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 78,None,74.520361,18.15428,449268.0,2007320.78,15-30 cm,Subsurface,28.14,3.94,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 78,None,74.520361,18.15428,449268.0,2007320.78,30-60 cm,Subsoil,26.93,3.77,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 79,None,74.520769,18.152553,449310.69,2007129.55,0-15 cm,Topsoil,29.88,4.18,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 79,None,74.520769,18.152553,449310.69,2007129.55,15-30 cm,Subsurface,28.29,3.96,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 79,None,74.520769,18.152553,449310.69,2007129.55,30-60 cm,Subsoil,27.11,3.8,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 80,None,74.521318,18.157283,449370.15,2007652.77,0-15 cm,Topsoil,29.58,4.14,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 80,None,74.521318,18.157283,449370.15,2007652.77,15-30 cm,Subsurface,27.86,3.9,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 80,None,74.521318,18.157283,449370.15,2007652.77,30-60 cm,Subsoil,26.57,3.72,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 81,None,74.521678,18.157463,449408.19,2007672.61,0-15 cm,Topsoil,29.57,4.14,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 81,None,74.521678,18.157463,449408.19,2007672.61,15-30 cm,Subsurface,27.85,3.9,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 81,None,74.521678,18.157463,449408.19,2007672.61,30-60 cm,Subsoil,26.56,3.72,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 82,None,74.524979,18.152813,449756.07,2007157.18,0-15 cm,Topsoil,29.97,4.2,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 82,None,74.524979,18.152813,449756.07,2007157.18,15-30 cm,Subsurface,28.38,3.97,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 82,None,74.524979,18.152813,449756.07,2007157.18,30-60 cm,Subsoil,27.18,3.81,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 83,None,74.524271,18.15811,449682.67,2007743.51,0-15 cm,Topsoil,29.61,4.15,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 83,None,74.524271,18.15811,449682.67,2007743.51,15-30 cm,Subsurface,27.9,3.91,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 83,None,74.524271,18.15811,449682.67,2007743.51,30-60 cm,Subsoil,26.62,3.73,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 84,None,74.523915,18.154295,449643.93,2007321.46,0-15 cm,Topsoil,29.88,4.18,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 84,None,74.523915,18.154295,449643.93,2007321.46,15-30 cm,Subsurface,28.26,3.96,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 84,None,74.523915,18.154295,449643.93,2007321.46,30-60 cm,Subsoil,27.05,3.79,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 85,None,74.526174,18.157275,449883.78,2007650.53,0-15 cm,Topsoil,29.73,4.16,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 85,None,74.526174,18.157275,449883.78,2007650.53,15-30 cm,Subsurface,28.04,3.93,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 85,None,74.526174,18.157275,449883.78,2007650.53,30-60 cm,Subsoil,26.77,3.75,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 86,None,74.527227,18.156967,449995.02,2007616.17,0-15 cm,Topsoil,29.76,4.17,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 86,None,74.527227,18.156967,449995.02,2007616.17,15-30 cm,Subsurface,28.08,3.93,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 86,None,74.527227,18.156967,449995.02,2007616.17,30-60 cm,Subsoil,26.81,3.75,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 87,None,74.528113,18.156634,450088.64,2007579.14,0-15 cm,Topsoil,29.81,4.17,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 87,None,74.528113,18.156634,450088.64,2007579.14,15-30 cm,Subsurface,28.13,3.94,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 87,None,74.528113,18.156634,450088.64,2007579.14,30-60 cm,Subsoil,26.87,3.76,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 88,None,74.528944,18.156487,450176.47,2007562.63,0-15 cm,Topsoil,29.82,4.17,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 88,None,74.528944,18.156487,450176.47,2007562.63,15-30 cm,Subsurface,28.14,3.94,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 88,None,74.528944,18.156487,450176.47,2007562.63,30-60 cm,Subsoil,26.88,3.76,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 89,None,74.529465,18.156477,450231.57,2007561.36,0-15 cm,Topsoil,29.82,4.17,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 89,None,74.529465,18.156477,450231.57,2007561.36,15-30 cm,Subsurface,28.13,3.94,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 89,None,74.529465,18.156477,450231.57,2007561.36,30-60 cm,Subsoil,26.87,3.76,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 90,None,74.530971,18.156373,450390.88,2007549.49,0-15 cm,Topsoil,29.83,4.18,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 90,None,74.530971,18.156373,450390.88,2007549.49,15-30 cm,Subsurface,28.14,3.94,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 90,None,74.530971,18.156373,450390.88,2007549.49,30-60 cm,Subsoil,26.88,3.76,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 91,None,74.528412,18.154698,450119.76,2007364.85,0-15 cm,Topsoil,29.86,4.18,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 91,None,74.528412,18.154698,450119.76,2007364.85,15-30 cm,Subsurface,28.21,3.95,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 91,None,74.528412,18.154698,450119.76,2007364.85,30-60 cm,Subsoil,26.98,3.78,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 92,None,74.528512,18.154414,450130.17,2007333.36,0-15 cm,Topsoil,29.82,4.17,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 92,None,74.528512,18.154414,450130.17,2007333.36,15-30 cm,Subsurface,28.19,3.95,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 92,None,74.528512,18.154414,450130.17,2007333.36,30-60 cm,Subsoil,26.96,3.77,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 93,None,74.528513,18.154127,450130.28,2007301.65,0-15 cm,Topsoil,29.75,4.16,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 93,None,74.528513,18.154127,450130.28,2007301.65,15-30 cm,Subsurface,28.13,3.94,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 93,None,74.528513,18.154127,450130.28,2007301.65,30-60 cm,Subsoil,26.91,3.77,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 94,None,74.528584,18.153405,450137.54,2007221.69,0-15 cm,Topsoil,29.76,4.17,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 94,None,74.528584,18.153405,450137.54,2007221.69,15-30 cm,Subsurface,28.15,3.94,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 94,None,74.528584,18.153405,450137.54,2007221.69,30-60 cm,Subsoil,26.95,3.77,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 95,None,74.527006,18.150971,449969.91,2006952.86,0-15 cm,Topsoil,30.52,4.27,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 95,None,74.527006,18.150971,449969.91,2006952.86,15-30 cm,Subsurface,28.92,4.05,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 95,None,74.527006,18.150971,449969.91,2006952.86,30-60 cm,Subsoil,27.72,3.88,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 96,None,74.526495,18.149759,449915.55,2006818.87,0-15 cm,Topsoil,31.27,4.38,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 96,None,74.526495,18.149759,449915.55,2006818.87,15-30 cm,Subsurface,29.69,4.16,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 96,None,74.526495,18.149759,449915.55,2006818.87,30-60 cm,Subsoil,28.5,3.99,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 97,None,74.528629,18.14939,450141.18,2006777.54,0-15 cm,Topsoil,31.33,4.39,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 97,None,74.528629,18.14939,450141.18,2006777.54,15-30 cm,Subsurface,29.77,4.17,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 97,None,74.528629,18.14939,450141.18,2006777.54,30-60 cm,Subsoil,28.6,4.0,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 98,None,74.530519,18.1487,450340.9,2006700.62,0-15 cm,Topsoil,31.35,4.39,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 98,None,74.530519,18.1487,450340.9,2006700.62,15-30 cm,Subsurface,29.77,4.17,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 98,None,74.530519,18.1487,450340.9,2006700.62,30-60 cm,Subsoil,28.58,4.0,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 99,None,74.525326,18.148304,449791.44,2006658.24,0-15 cm,Topsoil,31.84,4.46,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 99,None,74.525326,18.148304,449791.44,2006658.24,15-30 cm,Subsurface,30.27,4.24,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 99,None,74.525326,18.148304,449791.44,2006658.24,30-60 cm,Subsoil,29.1,4.07,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 100,None,74.526722,18.147662,449938.91,2006586.79,0-15 cm,Topsoil,32.35,4.53,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 100,None,74.526722,18.147662,449938.91,2006586.79,15-30 cm,Subsurface,30.8,4.31,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 100,None,74.526722,18.147662,449938.91,2006586.79,30-60 cm,Subsoil,29.64,4.15,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 101,None,74.521452,18.147027,449381.36,2006517.96,0-15 cm,Topsoil,31.72,4.44,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 101,None,74.521452,18.147027,449381.36,2006517.96,15-30 cm,Subsurface,30.15,4.22,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 101,None,74.521452,18.147027,449381.36,2006517.96,30-60 cm,Subsoil,28.98,4.06,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 102,None,74.519313,18.146696,449155.01,2006482.02,0-15 cm,Topsoil,31.69,4.44,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 102,None,74.519313,18.146696,449155.01,2006482.02,15-30 cm,Subsurface,30.12,4.22,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 102,None,74.519313,18.146696,449155.01,2006482.02,30-60 cm,Subsoil,28.95,4.05,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 102,None,74.517487,18.146271,448961.7,2006435.49,0-15 cm,Topsoil,31.62,4.43,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 102,None,74.517487,18.146271,448961.7,2006435.49,15-30 cm,Subsurface,30.04,4.21,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 102,None,74.517487,18.146271,448961.7,2006435.49,30-60 cm,Subsoil,28.86,4.04,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 104,None,74.521878,18.145324,449425.91,2006329.43,0-15 cm,Topsoil,31.66,4.43,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 104,None,74.521878,18.145324,449425.91,2006329.43,15-30 cm,Subsurface,30.06,4.21,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 104,None,74.521878,18.145324,449425.91,2006329.43,30-60 cm,Subsoil,28.86,4.04,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 105,None,74.521013,18.14563,449334.44,2006363.6,0-15 cm,Topsoil,31.59,4.42,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 105,None,74.521013,18.14563,449334.44,2006363.6,15-30 cm,Subsurface,30.0,4.2,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 105,None,74.521013,18.14563,449334.44,2006363.6,30-60 cm,Subsoil,28.8,4.03,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 106,None,74.526516,18.14676,449916.86,2006487.06,0-15 cm,Topsoil,32.51,4.55,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 106,None,74.526516,18.14676,449916.86,2006487.06,15-30 cm,Subsurface,30.95,4.33,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 106,None,74.526516,18.14676,449916.86,2006487.06,30-60 cm,Subsoil,29.77,4.17,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 107,None,74.526648,18.146261,449930.77,2006431.83,0-15 cm,Topsoil,32.48,4.55,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 107,None,74.526648,18.146261,449930.77,2006431.83,15-30 cm,Subsurface,30.9,4.33,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 107,None,74.526648,18.146261,449930.77,2006431.83,30-60 cm,Subsoil,29.72,4.16,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 108,None,74.527789,18.146038,450051.36,2006406.89,0-15 cm,Topsoil,32.37,4.53,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 108,None,74.527789,18.146038,450051.36,2006406.89,15-30 cm,Subsurface,30.78,4.31,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 108,None,74.527789,18.146038,450051.36,2006406.89,30-60 cm,Subsoil,29.58,4.14,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 109,None,74.529141,18.145647,450194.24,2006363.19,0-15 cm,Topsoil,32.06,4.49,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 109,None,74.529141,18.145647,450194.24,2006363.19,15-30 cm,Subsurface,30.44,4.26,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 109,None,74.529141,18.145647,450194.24,2006363.19,30-60 cm,Subsoil,29.23,4.09,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 110,None,74.531233,18.144961,450415.31,2006286.74,0-15 cm,Topsoil,31.94,4.47,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 110,None,74.531233,18.144961,450415.31,2006286.74,15-30 cm,Subsurface,30.29,4.24,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 110,None,74.531233,18.144961,450415.31,2006286.74,30-60 cm,Subsoil,29.06,4.07,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 111,None,74.52438,18.144583,449690.33,2006246.75,0-15 cm,Topsoil,32.01,4.48,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 111,None,74.52438,18.144583,449690.33,2006246.75,15-30 cm,Subsurface,30.39,4.25,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 111,None,74.52438,18.144583,449690.33,2006246.75,30-60 cm,Subsoil,29.17,4.08,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 112,None,74.53069,18.143681,450357.54,2006145.32,0-15 cm,Topsoil,31.99,4.48,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 112,None,74.53069,18.143681,450357.54,2006145.32,15-30 cm,Subsurface,30.33,4.25,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 112,None,74.53069,18.143681,450357.54,2006145.32,30-60 cm,Subsoil,29.09,4.07,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 113,None,74.524317,18.143439,449683.32,2006120.28,0-15 cm,Topsoil,31.79,4.45,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 113,None,74.524317,18.143439,449683.32,2006120.28,15-30 cm,Subsurface,30.12,4.22,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 113,None,74.524317,18.143439,449683.32,2006120.28,30-60 cm,Subsoil,28.88,4.04,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 114,None,74.521805,18.142691,449417.46,2006038.19,0-15 cm,Topsoil,31.61,4.43,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 114,None,74.521805,18.142691,449417.46,2006038.19,15-30 cm,Subsurface,29.96,4.19,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 114,None,74.521805,18.142691,449417.46,2006038.19,30-60 cm,Subsoil,28.72,4.02,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 115,None,74.526106,18.142386,449872.3,2006003.27,0-15 cm,Topsoil,31.99,4.48,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 115,None,74.526106,18.142386,449872.3,2006003.27,15-30 cm,Subsurface,30.33,4.25,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 115,None,74.526106,18.142386,449872.3,2006003.27,30-60 cm,Subsoil,29.08,4.07,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 116,None,74.527024,18.141938,449969.29,2005953.41,0-15 cm,Topsoil,32.05,4.49,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 116,None,74.527024,18.141938,449969.29,2005953.41,15-30 cm,Subsurface,30.38,4.25,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 116,None,74.527024,18.141938,449969.29,2005953.41,30-60 cm,Subsoil,29.13,4.08,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 117,None,74.525288,18.14123,449785.44,2005875.59,0-15 cm,Topsoil,31.99,4.48,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 117,None,74.525288,18.14123,449785.44,2005875.59,15-30 cm,Subsurface,30.32,4.24,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 117,None,74.525288,18.14123,449785.44,2005875.59,30-60 cm,Subsoil,29.07,4.07,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 118,None,74.528346,18.141328,450108.92,2005885.58,0-15 cm,Topsoil,32.14,4.5,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 118,None,74.528346,18.141328,450108.92,2005885.58,15-30 cm,Subsurface,30.48,4.27,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 118,None,74.528346,18.141328,450108.92,2005885.58,30-60 cm,Subsoil,29.24,4.09,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 119,None,74.531486,18.14224,450441.35,2005985.59,0-15 cm,Topsoil,32.02,4.48,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 119,None,74.531486,18.14224,450441.35,2005985.59,15-30 cm,Subsurface,30.36,4.25,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 119,None,74.531486,18.14224,450441.35,2005985.59,30-60 cm,Subsoil,29.11,4.08,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 120,None,74.531693,18.140993,450462.9,2005847.63,0-15 cm,Topsoil,32.08,4.49,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 120,None,74.531693,18.140993,450462.9,2005847.63,15-30 cm,Subsurface,30.42,4.26,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 120,None,74.531693,18.140993,450462.9,2005847.63,30-60 cm,Subsoil,29.17,4.08,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 121,None,74.531925,18.140149,450487.24,2005754.2,0-15 cm,Topsoil,32.07,4.49,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 121,None,74.531925,18.140149,450487.24,2005754.2,15-30 cm,Subsurface,30.4,4.26,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 121,None,74.531925,18.140149,450487.24,2005754.2,30-60 cm,Subsoil,29.15,4.08,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 122,None,74.531663,18.139174,450459.23,2005646.37,0-15 cm,Topsoil,32.16,4.5,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 122,None,74.531663,18.139174,450459.23,2005646.37,15-30 cm,Subsurface,30.5,4.27,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 122,None,74.531663,18.139174,450459.23,2005646.37,30-60 cm,Subsoil,29.25,4.1,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 123,None,74.531836,18.137622,450477.09,2005474.61,0-15 cm,Topsoil,32.27,4.52,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 123,None,74.531836,18.137622,450477.09,2005474.61,15-30 cm,Subsurface,30.61,4.29,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 123,None,74.531836,18.137622,450477.09,2005474.61,30-60 cm,Subsoil,29.37,4.11,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 124,None,74.533774,18.135739,450681.54,2005265.71,0-15 cm,Topsoil,32.25,4.52,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 124,None,74.533774,18.135739,450681.54,2005265.71,15-30 cm,Subsurface,30.57,4.28,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 124,None,74.533774,18.135739,450681.54,2005265.71,30-60 cm,Subsoil,29.32,4.1,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 125,None,74.529844,18.135617,450265.77,2005253.28,0-15 cm,Topsoil,32.31,4.52,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 125,None,74.529844,18.135617,450265.77,2005253.28,15-30 cm,Subsurface,30.64,4.29,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 125,None,74.529844,18.135617,450265.77,2005253.28,30-60 cm,Subsoil,29.39,4.11,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 126,None,74.527369,18.136121,450004.14,2005309.78,0-15 cm,Topsoil,32.25,4.52,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 126,None,74.527369,18.136121,450004.14,2005309.78,15-30 cm,Subsurface,30.58,4.28,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 126,None,74.527369,18.136121,450004.14,2005309.78,30-60 cm,Subsoil,29.33,4.11,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 127,None,74.52751,18.137633,450019.44,2005477.0,0-15 cm,Topsoil,32.15,4.5,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 127,None,74.52751,18.137633,450019.44,2005477.0,15-30 cm,Subsurface,30.49,4.27,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 127,None,74.52751,18.137633,450019.44,2005477.0,30-60 cm,Subsoil,29.24,4.09,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 128,None,74.52789,18.139841,450060.29,2005721.15,0-15 cm,Topsoil,32.15,4.5,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 128,None,74.52789,18.139841,450060.29,2005721.15,15-30 cm,Subsurface,30.48,4.27,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 128,None,74.52789,18.139841,450060.29,2005721.15,30-60 cm,Subsoil,29.23,4.09,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 129,None,74.524765,18.139439,449729.63,2005677.57,0-15 cm,Topsoil,32.04,4.49,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 129,None,74.524765,18.139439,449729.63,2005677.57,15-30 cm,Subsurface,30.37,4.25,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 129,None,74.524765,18.139439,449729.63,2005677.57,30-60 cm,Subsoil,29.12,4.08,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 130,None,74.525859,18.13735,449844.71,2005446.18,0-15 cm,Topsoil,32.21,4.51,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 130,None,74.525859,18.13735,449844.71,2005446.18,15-30 cm,Subsurface,30.54,4.28,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 130,None,74.525859,18.13735,449844.71,2005446.18,30-60 cm,Subsoil,29.3,4.1,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 131,None,74.525055,18.136823,449759.56,2005387.99,0-15 cm,Topsoil,32.22,4.51,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 131,None,74.525055,18.136823,449759.56,2005387.99,15-30 cm,Subsurface,30.56,4.28,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 131,None,74.525055,18.136823,449759.56,2005387.99,30-60 cm,Subsoil,29.31,4.1,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 132,None,74.524431,18.135891,449693.28,2005285.1,0-15 cm,Topsoil,32.3,4.52,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 132,None,74.524431,18.135891,449693.28,2005285.1,15-30 cm,Subsurface,30.64,4.29,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 132,None,74.524431,18.135891,449693.28,2005285.1,30-60 cm,Subsoil,29.39,4.11,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 133,None,74.523804,18.136755,449627.19,2005380.87,0-15 cm,Topsoil,32.25,4.52,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 133,None,74.523804,18.136755,449627.19,2005380.87,15-30 cm,Subsurface,30.59,4.28,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 133,None,74.523804,18.136755,449627.19,2005380.87,30-60 cm,Subsoil,29.35,4.11,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 134,None,74.521872,18.135978,449422.58,2005295.39,0-15 cm,Topsoil,32.67,4.57,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 134,None,74.521872,18.135978,449422.58,2005295.39,15-30 cm,Subsurface,31.04,4.35,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 134,None,74.521872,18.135978,449422.58,2005295.39,30-60 cm,Subsoil,29.82,4.17,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 135,None,74.52188,18.136449,449423.6,2005347.54,0-15 cm,Topsoil,32.64,4.57,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 135,None,74.52188,18.136449,449423.6,2005347.54,15-30 cm,Subsurface,31.01,4.34,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 135,None,74.52188,18.136449,449423.6,2005347.54,30-60 cm,Subsoil,29.79,4.17,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 136,None,74.52087,18.136493,449316.71,2005352.68,0-15 cm,Topsoil,32.64,4.57,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 136,None,74.52087,18.136493,449316.71,2005352.68,15-30 cm,Subsurface,31.02,4.34,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 136,None,74.52087,18.136493,449316.71,2005352.68,30-60 cm,Subsoil,29.79,4.17,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 137,None,74.518901,18.136225,449108.4,2005323.59,0-15 cm,Topsoil,32.67,4.57,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 137,None,74.518901,18.136225,449108.4,2005323.59,15-30 cm,Subsurface,31.05,4.35,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 137,None,74.518901,18.136225,449108.4,2005323.59,30-60 cm,Subsoil,29.83,4.18,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 138,None,74.519636,18.136836,449186.29,2005390.94,0-15 cm,Topsoil,32.63,4.57,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 138,None,74.519636,18.136836,449186.29,2005390.94,15-30 cm,Subsurface,31.0,4.34,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 138,None,74.519636,18.136836,449186.29,2005390.94,30-60 cm,Subsoil,29.78,4.17,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 139,None,74.518503,18.137729,449066.72,2005490.05,0-15 cm,Topsoil,32.6,4.56,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 139,None,74.518503,18.137729,449066.72,2005490.05,15-30 cm,Subsurface,30.98,4.34,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 139,None,74.518503,18.137729,449066.72,2005490.05,30-60 cm,Subsoil,29.76,4.17,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 140,None,74.518931,18.137798,449112.02,2005497.55,0-15 cm,Topsoil,32.59,4.56,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 140,None,74.518931,18.137798,449112.02,2005497.55,15-30 cm,Subsurface,30.96,4.33,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 140,None,74.518931,18.137798,449112.02,2005497.55,30-60 cm,Subsoil,29.74,4.16,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 141,None,74.520806,18.137526,449310.3,2005466.93,0-15 cm,Topsoil,32.59,4.56,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 141,None,74.520806,18.137526,449310.3,2005466.93,15-30 cm,Subsurface,30.96,4.33,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 141,None,74.520806,18.137526,449310.3,2005466.93,30-60 cm,Subsoil,29.74,4.16,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 142,None,74.522776,18.138488,449518.89,2005572.83,0-15 cm,Topsoil,32.17,4.5,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 142,None,74.522776,18.138488,449518.89,2005572.83,15-30 cm,Subsurface,30.52,4.27,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 142,None,74.522776,18.138488,449518.89,2005572.83,30-60 cm,Subsoil,29.27,4.1,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 142,None,74.520331,18.138256,449260.24,2005547.91,0-15 cm,Topsoil,32.55,4.56,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 142,None,74.520331,18.138256,449260.24,2005547.91,15-30 cm,Subsurface,30.92,4.33,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 142,None,74.520331,18.138256,449260.24,2005547.91,30-60 cm,Subsoil,29.69,4.16,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 143,None,74.522408,18.13938,449480.25,2005671.7,0-15 cm,Topsoil,32.13,4.5,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 143,None,74.522408,18.13938,449480.25,2005671.7,15-30 cm,Subsurface,30.47,4.27,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 143,None,74.522408,18.13938,449480.25,2005671.7,30-60 cm,Subsoil,29.22,4.09,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 144,None,74.522182,18.14021,449456.56,2005763.55,0-15 cm,Topsoil,32.08,4.49,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 144,None,74.522182,18.14021,449456.56,2005763.55,15-30 cm,Subsurface,30.42,4.26,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 144,None,74.522182,18.14021,449456.56,2005763.55,30-60 cm,Subsoil,29.17,4.08,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 145,None,74.520571,18.139462,449285.96,2005681.26,0-15 cm,Topsoil,32.35,4.53,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 145,None,74.520571,18.139462,449285.96,2005681.26,15-30 cm,Subsurface,30.72,4.3,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 145,None,74.520571,18.139462,449285.96,2005681.26,30-60 cm,Subsoil,29.5,4.13,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 146,None,74.520237,18.139573,449250.68,2005693.65,0-15 cm,Topsoil,32.3,4.52,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 146,None,74.520237,18.139573,449250.68,2005693.65,15-30 cm,Subsurface,30.66,4.29,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 146,None,74.520237,18.139573,449250.68,2005693.65,30-60 cm,Subsoil,29.44,4.12,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 147,None,74.52017,18.138989,449243.38,2005629.06,0-15 cm,Topsoil,32.47,4.55,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 147,None,74.52017,18.138989,449243.38,2005629.06,15-30 cm,Subsurface,30.84,4.32,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 147,None,74.52017,18.138989,449243.38,2005629.06,30-60 cm,Subsoil,29.62,4.15,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 148,None,74.519451,18.13894,449167.29,2005623.78,0-15 cm,Topsoil,32.48,4.55,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 148,None,74.519451,18.13894,449167.29,2005623.78,15-30 cm,Subsurface,30.86,4.32,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 148,None,74.519451,18.13894,449167.29,2005623.78,30-60 cm,Subsoil,29.64,4.15,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 149,None,74.518526,18.139497,449069.69,2005685.69,0-15 cm,Topsoil,32.36,4.53,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 149,None,74.518526,18.139497,449069.69,2005685.69,15-30 cm,Subsurface,30.73,4.3,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 149,None,74.518526,18.139497,449069.69,2005685.69,30-60 cm,Subsoil,29.52,4.13,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 150,None,74.519223,18.139936,449143.51,2005734.05,0-15 cm,Topsoil,32.24,4.51,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 150,None,74.519223,18.139936,449143.51,2005734.05,15-30 cm,Subsurface,30.61,4.29,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 150,None,74.519223,18.139936,449143.51,2005734.05,30-60 cm,Subsoil,29.38,4.11,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 151,None,74.519827,18.139951,449207.35,2005735.61,0-15 cm,Topsoil,32.19,4.51,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 151,None,74.519827,18.139951,449207.35,2005735.61,15-30 cm,Subsurface,30.56,4.28,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 151,None,74.519827,18.139951,449207.35,2005735.61,30-60 cm,Subsoil,29.33,4.11,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 152,None,74.52202,18.141529,449439.8,2005909.6,0-15 cm,Topsoil,31.83,4.46,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 152,None,74.52202,18.141529,449439.8,2005909.6,15-30 cm,Subsurface,30.18,4.23,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 152,None,74.52202,18.141529,449439.8,2005909.6,30-60 cm,Subsoil,28.93,4.05,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 152,None,74.518962,18.14172,449116.42,2005931.51,0-15 cm,Topsoil,31.81,4.45,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 152,None,74.518962,18.14172,449116.42,2005931.51,15-30 cm,Subsurface,30.18,4.23,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 152,None,74.518962,18.14172,449116.42,2005931.51,30-60 cm,Subsoil,28.95,4.05,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 153,None,74.518757,18.1433,449095.14,2006106.35,0-15 cm,Topsoil,31.47,4.41,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 153,None,74.518757,18.1433,449095.14,2006106.35,15-30 cm,Subsurface,29.83,4.18,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 153,None,74.518757,18.1433,449095.14,2006106.35,30-60 cm,Subsoil,28.6,4.0,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 154,None,74.517604,18.142482,448972.96,2006016.16,0-15 cm,Topsoil,31.53,4.41,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 154,None,74.517604,18.142482,448972.96,2006016.16,15-30 cm,Subsurface,29.89,4.18,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 154,None,74.517604,18.142482,448972.96,2006016.16,30-60 cm,Subsoil,28.66,4.01,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 155,None,74.517421,18.143669,448953.93,2006147.54,0-15 cm,Topsoil,31.39,4.39,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 155,None,74.517421,18.143669,448953.93,2006147.54,15-30 cm,Subsurface,29.76,4.17,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 155,None,74.517421,18.143669,448953.93,2006147.54,30-60 cm,Subsoil,28.53,3.99,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 156,None,74.516204,18.142527,448824.88,2006021.56,0-15 cm,Topsoil,31.47,4.41,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 156,None,74.516204,18.142527,448824.88,2006021.56,15-30 cm,Subsurface,29.83,4.18,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 156,None,74.516204,18.142527,448824.88,2006021.56,30-60 cm,Subsoil,28.6,4.0,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 157,None,74.516711,18.142419,448878.46,2006009.5,0-15 cm,Topsoil,31.48,4.41,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 157,None,74.516711,18.142419,448878.46,2006009.5,15-30 cm,Subsurface,29.84,4.18,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 157,None,74.516711,18.142419,448878.46,2006009.5,30-60 cm,Subsoil,28.61,4.01,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 159,None,74.516293,18.141561,448833.98,2005914.64,0-15 cm,Topsoil,31.64,4.43,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 159,None,74.516293,18.141561,448833.98,2005914.64,15-30 cm,Subsurface,30.0,4.2,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 159,None,74.516293,18.141561,448833.98,2005914.64,30-60 cm,Subsoil,28.77,4.03,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 160,None,74.517261,18.141336,448936.31,2005889.52,0-15 cm,Topsoil,31.75,4.44,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 160,None,74.517261,18.141336,448936.31,2005889.52,15-30 cm,Subsurface,30.11,4.22,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 160,None,74.517261,18.141336,448936.31,2005889.52,30-60 cm,Subsoil,28.89,4.04,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 161,None,74.51737,18.139692,448947.37,2005707.59,0-15 cm,Topsoil,32.23,4.51,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 161,None,74.51737,18.139692,448947.37,2005707.59,15-30 cm,Subsurface,30.61,4.29,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 161,None,74.51737,18.139692,448947.37,2005707.59,30-60 cm,Subsoil,29.4,4.12,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 162,None,74.517724,18.140534,448985.07,2005800.65,0-15 cm,Topsoil,32.03,4.48,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 162,None,74.517724,18.140534,448985.07,2005800.65,15-30 cm,Subsurface,30.41,4.26,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 162,None,74.517724,18.140534,448985.07,2005800.65,30-60 cm,Subsoil,29.19,4.09,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 163,None,74.517718,18.139156,448984.05,2005648.17,0-15 cm,Topsoil,32.38,4.53,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 163,None,74.517718,18.139156,448984.05,2005648.17,15-30 cm,Subsurface,30.77,4.31,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 163,None,74.517718,18.139156,448984.05,2005648.17,30-60 cm,Subsoil,29.55,4.14,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 164,None,74.51701,18.139053,448909.16,2005637.02,0-15 cm,Topsoil,32.4,4.54,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 164,None,74.51701,18.139053,448909.16,2005637.02,15-30 cm,Subsurface,30.79,4.31,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 164,None,74.51701,18.139053,448909.16,2005637.02,30-60 cm,Subsoil,29.59,4.14,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 165,None,74.51656,18.13793,448861.22,2005512.84,0-15 cm,Topsoil,32.45,4.54,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 165,None,74.51656,18.13793,448861.22,2005512.84,15-30 cm,Subsurface,30.85,4.32,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 165,None,74.51656,18.13793,448861.22,2005512.84,30-60 cm,Subsoil,29.64,4.15,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 166,None,74.517285,18.13763,448937.85,2005479.52,0-15 cm,Topsoil,32.56,4.56,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 166,None,74.517285,18.13763,448937.85,2005479.52,15-30 cm,Subsurface,30.95,4.33,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 166,None,74.517285,18.13763,448937.85,2005479.52,30-60 cm,Subsoil,29.75,4.16,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 167,None,74.517123,18.137246,448920.58,2005436.99,0-15 cm,Topsoil,32.59,4.56,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 167,None,74.517123,18.137246,448920.58,2005436.99,15-30 cm,Subsurface,30.99,4.34,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 167,None,74.517123,18.137246,448920.58,2005436.99,30-60 cm,Subsoil,29.78,4.17,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 168,None,74.517121,18.137,448920.24,2005409.85,0-15 cm,Topsoil,32.61,4.57,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 168,None,74.517121,18.137,448920.24,2005409.85,15-30 cm,Subsurface,31.01,4.34,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 168,None,74.517121,18.137,448920.24,2005409.85,30-60 cm,Subsoil,29.8,4.17,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 169,None,74.517501,18.136569,448960.34,2005362.02,0-15 cm,Topsoil,32.64,4.57,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 169,None,74.517501,18.136569,448960.34,2005362.02,15-30 cm,Subsurface,31.03,4.34,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 169,None,74.517501,18.136569,448960.34,2005362.02,30-60 cm,Subsoil,29.83,4.18,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 170,None,74.517491,18.136211,448959.25,2005322.39,0-15 cm,Topsoil,32.66,4.57,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 170,None,74.517491,18.136211,448959.25,2005322.39,15-30 cm,Subsurface,31.05,4.35,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 170,None,74.517491,18.136211,448959.25,2005322.39,30-60 cm,Subsoil,29.85,4.18,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 171,None,74.517428,18.135852,448952.38,2005282.69,0-15 cm,Topsoil,32.67,4.57,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 171,None,74.517428,18.135852,448952.38,2005282.69,15-30 cm,Subsurface,31.07,4.35,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 171,None,74.517428,18.135852,448952.38,2005282.69,30-60 cm,Subsoil,29.86,4.18,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 172,None,74.516326,18.136402,448835.98,2005343.85,0-15 cm,Topsoil,32.48,4.55,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 172,None,74.516326,18.136402,448835.98,2005343.85,15-30 cm,Subsurface,30.88,4.32,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 172,None,74.516326,18.136402,448835.98,2005343.85,30-60 cm,Subsoil,29.68,4.16,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 173,None,74.515916,18.136714,448792.78,2005378.54,0-15 cm,Topsoil,32.39,4.53,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 173,None,74.515916,18.136714,448792.78,2005378.54,15-30 cm,Subsurface,30.79,4.31,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 173,None,74.515916,18.136714,448792.78,2005378.54,30-60 cm,Subsoil,29.59,4.14,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 174,None,74.515382,18.136444,448736.22,2005348.78,0-15 cm,Topsoil,32.28,4.52,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 174,None,74.515382,18.136444,448736.22,2005348.78,15-30 cm,Subsurface,30.68,4.3,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 174,None,74.515382,18.136444,448736.22,2005348.78,30-60 cm,Subsoil,29.48,4.13,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 175,None,74.515193,18.136784,448716.3,2005386.41,0-15 cm,Topsoil,32.22,4.51,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 175,None,74.515193,18.136784,448716.3,2005386.41,15-30 cm,Subsurface,30.62,4.29,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 175,None,74.515193,18.136784,448716.3,2005386.41,30-60 cm,Subsoil,29.43,4.12,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 176,None,74.514381,18.136802,448630.38,2005388.66,0-15 cm,Topsoil,32.16,4.5,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 176,None,74.514381,18.136802,448630.38,2005388.66,15-30 cm,Subsurface,30.56,4.28,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 176,None,74.514381,18.136802,448630.38,2005388.66,30-60 cm,Subsoil,29.37,4.11,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 177,None,74.514743,18.137404,448668.83,2005455.17,0-15 cm,Topsoil,32.11,4.5,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 177,None,74.514743,18.137404,448668.83,2005455.17,15-30 cm,Subsurface,30.51,4.27,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 177,None,74.514743,18.137404,448668.83,2005455.17,30-60 cm,Subsoil,29.32,4.1,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 179,None,74.516181,18.140209,448821.75,2005765.12,0-15 cm,Topsoil,31.98,4.48,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 179,None,74.516181,18.140209,448821.75,2005765.12,15-30 cm,Subsurface,30.36,4.25,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 179,None,74.516181,18.140209,448821.75,2005765.12,30-60 cm,Subsoil,29.15,4.08,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 180,None,74.515354,18.140401,448734.41,2005786.61,0-15 cm,Topsoil,31.79,4.45,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 180,None,74.515354,18.140401,448734.41,2005786.61,15-30 cm,Subsurface,30.17,4.22,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 180,None,74.515354,18.140401,448734.41,2005786.61,30-60 cm,Subsoil,28.95,4.05,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 181,None,74.514065,18.138013,448597.34,2005522.68,0-15 cm,Topsoil,32.0,4.48,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 181,None,74.514065,18.138013,448597.34,2005522.68,15-30 cm,Subsurface,30.4,4.26,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 181,None,74.514065,18.138013,448597.34,2005522.68,30-60 cm,Subsoil,29.2,4.09,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 182,None,74.513918,18.138042,448581.76,2005525.96,0-15 cm,Topsoil,31.99,4.48,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 182,None,74.513918,18.138042,448581.76,2005525.96,15-30 cm,Subsurface,30.39,4.25,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 182,None,74.513918,18.138042,448581.76,2005525.96,30-60 cm,Subsoil,29.19,4.09,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 183,None,74.514199,18.140856,448612.28,2005837.29,0-15 cm,Topsoil,31.53,4.41,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 183,None,74.514199,18.140856,448612.28,2005837.29,15-30 cm,Subsurface,29.9,4.19,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 183,None,74.514199,18.140856,448612.28,2005837.29,30-60 cm,Subsoil,28.67,4.01,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 184,None,74.514124,18.140813,448604.4,2005832.46,0-15 cm,Topsoil,31.54,4.42,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 184,None,74.514124,18.140813,448604.4,2005832.46,15-30 cm,Subsurface,29.91,4.19,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 184,None,74.514124,18.140813,448604.4,2005832.46,30-60 cm,Subsoil,28.68,4.02,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 185,None,74.513628,18.13693,448550.77,2005403.0,0-15 cm,Topsoil,32.15,4.5,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 185,None,74.513628,18.13693,448550.77,2005403.0,15-30 cm,Subsurface,30.56,4.28,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 185,None,74.513628,18.13693,448550.77,2005403.0,30-60 cm,Subsoil,29.37,4.11,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 186,None,74.513534,18.137036,448540.88,2005414.81,0-15 cm,Topsoil,32.15,4.5,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 186,None,74.513534,18.137036,448540.88,2005414.81,15-30 cm,Subsurface,30.55,4.28,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 186,None,74.513534,18.137036,448540.88,2005414.81,30-60 cm,Subsoil,29.36,4.11,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 187,None,74.513844,18.13832,448574.0,2005556.77,0-15 cm,Topsoil,31.92,4.47,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 187,None,74.513844,18.13832,448574.0,2005556.77,15-30 cm,Subsurface,30.31,4.24,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 187,None,74.513844,18.13832,448574.0,2005556.77,30-60 cm,Subsoil,29.11,4.08,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 188,None,74.514026,18.140675,448594.0,2005817.22,0-15 cm,Topsoil,31.56,4.42,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 188,None,74.514026,18.140675,448594.0,2005817.22,15-30 cm,Subsurface,29.93,4.19,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 188,None,74.514026,18.140675,448594.0,2005817.22,30-60 cm,Subsoil,28.71,4.02,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 189,None,74.513674,18.138384,448556.07,2005563.83,0-15 cm,Topsoil,31.88,4.46,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 189,None,74.513674,18.138384,448556.07,2005563.83,15-30 cm,Subsurface,30.28,4.24,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 189,None,74.513674,18.138384,448556.07,2005563.83,30-60 cm,Subsoil,29.07,4.07,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 190,None,74.513912,18.140857,448581.94,2005837.44,0-15 cm,Topsoil,31.52,4.41,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 190,None,74.513912,18.140857,448581.94,2005837.44,15-30 cm,Subsurface,29.89,4.18,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 190,None,74.513912,18.140857,448581.94,2005837.44,30-60 cm,Subsoil,28.67,4.01,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 191,None,74.514355,18.140647,448628.73,2005814.04,0-15 cm,Topsoil,31.6,4.42,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 191,None,74.514355,18.140647,448628.73,2005814.04,15-30 cm,Subsurface,29.97,4.2,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 191,None,74.514355,18.140647,448628.73,2005814.04,30-60 cm,Subsoil,28.75,4.03,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 192,None,74.51427,18.140757,448619.81,2005826.23,0-15 cm,Topsoil,31.59,4.42,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 192,None,74.51427,18.140757,448619.81,2005826.23,15-30 cm,Subsurface,29.96,4.19,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 192,None,74.51427,18.140757,448619.81,2005826.23,30-60 cm,Subsoil,28.74,4.02,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 193,None,74.513467,18.137115,448533.74,2005423.53,0-15 cm,Topsoil,32.14,4.5,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 193,None,74.513467,18.137115,448533.74,2005423.53,15-30 cm,Subsurface,30.55,4.28,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 193,None,74.513467,18.137115,448533.74,2005423.53,30-60 cm,Subsoil,29.35,4.11,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 194,None,74.513293,18.137246,448515.4,2005438.1,0-15 cm,Topsoil,32.11,4.5,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 194,None,74.513293,18.137246,448515.4,2005438.1,15-30 cm,Subsurface,30.52,4.27,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 194,None,74.513293,18.137246,448515.4,2005438.1,30-60 cm,Subsoil,29.32,4.1,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 195,None,74.513656,18.140865,448554.93,2005838.34,0-15 cm,Topsoil,31.48,4.41,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 195,None,74.513656,18.140865,448554.93,2005838.34,15-30 cm,Subsurface,29.85,4.18,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 195,None,74.513656,18.140865,448554.93,2005838.34,30-60 cm,Subsoil,28.63,4.01,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 196,None,74.513242,18.137297,448510.03,2005443.77,0-15 cm,Topsoil,32.11,4.5,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 196,None,74.513242,18.137297,448510.03,2005443.77,15-30 cm,Subsurface,30.51,4.27,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 196,None,74.513242,18.137297,448510.03,2005443.77,30-60 cm,Subsoil,29.32,4.1,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 197,None,74.514725,18.141066,448667.97,2005860.33,0-15 cm,Topsoil,31.56,4.42,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 197,None,74.514725,18.141066,448667.97,2005860.33,15-30 cm,Subsurface,29.93,4.19,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 197,None,74.514725,18.141066,448667.97,2005860.33,30-60 cm,Subsoil,28.7,4.02,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 198,None,74.512866,18.137656,448470.38,2005483.6,0-15 cm,Topsoil,31.76,4.45,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 198,None,74.512866,18.137656,448470.38,2005483.6,15-30 cm,Subsurface,30.15,4.22,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 198,None,74.512866,18.137656,448470.38,2005483.6,30-60 cm,Subsoil,28.94,4.05,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 200,None,74.513246,18.138635,448510.91,2005591.73,0-15 cm,Topsoil,31.78,4.45,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 200,None,74.513246,18.138635,448510.91,2005591.73,15-30 cm,Subsurface,30.17,4.22,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 200,None,74.513246,18.138635,448510.91,2005591.73,30-60 cm,Subsoil,28.96,4.05,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 201,None,74.513488,18.14092,448537.11,2005844.47,0-15 cm,Topsoil,31.46,4.4,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 201,None,74.513488,18.14092,448537.11,2005844.47,15-30 cm,Subsurface,29.83,4.18,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 201,None,74.513488,18.14092,448537.11,2005844.47,30-60 cm,Subsoil,28.6,4.0,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 202,None,74.513373,18.13968,448524.61,2005707.41,0-15 cm,Topsoil,31.66,4.43,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 202,None,74.513373,18.13968,448524.61,2005707.41,15-30 cm,Subsurface,30.04,4.21,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 202,None,74.513373,18.13968,448524.61,2005707.41,30-60 cm,Subsoil,28.83,4.04,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 203,None,74.513342,18.141017,448521.69,2005855.32,0-15 cm,Topsoil,31.42,4.4,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 203,None,74.513342,18.141017,448521.69,2005855.32,15-30 cm,Subsurface,29.79,4.17,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 203,None,74.513342,18.141017,448521.69,2005855.32,30-60 cm,Subsoil,28.56,4.0,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 204,None,74.513229,18.140018,448509.5,2005744.78,0-15 cm,Topsoil,31.6,4.42,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 204,None,74.513229,18.140018,448509.5,2005744.78,15-30 cm,Subsurface,29.98,4.2,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 204,None,74.513229,18.140018,448509.5,2005744.78,30-60 cm,Subsoil,28.76,4.03,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 205,None,74.513188,18.140892,448505.41,2005841.46,0-15 cm,Topsoil,31.44,4.4,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 205,None,74.513188,18.140892,448505.41,2005841.46,15-30 cm,Subsurface,29.81,4.17,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 205,None,74.513188,18.140892,448505.41,2005841.46,30-60 cm,Subsoil,28.59,4.0,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 206,None,74.513107,18.140903,448496.82,2005842.71,0-15 cm,Topsoil,31.42,4.4,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 206,None,74.513107,18.140903,448496.82,2005842.71,15-30 cm,Subsurface,29.79,4.17,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 206,None,74.513107,18.140903,448496.82,2005842.71,30-60 cm,Subsoil,28.57,4.0,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 207,None,74.512729,18.13778,448455.96,2005497.32,0-15 cm,Topsoil,31.75,4.44,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 207,None,74.512729,18.13778,448455.96,2005497.32,15-30 cm,Subsurface,30.14,4.22,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 207,None,74.512729,18.13778,448455.96,2005497.32,30-60 cm,Subsoil,28.93,4.05,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 208,None,74.512948,18.140267,448479.81,2005772.46,0-15 cm,Topsoil,31.51,4.41,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 208,None,74.512948,18.140267,448479.81,2005772.46,15-30 cm,Subsurface,29.89,4.18,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 208,None,74.512948,18.140267,448479.81,2005772.46,30-60 cm,Subsoil,28.67,4.01,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 209,None,74.512819,18.138898,448465.74,2005621.04,0-15 cm,Topsoil,31.71,4.44,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 209,None,74.512819,18.138898,448465.74,2005621.04,15-30 cm,Subsurface,30.1,4.21,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 209,None,74.512819,18.138898,448465.74,2005621.04,30-60 cm,Subsoil,28.89,4.04,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 210,None,74.512741,18.140768,448458.1,2005827.91,0-15 cm,Topsoil,31.4,4.4,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 210,None,74.512741,18.140768,448458.1,2005827.91,15-30 cm,Subsurface,29.77,4.17,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 210,None,74.512741,18.140768,448458.1,2005827.91,30-60 cm,Subsoil,28.54,4.0,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 211,None,74.512593,18.140492,448442.35,2005797.44,0-15 cm,Topsoil,31.44,4.4,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 211,None,74.512593,18.140492,448442.35,2005797.44,15-30 cm,Subsurface,29.82,4.17,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 211,None,74.512593,18.140492,448442.35,2005797.44,30-60 cm,Subsoil,28.6,4.0,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 212,None,74.512486,18.139161,448430.57,2005650.21,0-15 cm,Topsoil,31.64,4.43,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 212,None,74.512486,18.139161,448430.57,2005650.21,15-30 cm,Subsurface,30.02,4.2,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 212,None,74.512486,18.139161,448430.57,2005650.21,30-60 cm,Subsoil,28.81,4.03,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 212,None,74.512467,18.14088,448429.11,2005840.37,0-15 cm,Topsoil,31.37,4.39,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 212,None,74.512467,18.14088,448429.11,2005840.37,15-30 cm,Subsurface,29.74,4.16,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 212,None,74.512467,18.14088,448429.11,2005840.37,30-60 cm,Subsoil,28.52,3.99,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 213,None,74.51244,18.138102,448425.48,2005533.0,0-15 cm,Topsoil,31.69,4.44,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 213,None,74.51244,18.138102,448425.48,2005533.0,15-30 cm,Subsurface,30.08,4.21,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 213,None,74.51244,18.138102,448425.48,2005533.0,30-60 cm,Subsoil,28.87,4.04,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 214,None,74.511247,18.139362,448299.6,2005672.82,0-15 cm,Topsoil,31.5,4.41,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 214,None,74.511247,18.139362,448299.6,2005672.82,15-30 cm,Subsurface,29.87,4.18,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 214,None,74.511247,18.139362,448299.6,2005672.82,30-60 cm,Subsoil,28.65,4.01,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 215,None,74.511809,18.13996,448359.25,2005738.78,0-15 cm,Topsoil,31.48,4.41,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 215,None,74.511809,18.13996,448359.25,2005738.78,15-30 cm,Subsurface,29.85,4.18,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 215,None,74.511809,18.13996,448359.25,2005738.78,30-60 cm,Subsoil,28.63,4.01,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 217,None,74.510689,18.14243,448241.49,2006012.41,0-15 cm,Topsoil,31.2,4.37,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 217,None,74.510689,18.14243,448241.49,2006012.41,15-30 cm,Subsurface,29.57,4.14,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 217,None,74.510689,18.14243,448241.49,2006012.41,30-60 cm,Subsoil,28.35,3.97,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 218,None,74.518281,18.137064,449043.03,2005416.55,0-15 cm,Topsoil,32.64,4.57,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 218,None,74.518281,18.137064,449043.03,2005416.55,15-30 cm,Subsurface,31.02,4.34,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 218,None,74.518281,18.137064,449043.03,2005416.55,30-60 cm,Subsoil,29.81,4.17,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 219,None,74.527969,18.147382,450070.83,2006555.52,0-15 cm,Topsoil,32.29,4.52,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 219,None,74.527969,18.147382,450070.83,2006555.52,15-30 cm,Subsurface,30.74,4.3,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 219,None,74.527969,18.147382,450070.83,2006555.52,30-60 cm,Subsoil,29.57,4.14,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 220,None,74.515618,18.137299,448761.41,2005443.33,0-15 cm,Topsoil,32.31,4.52,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 220,None,74.515618,18.137299,448761.41,2005443.33,15-30 cm,Subsurface,30.72,4.3,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 220,None,74.515618,18.137299,448761.41,2005443.33,30-60 cm,Subsoil,29.52,4.13,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 221,None,74.515085,18.138107,448705.21,2005532.82,0-15 cm,Topsoil,32.12,4.5,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 221,None,74.515085,18.138107,448705.21,2005532.82,15-30 cm,Subsurface,30.52,4.27,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 221,None,74.515085,18.138107,448705.21,2005532.82,30-60 cm,Subsoil,29.32,4.1,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 222,None,74.504491,18.147847,447587.53,2006613.46,0-15 cm,Topsoil,31.21,4.37,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 222,None,74.504491,18.147847,447587.53,2006613.46,15-30 cm,Subsurface,29.62,4.15,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 222,None,74.504491,18.147847,447587.53,2006613.46,30-60 cm,Subsoil,28.42,3.98,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat_107,None,74.513771,18.14082,448567.03,2005833.39,0-15 cm,Topsoil,31.49,4.41,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat_107,None,74.513771,18.14082,448567.03,2005833.39,15-30 cm,Subsurface,29.86,4.18,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat_107,None,74.513771,18.14082,448567.03,2005833.39,30-60 cm,Subsoil,28.63,4.01,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat_109,None,74.513566,18.140957,448545.38,2005848.59,0-15 cm,Topsoil,31.45,4.4,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat_109,None,74.513566,18.140957,448545.38,2005848.59,15-30 cm,Subsurface,29.81,4.17,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat_109,None,74.513566,18.140957,448545.38,2005848.59,30-60 cm,Subsoil,28.59,4.0,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat_76,None,74.518815,18.144028,449101.48,2006186.94,0-15 cm,Topsoil,31.53,4.41,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat_76,None,74.518815,18.144028,449101.48,2006186.94,15-30 cm,Subsurface,29.91,4.19,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat_76,None,74.518815,18.144028,449101.48,2006186.94,30-60 cm,Subsoil,28.69,4.02,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat_124,None,74.513539,18.138501,448541.77,2005576.85,0-15 cm,Topsoil,31.86,4.46,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat_124,None,74.513539,18.138501,448541.77,2005576.85,15-30 cm,Subsurface,30.26,4.24,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat_124,None,74.513539,18.138501,448541.77,2005576.85,30-60 cm,Subsoil,29.05,4.07,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat_122,None,74.513751,18.138347,448564.21,2005559.77,0-15 cm,Topsoil,31.91,4.47,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat_122,None,74.513751,18.138347,448564.21,2005559.77,15-30 cm,Subsurface,30.31,4.24,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat_122,None,74.513751,18.138347,448564.21,2005559.77,30-60 cm,Subsoil,29.11,4.08,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat_117,None,74.512995,18.13754,448483.97,2005470.73,0-15 cm,Topsoil,31.81,4.45,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat_117,None,74.512995,18.13754,448483.97,2005470.73,15-30 cm,Subsurface,30.2,4.23,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat_117,None,74.512995,18.13754,448483.97,2005470.73,30-60 cm,Subsoil,28.99,4.06,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat_118,None,74.51309,18.13745,448493.98,2005460.68,0-15 cm,Topsoil,31.94,4.47,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat_118,None,74.51309,18.13745,448493.98,2005460.68,15-30 cm,Subsurface,30.33,4.25,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat_118,None,74.51309,18.13745,448493.98,2005460.68,30-60 cm,Subsoil,29.13,4.08,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat_119,None,74.513178,18.137373,448503.29,2005452.2,0-15 cm,Topsoil,32.08,4.49,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat_119,None,74.513178,18.137373,448503.29,2005452.2,15-30 cm,Subsurface,30.49,4.27,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat_119,None,74.513178,18.137373,448503.29,2005452.2,30-60 cm,Subsoil,29.29,4.1,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat_128,None,74.51254,18.137989,448436.03,2005520.56,0-15 cm,Topsoil,31.7,4.44,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat_128,None,74.51254,18.137989,448436.03,2005520.56,15-30 cm,Subsurface,30.08,4.21,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat_128,None,74.51254,18.137989,448436.03,2005520.56,30-60 cm,Subsoil,28.87,4.04,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat_127,None,74.512634,18.137925,448445.92,2005513.42,0-15 cm,Topsoil,31.71,4.44,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat_127,None,74.512634,18.137925,448445.92,2005513.42,15-30 cm,Subsurface,30.09,4.21,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat_127,None,74.512634,18.137925,448445.92,2005513.42,30-60 cm,Subsoil,28.88,4.04,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat_125,None,74.513465,18.1385,448534.0,2005576.79,0-15 cm,Topsoil,31.87,4.46,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat_125,None,74.513465,18.1385,448534.0,2005576.79,15-30 cm,Subsurface,30.26,4.24,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat_125,None,74.513465,18.1385,448534.0,2005576.79,30-60 cm,Subsoil,29.06,4.07,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat_137,None,74.513102,18.138774,448495.66,2005607.25,0-15 cm,Topsoil,31.74,4.44,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat_137,None,74.513102,18.138774,448495.66,2005607.25,15-30 cm,Subsurface,30.13,4.22,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat_137,None,74.513102,18.138774,448495.66,2005607.25,30-60 cm,Subsoil,28.92,4.05,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat_160,None,74.51503,18.152634,448703.62,2007140.15,0-15 cm,Topsoil,29.96,4.19,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat_160,None,74.51503,18.152634,448703.62,2007140.15,15-30 cm,Subsurface,28.37,3.97,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat_160,None,74.51503,18.152634,448703.62,2007140.15,30-60 cm,Subsoil,27.18,3.81,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat_155,None,74.511091,18.144603,448284.6,2006252.71,0-15 cm,Topsoil,31.48,4.41,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat_155,None,74.511091,18.144603,448284.6,2006252.71,15-30 cm,Subsurface,29.88,4.18,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat_155,None,74.511091,18.144603,448284.6,2006252.71,30-60 cm,Subsoil,28.68,4.02,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 67/A,None,74.516317,18.162177,448842.56,2008195.62,0-15 cm,Topsoil,29.55,4.14,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 67/A,None,74.516317,18.162177,448842.56,2008195.62,15-30 cm,Subsurface,27.86,3.9,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 67/A,None,74.516317,18.162177,448842.56,2008195.62,30-60 cm,Subsoil,26.59,3.72,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat_133,None,74.512683,18.139084,448451.47,2005641.59,0-15 cm,Topsoil,31.68,4.44,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat_133,None,74.512683,18.139084,448451.47,2005641.59,15-30 cm,Subsurface,30.06,4.21,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat_133,None,74.512683,18.139084,448451.47,2005641.59,30-60 cm,Subsoil,28.85,4.04,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat_217,None,74.505724,18.145016,447717.06,2006299.93,0-15 cm,Topsoil,31.36,4.39,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat_217,None,74.505724,18.145016,447717.06,2006299.93,15-30 cm,Subsurface,29.76,4.17,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat_217,None,74.505724,18.145016,447717.06,2006299.93,30-60 cm,Subsoil,28.55,4.0,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 39/B,None,74.495056,18.157101,446592.32,2007640.04,0-15 cm,Topsoil,28.95,4.05,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 39/B,None,74.495056,18.157101,446592.32,2007640.04,15-30 cm,Subsurface,27.24,3.81,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 39/B,None,74.495056,18.157101,446592.32,2007640.04,30-60 cm,Subsoil,25.95,3.63,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 39/A,None,74.496047,18.161956,446698.55,2008176.98,0-15 cm,Topsoil,28.78,4.03,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 39/A,None,74.496047,18.161956,446698.55,2008176.98,15-30 cm,Subsurface,27.06,3.79,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 39/A,None,74.496047,18.161956,446698.55,2008176.98,30-60 cm,Subsoil,25.77,3.61,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat_232,None,74.513548,18.138072,448542.59,2005529.42,0-15 cm,Topsoil,31.91,4.47,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat_232,None,74.513548,18.138072,448542.59,2005529.42,15-30 cm,Subsurface,30.31,4.24,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat_232,None,74.513548,18.138072,448542.59,2005529.42,30-60 cm,Subsoil,29.1,4.07,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 67/B,None,74.515289,18.154093,448731.5,2007301.47,0-15 cm,Topsoil,29.83,4.18,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 67/B,None,74.515289,18.154093,448731.5,2007301.47,15-30 cm,Subsurface,28.22,3.95,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Cadastral_Gat_Centroid,Gat 67/B,None,74.515289,18.154093,448731.5,2007301.47,30-60 cm,Subsoil,27.01,3.78,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat Outside Boundary,MAL 1,74.526693,18.134847,449932.27,2005168.93,0-15 cm,Topsoil,32.31,4.52,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat Outside Boundary,MAL 1,74.526693,18.134847,449932.27,2005168.93,15-30 cm,Subsurface,30.65,4.29,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat Outside Boundary,MAL 1,74.526693,18.134847,449932.27,2005168.93,30-60 cm,Subsoil,29.41,4.12,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 136 (adjacent),MAL 2,74.51951,18.135632,449172.61,2005257.75,0-15 cm,Topsoil,32.7,4.58,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 136 (adjacent),MAL 2,74.51951,18.135632,449172.61,2005257.75,15-30 cm,Subsurface,31.08,4.35,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 136 (adjacent),MAL 2,74.51951,18.135632,449172.61,2005257.75,30-60 cm,Subsoil,29.86,4.18,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 127 (adjacent),MAL 3,74.52688,18.13686,449952.59,2005391.63,0-15 cm,Topsoil,32.21,4.51,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 127 (adjacent),MAL 3,74.52688,18.13686,449952.59,2005391.63,15-30 cm,Subsurface,30.55,4.28,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 127 (adjacent),MAL 3,74.52688,18.13686,449952.59,2005391.63,30-60 cm,Subsoil,29.3,4.1,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 136 (adjacent),MAL 4,74.520615,18.13561,449289.5,2005255.05,0-15 cm,Topsoil,32.7,4.58,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 136 (adjacent),MAL 4,74.520615,18.13561,449289.5,2005255.05,15-30 cm,Subsurface,31.07,4.35,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 136 (adjacent),MAL 4,74.520615,18.13561,449289.5,2005255.05,30-60 cm,Subsoil,29.85,4.18,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat Null / Unassigned,MAL 5,74.513352,18.137558,448521.78,2005472.62,0-15 cm,Topsoil,32.05,4.49,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat Null / Unassigned,MAL 5,74.513352,18.137558,448521.78,2005472.62,15-30 cm,Subsurface,30.45,4.26,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat Null / Unassigned,MAL 5,74.513352,18.137558,448521.78,2005472.62,30-60 cm,Subsoil,29.25,4.1,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 169,MAL 6,74.518067,18.136662,449020.23,2005372.11,0-15 cm,Topsoil,32.65,4.57,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 169,MAL 6,74.518067,18.136662,449020.23,2005372.11,15-30 cm,Subsurface,31.04,4.35,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 169,MAL 6,74.518067,18.136662,449020.23,2005372.11,30-60 cm,Subsoil,29.83,4.18,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 189,MAL 7,74.513576,18.137573,448545.45,2005474.2,0-15 cm,Topsoil,32.05,4.49,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 189,MAL 7,74.513576,18.137573,448545.45,2005474.2,15-30 cm,Subsurface,30.46,4.26,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 189,MAL 7,74.513576,18.137573,448545.45,2005474.2,30-60 cm,Subsoil,29.26,4.1,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 144,MAL 8,74.521168,18.140148,449349.34,2005757.04,0-15 cm,Topsoil,32.0,4.48,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 144,MAL 8,74.521168,18.140148,449349.34,2005757.04,15-30 cm,Subsurface,30.35,4.25,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 144,MAL 8,74.521168,18.140148,449349.34,2005757.04,30-60 cm,Subsoil,29.11,4.08,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 142,MAL 9,74.52224,18.138733,449462.25,2005600.09,0-15 cm,Topsoil,32.16,4.5,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 142,MAL 9,74.52224,18.138733,449462.25,2005600.09,15-30 cm,Subsurface,30.5,4.27,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 142,MAL 9,74.52224,18.138733,449462.25,2005600.09,30-60 cm,Subsoil,29.26,4.1,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 128,MAL 10,74.528993,18.139012,450176.76,2005629.12,0-15 cm,Topsoil,32.21,4.51,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 128,MAL 10,74.528993,18.139012,450176.76,2005629.12,15-30 cm,Subsurface,30.55,4.28,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 128,MAL 10,74.528993,18.139012,450176.76,2005629.12,30-60 cm,Subsoil,29.3,4.1,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 156,MAL 11,74.516052,18.142813,448808.87,2006053.29,0-15 cm,Topsoil,31.4,4.4,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 156,MAL 11,74.516052,18.142813,448808.87,2006053.29,15-30 cm,Subsurface,29.75,4.16,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 156,MAL 11,74.516052,18.142813,448808.87,2006053.29,30-60 cm,Subsoil,28.52,3.99,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 217,MAL 12,74.510475,18.143143,448219.06,2006091.36,0-15 cm,Topsoil,30.97,4.34,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 217,MAL 12,74.510475,18.143143,448219.06,2006091.36,15-30 cm,Subsurface,29.34,4.11,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 217,MAL 12,74.510475,18.143143,448219.06,2006091.36,30-60 cm,Subsoil,28.12,3.94,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 6,MAL 13,74.510398,18.141832,448210.56,2005946.27,0-15 cm,Topsoil,31.2,4.37,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 6,MAL 13,74.510398,18.141832,448210.56,2005946.27,15-30 cm,Subsurface,29.57,4.14,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 6,MAL 13,74.510398,18.141832,448210.56,2005946.27,30-60 cm,Subsoil,28.35,3.97,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 102,MAL 16,74.516107,18.144438,448815.16,2006233.06,0-15 cm,Topsoil,31.41,4.4,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 102,MAL 16,74.516107,18.144438,448815.16,2006233.06,15-30 cm,Subsurface,29.8,4.17,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 102,MAL 16,74.516107,18.144438,448815.16,2006233.06,30-60 cm,Subsoil,28.59,4.0,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 217 (adjacent),MAL 17,74.511892,18.142278,448368.67,2005995.26,0-15 cm,Topsoil,31.24,4.37,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 217 (adjacent),MAL 17,74.511892,18.142278,448368.67,2005995.26,15-30 cm,Subsurface,29.61,4.15,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 217 (adjacent),MAL 17,74.511892,18.142278,448368.67,2005995.26,30-60 cm,Subsoil,28.38,3.97,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 2,MAL 20,74.507047,18.145895,447857.23,2006396.78,0-15 cm,Topsoil,31.28,4.38,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 2,MAL 20,74.507047,18.145895,447857.23,2006396.78,15-30 cm,Subsurface,29.68,4.16,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 2,MAL 20,74.507047,18.145895,447857.23,2006396.78,30-60 cm,Subsoil,28.47,3.99,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 2,MAL 21,74.508473,18.145652,448008.06,2006369.46,0-15 cm,Topsoil,31.29,4.38,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 2,MAL 21,74.508473,18.145652,448008.06,2006369.46,15-30 cm,Subsurface,29.69,4.16,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 2,MAL 21,74.508473,18.145652,448008.06,2006369.46,30-60 cm,Subsoil,28.49,3.99,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 2,MAL 22,74.510215,18.149162,448193.33,2006757.32,0-15 cm,Topsoil,30.5,4.27,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 2,MAL 22,74.510215,18.149162,448193.33,2006757.32,15-30 cm,Subsurface,28.92,4.05,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 2,MAL 22,74.510215,18.149162,448193.33,2006757.32,30-60 cm,Subsoil,27.73,3.88,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 100,MAL 23,74.52327,18.147583,449573.79,2006579.05,0-15 cm,Topsoil,31.81,4.45,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 100,MAL 23,74.52327,18.147583,449573.79,2006579.05,15-30 cm,Subsurface,30.24,4.23,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 100,MAL 23,74.52327,18.147583,449573.79,2006579.05,30-60 cm,Subsoil,29.07,4.07,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 105,MAL 24,74.520003,18.14554,449227.66,2006353.88,0-15 cm,Topsoil,31.58,4.42,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 105,MAL 24,74.520003,18.14554,449227.66,2006353.88,15-30 cm,Subsurface,29.99,4.2,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 105,MAL 24,74.520003,18.14554,449227.66,2006353.88,30-60 cm,Subsoil,28.79,4.03,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 152,MAL 25,74.519692,18.140979,449193.46,2005849.34,0-15 cm,Topsoil,31.97,4.48,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 152,MAL 25,74.519692,18.140979,449193.46,2005849.34,15-30 cm,Subsurface,30.33,4.25,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 152,MAL 25,74.519692,18.140979,449193.46,2005849.34,30-60 cm,Subsoil,29.11,4.08,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 60,MAL 26,74.510927,18.147867,448268.23,2006613.84,0-15 cm,Topsoil,31.37,4.39,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 60,MAL 26,74.510927,18.147867,448268.23,2006613.84,15-30 cm,Subsurface,29.8,4.17,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 60,MAL 26,74.510927,18.147867,448268.23,2006613.84,30-60 cm,Subsoil,28.63,4.01,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 24,MAL 27,74.508468,18.152483,448009.56,2007125.31,0-15 cm,Topsoil,29.73,4.16,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 24,MAL 27,74.508468,18.152483,448009.56,2007125.31,15-30 cm,Subsurface,28.11,3.94,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 24,MAL 27,74.508468,18.152483,448009.56,2007125.31,30-60 cm,Subsoil,26.9,3.77,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat Null / Unassigned,MAL 28,74.515347,18.147957,448735.79,2006622.56,0-15 cm,Topsoil,31.13,4.36,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat Null / Unassigned,MAL 28,74.515347,18.147957,448735.79,2006622.56,15-30 cm,Subsurface,29.58,4.14,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat Null / Unassigned,MAL 28,74.515347,18.147957,448735.79,2006622.56,30-60 cm,Subsoil,28.42,3.98,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 82,MAL 29,74.521928,18.150577,449432.73,2006910.61,0-15 cm,Topsoil,30.25,4.24,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 82,MAL 29,74.521928,18.150577,449432.73,2006910.61,15-30 cm,Subsurface,28.65,4.01,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 82,MAL 29,74.521928,18.150577,449432.73,2006910.61,30-60 cm,Subsoil,27.45,3.84,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 82,MAL 30,74.521357,18.150193,449372.16,2006868.35,0-15 cm,Topsoil,30.41,4.26,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 82,MAL 30,74.521357,18.150193,449372.16,2006868.35,15-30 cm,Subsurface,28.82,4.03,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 82,MAL 30,74.521357,18.150193,449372.16,2006868.35,30-60 cm,Subsoil,27.62,3.87,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 19,MAL 31,74.502515,18.150387,447379.22,2006895.04,0-15 cm,Topsoil,30.59,4.28,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 19,MAL 31,74.502515,18.150387,447379.22,2006895.04,15-30 cm,Subsurface,28.99,4.06,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 19,MAL 31,74.502515,18.150387,447379.22,2006895.04,30-60 cm,Subsoil,27.8,3.89,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 24,MAL 32,74.506489,18.152122,447800.05,2007085.94,0-15 cm,Topsoil,29.81,4.17,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 24,MAL 32,74.506489,18.152122,447800.05,2007085.94,15-30 cm,Subsurface,28.2,3.95,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 24,MAL 32,74.506489,18.152122,447800.05,2007085.94,30-60 cm,Subsoil,26.99,3.78,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat Null / Unassigned,MAL 33,74.516013,18.151653,448807.38,2007031.37,0-15 cm,Topsoil,30.07,4.21,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat Null / Unassigned,MAL 33,74.516013,18.151653,448807.38,2007031.37,15-30 cm,Subsurface,28.48,3.99,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat Null / Unassigned,MAL 33,74.516013,18.151653,448807.38,2007031.37,30-60 cm,Subsoil,27.28,3.82,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 23,MAL 34,74.504988,18.151706,447641.22,2007040.28,0-15 cm,Topsoil,29.83,4.18,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 23,MAL 34,74.504988,18.151706,447641.22,2007040.28,15-30 cm,Subsurface,28.22,3.95,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 23,MAL 34,74.504988,18.151706,447641.22,2007040.28,30-60 cm,Subsoil,27.01,3.78,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 71,MAL 35,74.51624,18.149665,448830.78,2006811.31,0-15 cm,Topsoil,30.47,4.27,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 71,MAL 35,74.51624,18.149665,448830.78,2006811.31,15-30 cm,Subsurface,28.9,4.05,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 71,MAL 35,74.51624,18.149665,448830.78,2006811.31,30-60 cm,Subsoil,27.71,3.88,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 73,MAL 36,74.517197,18.155862,448933.78,2007496.66,0-15 cm,Topsoil,29.75,4.16,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 73,MAL 36,74.517197,18.155862,448933.78,2007496.66,15-30 cm,Subsurface,28.05,3.93,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 73,MAL 36,74.517197,18.155862,448933.78,2007496.66,30-60 cm,Subsoil,26.77,3.75,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 52,MAL 37,74.509013,18.153697,448067.55,2007259.4,0-15 cm,Topsoil,29.54,4.14,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 52,MAL 37,74.509013,18.153697,448067.55,2007259.4,15-30 cm,Subsurface,27.91,3.91,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 52,MAL 37,74.509013,18.153697,448067.55,2007259.4,30-60 cm,Subsoil,26.69,3.74,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 84,MAL 38,74.522792,18.154652,449525.23,2007361.24,0-15 cm,Topsoil,29.73,4.16,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 84,MAL 38,74.522792,18.154652,449525.23,2007361.24,15-30 cm,Subsurface,28.09,3.93,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 84,MAL 38,74.522792,18.154652,449525.23,2007361.24,30-60 cm,Subsoil,26.86,3.76,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 54,MAL 39,74.510307,18.153707,448204.37,2007260.15,0-15 cm,Topsoil,29.62,4.15,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 54,MAL 39,74.510307,18.153707,448204.37,2007260.15,15-30 cm,Subsurface,28.0,3.92,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 54,MAL 39,74.510307,18.153707,448204.37,2007260.15,30-60 cm,Subsoil,26.78,3.75,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 73,MAL 40,74.516893,18.157127,448902.05,2007636.7,0-15 cm,Topsoil,29.49,4.13,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 73,MAL 40,74.516893,18.157127,448902.05,2007636.7,15-30 cm,Subsurface,27.78,3.89,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 73,MAL 40,74.516893,18.157127,448902.05,2007636.7,30-60 cm,Subsoil,26.49,3.71,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 79,MAL 41-1,74.520695,18.150293,449302.22,2006879.59,0-15 cm,Topsoil,30.42,4.26,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 79,MAL 41-1,74.520695,18.150293,449302.22,2006879.59,15-30 cm,Subsurface,28.83,4.04,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 79,MAL 41-1,74.520695,18.150293,449302.22,2006879.59,30-60 cm,Subsoil,27.63,3.87,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 79,MAL 41-2,74.520695,18.150293,449302.22,2006879.59,0-15 cm,Topsoil,30.42,4.26,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 79,MAL 41-2,74.520695,18.150293,449302.22,2006879.59,15-30 cm,Subsurface,28.83,4.04,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 79,MAL 41-2,74.520695,18.150293,449302.22,2006879.59,30-60 cm,Subsoil,27.63,3.87,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 69 (adjacent),MAL 42,74.512322,18.142838,448414.36,2006057.11,0-15 cm,Topsoil,31.24,4.37,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 69 (adjacent),MAL 42,74.512322,18.142838,448414.36,2006057.11,15-30 cm,Subsurface,29.6,4.14,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 69 (adjacent),MAL 42,74.512322,18.142838,448414.36,2006057.11,30-60 cm,Subsoil,28.38,3.97,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 24,MAL 43,74.507093,18.155042,447864.87,2007408.77,0-15 cm,Topsoil,29.53,4.13,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 24,MAL 43,74.507093,18.155042,447864.87,2007408.77,15-30 cm,Subsurface,27.84,3.9,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 24,MAL 43,74.507093,18.155042,447864.87,2007408.77,30-60 cm,Subsoil,26.58,3.72,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat Null / Unassigned,MAL 44,74.516576,18.156296,448868.25,2007544.9,0-15 cm,Topsoil,29.69,4.16,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat Null / Unassigned,MAL 44,74.516576,18.156296,448868.25,2007544.9,15-30 cm,Subsurface,27.98,3.92,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat Null / Unassigned,MAL 44,74.516576,18.156296,448868.25,2007544.9,30-60 cm,Subsoil,26.7,3.74,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat Null / Unassigned,MAL 45,74.516193,18.15692,448827.96,2007614.04,0-15 cm,Topsoil,29.56,4.14,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat Null / Unassigned,MAL 45,74.516193,18.15692,448827.96,2007614.04,15-30 cm,Subsurface,27.85,3.9,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat Null / Unassigned,MAL 45,74.516193,18.15692,448827.96,2007614.04,30-60 cm,Subsoil,26.57,3.72,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 73,MAL 47,74.516813,18.1565,448893.41,2007567.39,0-15 cm,Topsoil,29.6,4.14,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 73,MAL 47,74.516813,18.1565,448893.41,2007567.39,15-30 cm,Subsurface,27.89,3.9,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 73,MAL 47,74.516813,18.1565,448893.41,2007567.39,30-60 cm,Subsoil,26.61,3.73,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 29,MAL 48,74.503888,18.157855,447526.71,2007720.95,0-15 cm,Topsoil,29.78,4.17,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 29,MAL 48,74.503888,18.157855,447526.71,2007720.95,15-30 cm,Subsurface,28.07,3.93,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 29,MAL 48,74.503888,18.157855,447526.71,2007720.95,30-60 cm,Subsoil,26.8,3.75,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat Null / Unassigned,MAL 49,74.516572,18.155872,448867.67,2007497.94,0-15 cm,Topsoil,29.75,4.16,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat Null / Unassigned,MAL 49,74.516572,18.155872,448867.67,2007497.94,15-30 cm,Subsurface,28.06,3.93,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat Null / Unassigned,MAL 49,74.516572,18.155872,448867.67,2007497.94,30-60 cm,Subsoil,26.78,3.75,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 82,MAL 50,74.521935,18.155067,449434.73,2007407.39,0-15 cm,Topsoil,29.54,4.14,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 82,MAL 50,74.521935,18.155067,449434.73,2007407.39,15-30 cm,Subsurface,27.86,3.9,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 82,MAL 50,74.521935,18.155067,449434.73,2007407.39,30-60 cm,Subsoil,26.6,3.72,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat Null / Unassigned,MAL 52,74.516575,18.155122,448867.78,2007414.98,0-15 cm,Topsoil,29.86,4.18,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat Null / Unassigned,MAL 52,74.516575,18.155122,448867.78,2007414.98,15-30 cm,Subsurface,28.18,3.95,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat Null / Unassigned,MAL 52,74.516575,18.155122,448867.78,2007414.98,30-60 cm,Subsoil,26.93,3.77,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 73,MAL 54,74.516583,18.154183,448868.41,2007311.13,0-15 cm,Topsoil,29.9,4.19,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 73,MAL 54,74.516583,18.154183,448868.41,2007311.13,15-30 cm,Subsurface,28.28,3.96,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 73,MAL 54,74.516583,18.154183,448868.41,2007311.13,30-60 cm,Subsoil,27.06,3.79,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat Outside Boundary,MAL 57,74.520678,18.169522,449305.98,2009007.05,0-15 cm,Topsoil,29.03,4.06,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat Outside Boundary,MAL 57,74.520678,18.169522,449305.98,2009007.05,15-30 cm,Subsurface,27.33,3.83,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat Outside Boundary,MAL 57,74.520678,18.169522,449305.98,2009007.05,30-60 cm,Subsoil,26.05,3.65,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat Null / Unassigned,MAL 58,74.516463,18.153617,448855.52,2007248.56,0-15 cm,Topsoil,29.93,4.19,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat Null / Unassigned,MAL 58,74.516463,18.153617,448855.52,2007248.56,15-30 cm,Subsurface,28.33,3.97,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat Null / Unassigned,MAL 58,74.516463,18.153617,448855.52,2007248.56,30-60 cm,Subsoil,27.14,3.8,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 30,MAL 59,74.507017,18.161168,447858.59,2008086.64,0-15 cm,Topsoil,30.27,4.24,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 30,MAL 59,74.507017,18.161168,447858.59,2008086.64,15-30 cm,Subsurface,28.58,4.0,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 30,MAL 59,74.507017,18.161168,447858.59,2008086.64,30-60 cm,Subsoil,27.32,3.82,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 57 (adjacent),MAL 60,74.513795,18.167086,448577.24,2008739.48,0-15 cm,Topsoil,28.99,4.06,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 57 (adjacent),MAL 60,74.513795,18.167086,448577.24,2008739.48,15-30 cm,Subsurface,27.29,3.82,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 57 (adjacent),MAL 60,74.513795,18.167086,448577.24,2008739.48,30-60 cm,Subsoil,26.01,3.64,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 50,MAL 61,74.508692,18.162799,448036.21,2008266.61,0-15 cm,Topsoil,29.79,4.17,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 50,MAL 61,74.508692,18.162799,448036.21,2008266.61,15-30 cm,Subsurface,28.11,3.94,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 50,MAL 61,74.508692,18.162799,448036.21,2008266.61,30-60 cm,Subsoil,26.85,3.76,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 43,MAL 62,74.49477,18.166563,446564.91,2008687.07,0-15 cm,Topsoil,28.63,4.01,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 43,MAL 62,74.49477,18.166563,446564.91,2008687.07,15-30 cm,Subsurface,26.91,3.77,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 43,MAL 62,74.49477,18.166563,446564.91,2008687.07,30-60 cm,Subsoil,25.61,3.59,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 50,MAL 63,74.508956,18.166321,448065.19,2008656.22,0-15 cm,Topsoil,29.51,4.13,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 50,MAL 63,74.508956,18.166321,448065.19,2008656.22,15-30 cm,Subsurface,27.83,3.9,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 50,MAL 63,74.508956,18.166321,448065.19,2008656.22,30-60 cm,Subsoil,26.57,3.72,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 47,MAL 64,74.500285,18.167483,447148.48,2008787.27,0-15 cm,Topsoil,29.41,4.12,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 47,MAL 64,74.500285,18.167483,447148.48,2008787.27,15-30 cm,Subsurface,27.74,3.88,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 47,MAL 64,74.500285,18.167483,447148.48,2008787.27,30-60 cm,Subsoil,26.48,3.71,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 50,MAL 65,74.506918,18.166225,447849.68,2008646.15,0-15 cm,Topsoil,29.51,4.13,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 50,MAL 65,74.506918,18.166225,447849.68,2008646.15,15-30 cm,Subsurface,27.83,3.9,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 50,MAL 65,74.506918,18.166225,447849.68,2008646.15,30-60 cm,Subsoil,26.57,3.72,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 43 (adjacent),MAL 66,74.497235,18.168685,446826.3,2008921.12,0-15 cm,Topsoil,28.87,4.04,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 43 (adjacent),MAL 66,74.497235,18.168685,446826.3,2008921.12,15-30 cm,Subsurface,27.16,3.8,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 43 (adjacent),MAL 66,74.497235,18.168685,446826.3,2008921.12,30-60 cm,Subsoil,25.87,3.62,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 43,MAL 67,74.500007,18.166645,447118.8,2008694.6,0-15 cm,Topsoil,29.46,4.12,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 43,MAL 67,74.500007,18.166645,447118.8,2008694.6,15-30 cm,Subsurface,27.76,3.89,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 43,MAL 67,74.500007,18.166645,447118.8,2008694.6,30-60 cm,Subsoil,26.49,3.71,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 125 (adjacent),MAL 68,74.530505,18.134375,450335.32,2005115.7,0-15 cm,Topsoil,32.37,4.53,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 125 (adjacent),MAL 68,74.530505,18.134375,450335.32,2005115.7,15-30 cm,Subsurface,30.7,4.3,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 125 (adjacent),MAL 68,74.530505,18.134375,450335.32,2005115.7,30-60 cm,Subsoil,29.45,4.12,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 120,MAL 69,74.52991,18.141175,450274.34,2005868.22,0-15 cm,Topsoil,32.16,4.5,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 120,MAL 69,74.52991,18.141175,450274.34,2005868.22,15-30 cm,Subsurface,30.5,4.27,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 120,MAL 69,74.52991,18.141175,450274.34,2005868.22,30-60 cm,Subsoil,29.26,4.1,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 119,MAL 70,74.532338,18.141715,450531.36,2005927.32,0-15 cm,Topsoil,31.98,4.48,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 119,MAL 70,74.532338,18.141715,450531.36,2005927.32,15-30 cm,Subsurface,30.31,4.24,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 119,MAL 70,74.532338,18.141715,450531.36,2005927.32,30-60 cm,Subsoil,29.06,4.07,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 105,MAL 71,74.519832,18.145322,449209.44,2006329.77,0-15 cm,Topsoil,31.58,4.42,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 105,MAL 71,74.519832,18.145322,449209.44,2006329.77,15-30 cm,Subsurface,29.98,4.2,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 105,MAL 71,74.519832,18.145322,449209.44,2006329.77,30-60 cm,Subsoil,28.78,4.03,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 98,MAL 74,74.53261,18.14898,450562.14,2006731.05,0-15 cm,Topsoil,31.14,4.36,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 98,MAL 74,74.53261,18.14898,450562.14,2006731.05,15-30 cm,Subsurface,29.56,4.14,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 98,MAL 74,74.53261,18.14898,450562.14,2006731.05,30-60 cm,Subsoil,28.37,3.97,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 94,MAL 75,74.525622,18.153743,449824.3,2007259.96,0-15 cm,Topsoil,29.88,4.18,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 94,MAL 75,74.525622,18.153743,449824.3,2007259.96,15-30 cm,Subsurface,28.28,3.96,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 94,MAL 75,74.525622,18.153743,449824.3,2007259.96,30-60 cm,Subsoil,27.08,3.79,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 110,KVK-Sample-01,74.531083,18.14525,450399.57,2006318.77,0-15 cm,Topsoil,31.94,4.47,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 110,KVK-Sample-01,74.531083,18.14525,450399.57,2006318.77,15-30 cm,Subsurface,30.3,4.24,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 110,KVK-Sample-01,74.531083,18.14525,450399.57,2006318.77,30-60 cm,Subsoil,29.07,4.07,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Sample-02,74.531167,18.144367,450408.2,2006221.05,0-15 cm,Topsoil,31.94,4.47,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Sample-02,74.531167,18.144367,450408.2,2006221.05,15-30 cm,Subsurface,30.28,4.24,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Sample-02,74.531167,18.144367,450408.2,2006221.05,30-60 cm,Subsoil,29.04,4.07,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Sample-03,74.531133,18.144317,450404.59,2006215.53,0-15 cm,Topsoil,31.94,4.47,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Sample-03,74.531133,18.144317,450404.59,2006215.53,15-30 cm,Subsurface,30.29,4.24,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Sample-03,74.531133,18.144317,450404.59,2006215.53,30-60 cm,Subsoil,29.04,4.07,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Sample-04,74.531067,18.14425,450397.59,2006208.13,0-15 cm,Topsoil,31.96,4.47,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Sample-04,74.531067,18.14425,450397.59,2006208.13,15-30 cm,Subsurface,30.31,4.24,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Sample-04,74.531067,18.14425,450397.59,2006208.13,30-60 cm,Subsoil,29.07,4.07,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Sample-05,74.530967,18.144333,450387.04,2006217.34,0-15 cm,Topsoil,31.96,4.47,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Sample-05,74.530967,18.144333,450387.04,2006217.34,15-30 cm,Subsurface,30.3,4.24,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Sample-05,74.530967,18.144333,450387.04,2006217.34,30-60 cm,Subsoil,29.06,4.07,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Sample-06,74.530917,18.1443,450381.74,2006213.71,0-15 cm,Topsoil,31.96,4.47,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Sample-06,74.530917,18.1443,450381.74,2006213.71,15-30 cm,Subsurface,30.3,4.24,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Sample-06,74.530917,18.1443,450381.74,2006213.71,30-60 cm,Subsoil,29.06,4.07,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Sample-07,74.531033,18.144283,450394.01,2006211.79,0-15 cm,Topsoil,31.96,4.47,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Sample-07,74.531033,18.144283,450394.01,2006211.79,15-30 cm,Subsurface,30.31,4.24,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Sample-07,74.531033,18.144283,450394.01,2006211.79,30-60 cm,Subsoil,29.07,4.07,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 152,KVK-Farmer-01,74.518684,18.142645,449087.27,2006033.94,0-15 cm,Topsoil,31.6,4.42,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 152,KVK-Farmer-01,74.518684,18.142645,449087.27,2006033.94,15-30 cm,Subsurface,29.96,4.19,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 152,KVK-Farmer-01,74.518684,18.142645,449087.27,2006033.94,30-60 cm,Subsoil,28.73,4.02,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 78,KVK-Farmer-02,74.51992,18.150657,449220.32,2006920.05,0-15 cm,Topsoil,30.29,4.24,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 78,KVK-Farmer-02,74.51992,18.150657,449220.32,2006920.05,15-30 cm,Subsurface,28.69,4.02,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 78,KVK-Farmer-02,74.51992,18.150657,449220.32,2006920.05,30-60 cm,Subsoil,27.5,3.85,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 106,KVK-Farmer-03,74.525075,18.14643,449764.39,2006450.96,0-15 cm,Topsoil,32.33,4.53,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 106,KVK-Farmer-03,74.525075,18.14643,449764.39,2006450.96,15-30 cm,Subsurface,30.76,4.31,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 106,KVK-Farmer-03,74.525075,18.14643,449764.39,2006450.96,30-60 cm,Subsoil,29.58,4.14,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 82,KVK-Farmer-04,74.521309,18.150935,449367.33,2006950.43,0-15 cm,Topsoil,30.05,4.21,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 82,KVK-Farmer-04,74.521309,18.150935,449367.33,2006950.43,15-30 cm,Subsurface,28.45,3.98,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 82,KVK-Farmer-04,74.521309,18.150935,449367.33,2006950.43,30-60 cm,Subsoil,27.24,3.81,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 109,KVK-Farmer-05,74.528235,18.145651,450098.42,2006363.91,0-15 cm,Topsoil,32.21,4.51,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 109,KVK-Farmer-05,74.528235,18.145651,450098.42,2006363.91,15-30 cm,Subsurface,30.6,4.28,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 109,KVK-Farmer-05,74.528235,18.145651,450098.42,2006363.91,30-60 cm,Subsoil,29.39,4.11,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 82,KVK-Farmer-06,74.529734,18.152472,450258.92,2007118.18,0-15 cm,Topsoil,30.08,4.21,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 82,KVK-Farmer-06,74.529734,18.152472,450258.92,2007118.18,15-30 cm,Subsurface,28.47,3.99,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 82,KVK-Farmer-06,74.529734,18.152472,450258.92,2007118.18,30-60 cm,Subsoil,27.26,3.82,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 31,KVK-Farmer-07,74.504397,18.163707,447582.26,2008368.27,0-15 cm,Topsoil,30.12,4.22,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 31,KVK-Farmer-07,74.504397,18.163707,447582.26,2008368.27,15-30 cm,Subsurface,28.44,3.98,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 31,KVK-Farmer-07,74.504397,18.163707,447582.26,2008368.27,30-60 cm,Subsoil,27.17,3.8,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 17,KVK-Farmer-08,74.502263,18.147867,447351.81,2006616.33,0-15 cm,Topsoil,31.49,4.41,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 17,KVK-Farmer-08,74.502263,18.147867,447351.81,2006616.33,15-30 cm,Subsurface,29.9,4.19,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 17,KVK-Farmer-08,74.502263,18.147867,447351.81,2006616.33,30-60 cm,Subsoil,28.71,4.02,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Grid-01,74.531272,18.14398,450419.2,2006178.2,0-15 cm,Topsoil,31.94,4.47,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Grid-01,74.531272,18.14398,450419.2,2006178.2,15-30 cm,Subsurface,30.28,4.24,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Grid-01,74.531272,18.14398,450419.2,2006178.2,30-60 cm,Subsoil,29.03,4.06,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Grid-02,74.531273,18.143882,450419.28,2006167.36,0-15 cm,Topsoil,31.94,4.47,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Grid-02,74.531273,18.143882,450419.28,2006167.36,15-30 cm,Subsurface,30.28,4.24,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Grid-02,74.531273,18.143882,450419.28,2006167.36,30-60 cm,Subsoil,29.04,4.07,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Grid-03,74.531211,18.143577,450412.64,2006133.63,0-15 cm,Topsoil,31.98,4.48,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Grid-03,74.531211,18.143577,450412.64,2006133.63,15-30 cm,Subsurface,30.32,4.24,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Grid-03,74.531211,18.143577,450412.64,2006133.63,30-60 cm,Subsoil,29.07,4.07,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Grid-04,74.531296,18.14358,450421.63,2006133.94,0-15 cm,Topsoil,31.96,4.47,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Grid-04,74.531296,18.14358,450421.63,2006133.94,15-30 cm,Subsurface,30.3,4.24,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Grid-04,74.531296,18.14358,450421.63,2006133.94,30-60 cm,Subsoil,29.05,4.07,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Grid-05,74.531029,18.14358,450393.39,2006134.01,0-15 cm,Topsoil,31.97,4.48,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Grid-05,74.531029,18.14358,450393.39,2006134.01,15-30 cm,Subsurface,30.31,4.24,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Grid-05,74.531029,18.14358,450393.39,2006134.01,30-60 cm,Subsoil,29.07,4.07,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Grid-06,74.531106,18.143574,450401.53,2006133.33,0-15 cm,Topsoil,31.97,4.48,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Grid-06,74.531106,18.143574,450401.53,2006133.33,15-30 cm,Subsurface,30.31,4.24,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Grid-06,74.531106,18.143574,450401.53,2006133.33,30-60 cm,Subsoil,29.07,4.07,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Grid-07,74.530874,18.143571,450376.99,2006133.06,0-15 cm,Topsoil,31.99,4.48,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Grid-07,74.530874,18.143571,450376.99,2006133.06,15-30 cm,Subsurface,30.33,4.25,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Grid-07,74.530874,18.143571,450376.99,2006133.06,30-60 cm,Subsoil,29.09,4.07,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Grid-08,74.530946,18.143573,450384.6,2006133.26,0-15 cm,Topsoil,31.97,4.48,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Grid-08,74.530946,18.143573,450384.6,2006133.26,15-30 cm,Subsurface,30.31,4.24,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Grid-08,74.530946,18.143573,450384.6,2006133.26,30-60 cm,Subsoil,29.07,4.07,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Grid-09,74.530715,18.143573,450360.17,2006133.32,0-15 cm,Topsoil,31.99,4.48,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Grid-09,74.530715,18.143573,450360.17,2006133.32,15-30 cm,Subsurface,30.34,4.25,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Grid-09,74.530715,18.143573,450360.17,2006133.32,30-60 cm,Subsoil,29.09,4.07,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Grid-10,74.530787,18.143562,450367.78,2006132.09,0-15 cm,Topsoil,32.0,4.48,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Grid-10,74.530787,18.143562,450367.78,2006132.09,15-30 cm,Subsurface,30.34,4.25,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Grid-10,74.530787,18.143562,450367.78,2006132.09,30-60 cm,Subsoil,29.1,4.07,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Grid-11,74.530697,18.14386,450358.35,2006165.08,0-15 cm,Topsoil,31.98,4.48,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Grid-11,74.530697,18.14386,450358.35,2006165.08,15-30 cm,Subsurface,30.32,4.24,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Grid-11,74.530697,18.14386,450358.35,2006165.08,30-60 cm,Subsoil,29.08,4.07,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Grid-12,74.530694,18.143972,450358.06,2006177.48,0-15 cm,Topsoil,31.98,4.48,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Grid-12,74.530694,18.143972,450358.06,2006177.48,15-30 cm,Subsurface,30.32,4.24,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Grid-12,74.530694,18.143972,450358.06,2006177.48,30-60 cm,Subsoil,29.08,4.07,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Grid-13,74.531019,18.143711,450392.36,2006148.51,0-15 cm,Topsoil,31.96,4.47,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Grid-13,74.531019,18.143711,450392.36,2006148.51,15-30 cm,Subsurface,30.31,4.24,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Grid-13,74.531019,18.143711,450392.36,2006148.51,30-60 cm,Subsoil,29.06,4.07,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 110,KVK-Grid-14,74.531149,18.144585,450406.36,2006245.18,0-15 cm,Topsoil,31.94,4.47,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 110,KVK-Grid-14,74.531149,18.144585,450406.36,2006245.18,15-30 cm,Subsurface,30.29,4.24,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 110,KVK-Grid-14,74.531149,18.144585,450406.36,2006245.18,30-60 cm,Subsoil,29.05,4.07,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Grid-15,74.531097,18.143709,450400.61,2006148.27,0-15 cm,Topsoil,31.97,4.48,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Grid-15,74.531097,18.143709,450400.61,2006148.27,15-30 cm,Subsurface,30.31,4.24,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Grid-15,74.531097,18.143709,450400.61,2006148.27,30-60 cm,Subsoil,29.06,4.07,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 110,KVK-Grid-16,74.531241,18.144581,450416.09,2006244.71,0-15 cm,Topsoil,31.94,4.47,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 110,KVK-Grid-16,74.531241,18.144581,450416.09,2006244.71,15-30 cm,Subsurface,30.29,4.24,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 110,KVK-Grid-16,74.531241,18.144581,450416.09,2006244.71,30-60 cm,Subsoil,29.05,4.07,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Grid-17,74.53086,18.143693,450375.54,2006146.56,0-15 cm,Topsoil,31.98,4.48,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Grid-17,74.53086,18.143693,450375.54,2006146.56,15-30 cm,Subsurface,30.32,4.24,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Grid-17,74.53086,18.143693,450375.54,2006146.56,30-60 cm,Subsoil,29.08,4.07,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 110,KVK-Grid-18,74.530798,18.144562,450369.23,2006242.73,0-15 cm,Topsoil,31.96,4.47,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 110,KVK-Grid-18,74.530798,18.144562,450369.23,2006242.73,15-30 cm,Subsurface,30.31,4.24,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 110,KVK-Grid-18,74.530798,18.144562,450369.23,2006242.73,30-60 cm,Subsoil,29.08,4.07,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Grid-19,74.53094,18.143704,450384.01,2006147.76,0-15 cm,Topsoil,31.96,4.47,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Grid-19,74.53094,18.143704,450384.01,2006147.76,15-30 cm,Subsurface,30.31,4.24,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Grid-19,74.53094,18.143704,450384.01,2006147.76,30-60 cm,Subsoil,29.06,4.07,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 110,KVK-Grid-20,74.530691,18.14456,450357.91,2006242.53,0-15 cm,Topsoil,31.97,4.48,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 110,KVK-Grid-20,74.530691,18.14456,450357.91,2006242.53,15-30 cm,Subsurface,30.32,4.24,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 110,KVK-Grid-20,74.530691,18.14456,450357.91,2006242.53,30-60 cm,Subsoil,29.08,4.07,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Grid-21,74.531173,18.14398,450408.73,2006178.23,0-15 cm,Topsoil,31.96,4.47,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Grid-21,74.531173,18.14398,450408.73,2006178.23,15-30 cm,Subsurface,30.3,4.24,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Grid-21,74.531173,18.14398,450408.73,2006178.23,30-60 cm,Subsoil,29.05,4.07,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 110,KVK-Grid-22,74.531015,18.144582,450392.19,2006244.88,0-15 cm,Topsoil,31.95,4.47,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 110,KVK-Grid-22,74.531015,18.144582,450392.19,2006244.88,15-30 cm,Subsurface,30.3,4.24,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 110,KVK-Grid-22,74.531015,18.144582,450392.19,2006244.88,30-60 cm,Subsoil,29.06,4.07,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Grid-23,74.531178,18.143878,450409.23,2006166.94,0-15 cm,Topsoil,31.96,4.47,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Grid-23,74.531178,18.143878,450409.23,2006166.94,15-30 cm,Subsurface,30.3,4.24,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Grid-23,74.531178,18.143878,450409.23,2006166.94,30-60 cm,Subsoil,29.06,4.07,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 110,KVK-Grid-24,74.53091,18.144578,450381.08,2006244.47,0-15 cm,Topsoil,31.95,4.47,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 110,KVK-Grid-24,74.53091,18.144578,450381.08,2006244.47,15-30 cm,Subsurface,30.3,4.24,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 110,KVK-Grid-24,74.53091,18.144578,450381.08,2006244.47,30-60 cm,Subsoil,29.07,4.07,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Grid-25,74.530703,18.143709,450358.94,2006148.37,0-15 cm,Topsoil,31.99,4.48,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Grid-25,74.530703,18.143709,450358.94,2006148.37,15-30 cm,Subsurface,30.33,4.25,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Grid-25,74.530703,18.143709,450358.94,2006148.37,30-60 cm,Subsoil,29.09,4.07,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Grid-26,74.530786,18.143704,450367.72,2006147.8,0-15 cm,Topsoil,31.99,4.48,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Grid-26,74.530786,18.143704,450367.72,2006147.8,15-30 cm,Subsurface,30.33,4.25,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Grid-26,74.530786,18.143704,450367.72,2006147.8,30-60 cm,Subsoil,29.09,4.07,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Grid-27,74.53119,18.143735,450410.46,2006151.12,0-15 cm,Topsoil,31.97,4.48,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Grid-27,74.53119,18.143735,450410.46,2006151.12,15-30 cm,Subsurface,30.31,4.24,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Grid-27,74.53119,18.143735,450410.46,2006151.12,30-60 cm,Subsoil,29.06,4.07,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Grid-28,74.531287,18.143743,450420.72,2006151.98,0-15 cm,Topsoil,31.95,4.47,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Grid-28,74.531287,18.143743,450420.72,2006151.98,15-30 cm,Subsurface,30.29,4.24,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Grid-28,74.531287,18.143743,450420.72,2006151.98,30-60 cm,Subsoil,29.04,4.07,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Grid-29,74.530795,18.143868,450368.71,2006165.94,0-15 cm,Topsoil,31.98,4.48,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Grid-29,74.530795,18.143868,450368.71,2006165.94,15-30 cm,Subsurface,30.33,4.25,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Grid-29,74.530795,18.143868,450368.71,2006165.94,30-60 cm,Subsoil,29.08,4.07,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Grid-30,74.530792,18.143972,450368.43,2006177.45,0-15 cm,Topsoil,31.98,4.48,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Grid-30,74.530792,18.143972,450368.43,2006177.45,15-30 cm,Subsurface,30.32,4.24,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Grid-30,74.530792,18.143972,450368.43,2006177.45,30-60 cm,Subsoil,29.08,4.07,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 110,KVK-Grid-31,74.531135,18.144718,450404.92,2006259.89,0-15 cm,Topsoil,31.94,4.47,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 110,KVK-Grid-31,74.531135,18.144718,450404.92,2006259.89,15-30 cm,Subsurface,30.3,4.24,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 110,KVK-Grid-31,74.531135,18.144718,450404.92,2006259.89,30-60 cm,Subsoil,29.06,4.07,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 110,KVK-Grid-32,74.531239,18.144703,450415.92,2006258.21,0-15 cm,Topsoil,31.95,4.47,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 110,KVK-Grid-32,74.531239,18.144703,450415.92,2006258.21,15-30 cm,Subsurface,30.3,4.24,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 110,KVK-Grid-32,74.531239,18.144703,450415.92,2006258.21,30-60 cm,Subsoil,29.06,4.07,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Grid-33,74.530809,18.144392,450370.34,2006223.91,0-15 cm,Topsoil,31.96,4.47,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Grid-33,74.530809,18.144392,450370.34,2006223.91,15-30 cm,Subsurface,30.31,4.24,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Grid-33,74.530809,18.144392,450370.34,2006223.91,30-60 cm,Subsoil,29.07,4.07,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Grid-34,74.530695,18.144381,450358.28,2006222.73,0-15 cm,Topsoil,31.97,4.48,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Grid-34,74.530695,18.144381,450358.28,2006222.73,15-30 cm,Subsurface,30.32,4.24,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Grid-34,74.530695,18.144381,450358.28,2006222.73,30-60 cm,Subsoil,29.08,4.07,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Grid-35,74.531141,18.144401,450405.46,2006224.82,0-15 cm,Topsoil,31.94,4.47,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Grid-35,74.531141,18.144401,450405.46,2006224.82,15-30 cm,Subsurface,30.28,4.24,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Grid-35,74.531141,18.144401,450405.46,2006224.82,30-60 cm,Subsoil,29.04,4.07,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Grid-36,74.531246,18.144412,450416.57,2006226.01,0-15 cm,Topsoil,31.94,4.47,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Grid-36,74.531246,18.144412,450416.57,2006226.01,15-30 cm,Subsurface,30.28,4.24,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 112,KVK-Grid-36,74.531246,18.144412,450416.57,2006226.01,30-60 cm,Subsoil,29.04,4.07,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 110,KVK-Grid-37,74.531016,18.144698,450392.33,2006257.71,0-15 cm,Topsoil,31.95,4.47,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 110,KVK-Grid-37,74.531016,18.144698,450392.33,2006257.71,15-30 cm,Subsurface,30.3,4.24,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 110,KVK-Grid-37,74.531016,18.144698,450392.33,2006257.71,30-60 cm,Subsoil,29.07,4.07,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 110,KVK-Grid-38,74.530901,18.14468,450380.16,2006255.75,0-15 cm,Topsoil,31.95,4.47,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 110,KVK-Grid-38,74.530901,18.14468,450380.16,2006255.75,15-30 cm,Subsurface,30.3,4.24,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 110,KVK-Grid-38,74.530901,18.14468,450380.16,2006255.75,30-60 cm,Subsoil,29.07,4.07,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 110,KVK-Grid-39,74.530795,18.144669,450368.94,2006254.56,0-15 cm,Topsoil,31.96,4.47,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 110,KVK-Grid-39,74.530795,18.144669,450368.94,2006254.56,15-30 cm,Subsurface,30.31,4.24,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 110,KVK-Grid-39,74.530795,18.144669,450368.94,2006254.56,30-60 cm,Subsoil,29.08,4.07,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 110,KVK-Grid-40,74.530686,18.144655,450357.41,2006253.05,0-15 cm,Topsoil,31.98,4.48,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 110,KVK-Grid-40,74.530686,18.144655,450357.41,2006253.05,15-30 cm,Subsurface,30.33,4.25,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal
+Ground_Truth_Field_Station,Gat 110,KVK-Grid-40,74.530686,18.144655,450357.41,2006253.05,30-60 cm,Subsoil,29.1,4.07,%,India Soil Grid (INSG) / ICAR-NBSS&LUP Portal

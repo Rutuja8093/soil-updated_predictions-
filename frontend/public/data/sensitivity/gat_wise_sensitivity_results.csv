@@ -1,0 +1,1520 @@
+crop_code,gat_no,area_ha,baseline_class,baseline_score,modal_class,modal_frequency_pct,baseline_retention_pct,s1_pct,s2_pct,s3_pct,n_pct,score_mean,score_std,score_min,score_max,uncertainty_entropy_pct,sensitivity_category
+sugarcane,1,3.92,S2,60.18,S2,54.9,54.9,0.0,54.9,45.1,0.0,60.23,1.88,54.4,66.3,49.65,High Sensitivity (Vulnerable)
+sugarcane,2,21.48,S3,56.74,S3,95.3,95.3,0.0,4.7,95.3,0.0,56.8,1.85,51.05,63.28,13.68,Low Sensitivity (Robust)
+sugarcane,4,0.11,S3,58.33,S3,78.7,78.7,0.0,21.3,78.7,0.0,58.4,1.99,51.84,64.96,37.36,Moderate Sensitivity
+sugarcane,5,0.24,S3,57.69,S3,86.8,86.8,0.0,13.2,86.8,0.0,57.76,2.03,51.03,64.27,28.14,Moderate Sensitivity
+sugarcane,6,0.91,S3,58.87,S3,71.6,71.6,0.0,28.4,71.6,0.0,58.94,1.99,52.52,65.53,43.04,Moderate Sensitivity
+sugarcane,7,0.64,S3,58.87,S3,71.6,71.6,0.0,28.4,71.6,0.0,58.94,1.99,52.52,65.53,43.04,Moderate Sensitivity
+sugarcane,8,1.53,S3,56.32,S3,97.8,97.8,0.0,2.2,97.8,0.0,56.38,1.82,50.62,62.99,7.63,Low Sensitivity (Robust)
+sugarcane,9,0.14,S3,56.74,S3,95.3,95.3,0.0,4.7,95.3,0.0,56.8,1.85,51.05,63.28,13.68,Low Sensitivity (Robust)
+sugarcane,10,0.66,S3,50.84,S3,100.0,100.0,0.0,0.0,100.0,0.0,50.9,2.04,44.77,58.2,-0.0,Low Sensitivity (Robust)
+sugarcane,11,5.52,S3,50.42,S3,100.0,100.0,0.0,0.0,100.0,0.0,50.47,2.03,44.45,57.83,-0.0,Low Sensitivity (Robust)
+sugarcane,13,1.71,S3,50.84,S3,100.0,100.0,0.0,0.0,100.0,0.0,50.9,2.04,44.77,58.2,-0.0,Low Sensitivity (Robust)
+sugarcane,14,2.47,S3,50.84,S3,100.0,100.0,0.0,0.0,100.0,0.0,50.9,2.04,44.77,58.2,-0.0,Low Sensitivity (Robust)
+sugarcane,15,0.72,S3,55.09,S3,99.5,99.5,0.0,0.5,99.5,0.0,55.15,1.74,49.79,60.85,2.27,Low Sensitivity (Robust)
+sugarcane,16,0.41,S3,50.95,S3,100.0,100.0,0.0,0.0,100.0,0.0,51.04,1.91,45.4,57.64,-0.0,Low Sensitivity (Robust)
+sugarcane,17,13.52,S3,50.83,S3,100.0,100.0,0.0,0.0,100.0,0.0,50.93,1.93,45.15,57.49,-0.0,Low Sensitivity (Robust)
+sugarcane,18,3.06,S3,50.83,S3,100.0,100.0,0.0,0.0,100.0,0.0,50.93,1.93,45.15,57.49,-0.0,Low Sensitivity (Robust)
+sugarcane,19,2.77,S3,56.2,S3,97.9,97.9,0.0,2.1,97.9,0.0,56.27,1.82,50.72,62.84,7.35,Low Sensitivity (Robust)
+sugarcane,20,3.2,S3,56.74,S3,95.3,95.3,0.0,4.7,95.3,0.0,56.8,1.85,51.05,63.28,13.68,Low Sensitivity (Robust)
+sugarcane,21,0.68,S3,56.74,S3,95.3,95.3,0.0,4.7,95.3,0.0,56.8,1.85,51.05,63.28,13.68,Low Sensitivity (Robust)
+sugarcane,22,5.95,S3,56.74,S3,95.3,95.3,0.0,4.7,95.3,0.0,56.8,1.85,51.05,63.28,13.68,Low Sensitivity (Robust)
+sugarcane,23,12.41,S2,64.75,S2,99.7,99.7,0.0,99.7,0.3,0.0,64.79,1.85,58.74,70.92,1.47,Low Sensitivity (Robust)
+sugarcane,24,13.78,S3,56.74,S3,95.3,95.3,0.0,4.7,95.3,0.0,56.8,1.85,51.05,63.28,13.68,Low Sensitivity (Robust)
+sugarcane,25,1.91,S2,64.75,S2,99.7,99.7,0.0,99.7,0.3,0.0,64.79,1.85,58.74,70.92,1.47,Low Sensitivity (Robust)
+sugarcane,26,1.06,S2,64.75,S2,99.7,99.7,0.0,99.7,0.3,0.0,64.79,1.85,58.74,70.92,1.47,Low Sensitivity (Robust)
+sugarcane,28,3.86,S2,64.75,S2,99.7,99.7,0.0,99.7,0.3,0.0,64.79,1.85,58.74,70.92,1.47,Low Sensitivity (Robust)
+sugarcane,29,17.22,S2,60.18,S2,54.9,54.9,0.0,54.9,45.1,0.0,60.23,1.88,54.4,66.3,49.65,High Sensitivity (Vulnerable)
+sugarcane,30,20.21,S2,64.75,S2,99.7,99.7,0.0,99.7,0.3,0.0,64.79,1.85,58.74,70.92,1.47,Low Sensitivity (Robust)
+sugarcane,31,12.55,S2,60.9,S2,68.2,68.2,0.0,68.2,31.8,0.0,60.89,2.04,54.36,67.42,45.11,Moderate Sensitivity
+sugarcane,32,15.89,S2,66.66,S2,100.0,100.0,0.0,100.0,0.0,0.0,66.66,1.97,60.18,73.32,-0.0,Low Sensitivity (Robust)
+sugarcane,33,3.88,S2,64.33,S2,99.4,99.4,0.0,99.4,0.6,0.0,64.36,1.83,58.32,70.63,2.65,Low Sensitivity (Robust)
+sugarcane,34,5.1,S2,64.33,S2,99.4,99.4,0.0,99.4,0.6,0.0,64.36,1.83,58.32,70.63,2.65,Low Sensitivity (Robust)
+sugarcane,35,84.05,S2,64.75,S2,99.7,99.7,0.0,99.7,0.3,0.0,64.79,1.85,58.74,70.92,1.47,Low Sensitivity (Robust)
+sugarcane,37,0.54,S3,56.74,S3,95.3,95.3,0.0,4.7,95.3,0.0,56.8,1.85,51.05,63.28,13.68,Low Sensitivity (Robust)
+sugarcane,38,6.15,S3,56.74,S3,95.3,95.3,0.0,4.7,95.3,0.0,56.8,1.85,51.05,63.28,13.68,Low Sensitivity (Robust)
+sugarcane,39,27.43,S2,63.79,S2,98.5,98.5,0.0,98.5,1.5,0.0,63.83,1.81,58.0,70.2,5.62,Low Sensitivity (Robust)
+sugarcane,39/A,12.59,S2,60.18,S2,54.9,54.9,0.0,54.9,45.1,0.0,60.23,1.88,54.4,66.3,49.65,High Sensitivity (Vulnerable)
+sugarcane,39/B,14.84,S2,60.18,S2,54.9,54.9,0.0,54.9,45.1,0.0,60.23,1.88,54.4,66.3,49.65,High Sensitivity (Vulnerable)
+sugarcane,40,1.57,S3,55.78,S3,98.7,98.7,0.0,1.3,98.7,0.0,55.84,1.79,50.3,62.56,5.0,Low Sensitivity (Robust)
+sugarcane,41,6.71,S3,56.32,S3,97.8,97.8,0.0,2.2,97.8,0.0,56.38,1.82,50.62,62.99,7.63,Low Sensitivity (Robust)
+sugarcane,42,1.33,S3,51.64,S3,100.0,100.0,0.0,0.0,100.0,0.0,51.74,1.95,45.93,59.34,-0.0,Low Sensitivity (Robust)
+sugarcane,43,16.41,S2,61.3,S2,77.1,77.1,0.0,77.1,22.9,0.0,61.37,1.86,55.37,68.24,38.81,Moderate Sensitivity
+sugarcane,44,1.56,S2,60.88,S2,70.0,70.0,0.0,70.0,30.0,0.0,60.94,1.84,54.94,67.95,44.06,Moderate Sensitivity
+sugarcane,45,1.73,S2,60.88,S2,70.0,70.0,0.0,70.0,30.0,0.0,60.94,1.84,54.94,67.95,44.06,Moderate Sensitivity
+sugarcane,46,5.86,S2,63.91,S2,99.0,99.0,0.0,99.0,1.0,0.0,63.94,1.84,57.89,70.35,4.04,Low Sensitivity (Robust)
+sugarcane,47,5.1,S3,59.96,S3,50.4,50.4,0.0,49.6,50.4,0.0,60.0,1.87,54.01,67.32,50.0,High Sensitivity (Vulnerable)
+sugarcane,48,10.14,S2,63.91,S2,99.0,99.0,0.0,99.0,1.0,0.0,63.94,1.84,57.89,70.35,4.04,Low Sensitivity (Robust)
+sugarcane,49,4.01,S2,64.33,S2,99.4,99.4,0.0,99.4,0.6,0.0,64.36,1.83,58.32,70.63,2.65,Low Sensitivity (Robust)
+sugarcane,50,20.9,S2,63.84,S2,98.7,98.7,0.0,98.7,1.3,0.0,63.9,1.8,58.32,69.54,5.0,Low Sensitivity (Robust)
+sugarcane,51,6.5,S2,64.75,S2,99.7,99.7,0.0,99.7,0.3,0.0,64.79,1.85,58.74,70.92,1.47,Low Sensitivity (Robust)
+sugarcane,52,14.71,S3,56.74,S3,95.3,95.3,0.0,4.7,95.3,0.0,56.8,1.85,51.05,63.28,13.68,Low Sensitivity (Robust)
+sugarcane,53,6.79,S3,56.74,S3,95.3,95.3,0.0,4.7,95.3,0.0,56.8,1.85,51.05,63.28,13.68,Low Sensitivity (Robust)
+sugarcane,54,7.43,S3,56.74,S3,95.3,95.3,0.0,4.7,95.3,0.0,56.8,1.85,51.05,63.28,13.68,Low Sensitivity (Robust)
+sugarcane,55,3.33,S2,67.42,S2,100.0,100.0,0.0,100.0,0.0,0.0,67.46,1.98,60.58,74.63,-0.0,Low Sensitivity (Robust)
+sugarcane,56,3.06,S2,64.75,S2,99.7,99.7,0.0,99.7,0.3,0.0,64.79,1.85,58.74,70.92,1.47,Low Sensitivity (Robust)
+sugarcane,57,12.61,S2,67.42,S2,100.0,100.0,0.0,100.0,0.0,0.0,67.46,1.98,60.58,74.63,-0.0,Low Sensitivity (Robust)
+sugarcane,58,9.92,S2,63.97,S2,98.0,98.0,0.0,98.0,2.0,0.0,64.04,2.0,57.21,71.09,7.07,Low Sensitivity (Robust)
+sugarcane,59,13.8,S2,67.42,S2,100.0,100.0,0.0,100.0,0.0,0.0,67.46,1.98,60.58,74.63,-0.0,Low Sensitivity (Robust)
+sugarcane,60,17.0,S3,56.74,S3,95.3,95.3,0.0,4.7,95.3,0.0,56.8,1.85,51.05,63.28,13.68,Low Sensitivity (Robust)
+sugarcane,61,6.11,S2,64.75,S2,99.7,99.7,0.0,99.7,0.3,0.0,64.79,1.85,58.74,70.92,1.47,Low Sensitivity (Robust)
+sugarcane,62,9.49,S2,67.42,S2,100.0,100.0,0.0,100.0,0.0,0.0,67.46,1.98,60.58,74.63,-0.0,Low Sensitivity (Robust)
+sugarcane,63,2.97,S2,61.3,S2,77.1,77.1,0.0,77.1,22.9,0.0,61.37,1.86,55.37,68.24,38.81,Moderate Sensitivity
+sugarcane,64,2.79,S2,61.3,S2,77.1,77.1,0.0,77.1,22.9,0.0,61.37,1.86,55.37,68.24,38.81,Moderate Sensitivity
+sugarcane,65,2.48,S2,67.42,S2,100.0,100.0,0.0,100.0,0.0,0.0,67.46,1.98,60.58,74.63,-0.0,Low Sensitivity (Robust)
+sugarcane,66,7.29,S2,67.42,S2,100.0,100.0,0.0,100.0,0.0,0.0,67.46,1.98,60.58,74.63,-0.0,Low Sensitivity (Robust)
+sugarcane,67,32.06,S2,64.33,S2,99.4,99.4,0.0,99.4,0.6,0.0,64.36,1.83,58.32,70.63,2.65,Low Sensitivity (Robust)
+sugarcane,67/A,13.79,S2,60.18,S2,54.9,54.9,0.0,54.9,45.1,0.0,60.23,1.88,54.4,66.3,49.65,High Sensitivity (Vulnerable)
+sugarcane,67/B,18.27,S2,60.18,S2,54.9,54.9,0.0,54.9,45.1,0.0,60.23,1.88,54.4,66.3,49.65,High Sensitivity (Vulnerable)
+sugarcane,68,7.66,S2,60.88,S2,70.0,70.0,0.0,70.0,30.0,0.0,60.94,1.84,54.94,67.95,44.06,Moderate Sensitivity
+sugarcane,69,12.05,S3,56.74,S3,95.3,95.3,0.0,4.7,95.3,0.0,56.8,1.85,51.05,63.28,13.68,Low Sensitivity (Robust)
+sugarcane,70,6.17,S3,56.74,S3,95.3,95.3,0.0,4.7,95.3,0.0,56.8,1.85,51.05,63.28,13.68,Low Sensitivity (Robust)
+sugarcane,71,7.77,S3,59.56,S3,60.4,60.4,0.0,39.6,60.4,0.0,59.62,1.78,54.09,66.09,48.43,High Sensitivity (Vulnerable)
+sugarcane,72,7.44,S3,55.9,S3,98.6,98.6,0.0,1.4,98.6,0.0,55.95,1.82,50.19,62.7,5.31,Low Sensitivity (Robust)
+sugarcane,73,20.15,S2,67.42,S2,100.0,100.0,0.0,100.0,0.0,0.0,67.46,1.98,60.58,74.63,-0.0,Low Sensitivity (Robust)
+sugarcane,74,5.8,S3,55.9,S3,98.6,98.6,0.0,1.4,98.6,0.0,55.95,1.82,50.19,62.7,5.31,Low Sensitivity (Robust)
+sugarcane,75,12.24,S2,64.75,S2,99.7,99.7,0.0,99.7,0.3,0.0,64.79,1.85,58.74,70.92,1.47,Low Sensitivity (Robust)
+sugarcane,76,9.43,S2,64.75,S2,99.7,99.7,0.0,99.7,0.3,0.0,64.79,1.85,58.74,70.92,1.47,Low Sensitivity (Robust)
+sugarcane,77,7.97,S2,63.97,S2,98.0,98.0,0.0,98.0,2.0,0.0,64.04,2.0,57.21,71.09,7.07,Low Sensitivity (Robust)
+sugarcane,78,5.7,S3,56.74,S3,95.3,95.3,0.0,4.7,95.3,0.0,56.8,1.85,51.05,63.28,13.68,Low Sensitivity (Robust)
+sugarcane,79,10.38,S3,56.32,S3,97.8,97.8,0.0,2.2,97.8,0.0,56.38,1.82,50.62,62.99,7.63,Low Sensitivity (Robust)
+sugarcane,80,3.64,S3,59.41,S3,60.8,60.8,0.0,39.2,60.8,0.0,59.47,2.02,52.88,66.1,48.3,High Sensitivity (Vulnerable)
+sugarcane,81,3.12,S3,59.41,S3,60.8,60.8,0.0,39.2,60.8,0.0,59.47,2.02,52.88,66.1,48.3,High Sensitivity (Vulnerable)
+sugarcane,82,43.78,S2,67.42,S2,100.0,100.0,0.0,100.0,0.0,0.0,67.46,1.98,60.58,74.63,-0.0,Low Sensitivity (Robust)
+sugarcane,83,12.25,S3,59.41,S3,60.8,60.8,0.0,39.2,60.8,0.0,59.47,2.02,52.88,66.1,48.3,High Sensitivity (Vulnerable)
+sugarcane,84,10.66,S3,59.41,S3,60.8,60.8,0.0,39.2,60.8,0.0,59.47,2.02,52.88,66.1,48.3,High Sensitivity (Vulnerable)
+sugarcane,85,6.6,S2,60.18,S2,54.9,54.9,0.0,54.9,45.1,0.0,60.23,1.88,54.4,66.3,49.65,High Sensitivity (Vulnerable)
+sugarcane,86,3.58,S2,60.18,S2,54.9,54.9,0.0,54.9,45.1,0.0,60.23,1.88,54.4,66.3,49.65,High Sensitivity (Vulnerable)
+sugarcane,87,4.71,S2,60.18,S2,54.9,54.9,0.0,54.9,45.1,0.0,60.23,1.88,54.4,66.3,49.65,High Sensitivity (Vulnerable)
+sugarcane,88,2.52,S2,60.18,S2,54.9,54.9,0.0,54.9,45.1,0.0,60.23,1.88,54.4,66.3,49.65,High Sensitivity (Vulnerable)
+sugarcane,89,1.87,S2,60.18,S2,54.9,54.9,0.0,54.9,45.1,0.0,60.23,1.88,54.4,66.3,49.65,High Sensitivity (Vulnerable)
+sugarcane,90,10.51,S2,60.18,S2,54.9,54.9,0.0,54.9,45.1,0.0,60.23,1.88,54.4,66.3,49.65,High Sensitivity (Vulnerable)
+sugarcane,91,2.54,S2,60.18,S2,54.9,54.9,0.0,54.9,45.1,0.0,60.23,1.88,54.4,66.3,49.65,High Sensitivity (Vulnerable)
+sugarcane,92,1.8,S2,60.18,S2,54.9,54.9,0.0,54.9,45.1,0.0,60.23,1.88,54.4,66.3,49.65,High Sensitivity (Vulnerable)
+sugarcane,93,2.65,S2,60.18,S2,54.9,54.9,0.0,54.9,45.1,0.0,60.23,1.88,54.4,66.3,49.65,High Sensitivity (Vulnerable)
+sugarcane,94,8.77,S2,60.26,S2,55.6,55.6,0.0,55.6,44.4,0.0,60.28,2.02,52.29,66.08,49.55,High Sensitivity (Vulnerable)
+sugarcane,95,5.41,S2,60.18,S2,54.9,54.9,0.0,54.9,45.1,0.0,60.23,1.88,54.4,66.3,49.65,High Sensitivity (Vulnerable)
+sugarcane,96,8.87,S3,59.28,S3,65.7,65.7,0.0,34.3,65.7,0.0,59.33,1.83,53.99,65.34,46.38,Moderate Sensitivity
+sugarcane,97,4.68,S2,60.96,S2,68.2,68.2,0.0,68.2,31.8,0.0,60.98,2.05,52.97,67.28,45.11,Moderate Sensitivity
+sugarcane,98,6.41,S2,62.08,S2,85.9,85.9,0.0,85.9,14.1,0.0,62.12,1.86,55.36,68.57,29.34,Moderate Sensitivity
+sugarcane,99,8.02,S2,60.05,S2,52.7,52.7,0.0,52.7,47.3,0.0,60.09,2.01,52.57,66.11,49.89,High Sensitivity (Vulnerable)
+sugarcane,100,5.18,S2,64.62,S2,99.1,99.1,0.0,99.1,0.9,0.0,64.65,1.98,57.32,70.76,3.7,Low Sensitivity (Robust)
+sugarcane,101,1.23,S3,56.74,S3,95.3,95.3,0.0,4.7,95.3,0.0,56.8,1.85,51.05,63.28,13.68,Low Sensitivity (Robust)
+sugarcane,102,9.79,S3,56.74,S3,95.3,95.3,0.0,4.7,95.3,0.0,56.8,1.85,51.05,63.28,13.68,Low Sensitivity (Robust)
+sugarcane,104,4.51,S3,56.74,S3,95.3,95.3,0.0,4.7,95.3,0.0,56.8,1.85,51.05,63.28,13.68,Low Sensitivity (Robust)
+sugarcane,105,1.51,S3,56.74,S3,95.3,95.3,0.0,4.7,95.3,0.0,56.8,1.85,51.05,63.28,13.68,Low Sensitivity (Robust)
+sugarcane,106,11.01,S2,64.62,S2,99.1,99.1,0.0,99.1,0.9,0.0,64.65,1.98,57.32,70.76,3.7,Low Sensitivity (Robust)
+sugarcane,107,4.43,S3,56.74,S3,95.3,95.3,0.0,4.7,95.3,0.0,56.8,1.85,51.05,63.28,13.68,Low Sensitivity (Robust)
+sugarcane,108,3.38,S3,58.11,S3,84.2,84.2,0.0,15.8,84.2,0.0,58.14,1.79,52.74,64.11,31.48,Moderate Sensitivity
+sugarcane,109,6.33,S3,59.41,S3,60.8,60.8,0.0,39.2,60.8,0.0,59.47,2.02,52.88,66.1,48.3,High Sensitivity (Vulnerable)
+sugarcane,110,4.75,S2,60.93,S2,66.3,66.3,0.0,66.3,33.7,0.0,60.95,2.17,51.82,66.47,46.1,Moderate Sensitivity
+sugarcane,111,10.7,S2,65.52,S2,99.8,99.8,0.0,99.8,0.2,0.0,65.55,2.02,57.72,71.92,1.04,Low Sensitivity (Robust)
+sugarcane,112,9.18,S2,61.78,S2,79.8,79.8,0.0,79.8,20.2,0.0,61.81,2.18,53.0,68.8,36.3,Moderate Sensitivity
+sugarcane,113,11.81,S3,57.51,S3,90.2,90.2,0.0,9.8,90.2,0.0,57.56,1.85,50.61,63.61,23.13,Low Sensitivity (Robust)
+sugarcane,114,2.31,S3,56.74,S3,95.3,95.3,0.0,4.7,95.3,0.0,56.8,1.85,51.05,63.28,13.68,Low Sensitivity (Robust)
+sugarcane,115,3.81,S2,60.96,S2,68.2,68.2,0.0,68.2,31.8,0.0,60.98,2.05,52.97,67.28,45.11,Moderate Sensitivity
+sugarcane,116,4.59,S3,57.51,S3,90.2,90.2,0.0,9.8,90.2,0.0,57.56,1.85,50.61,63.61,23.13,Low Sensitivity (Robust)
+sugarcane,117,2.4,S3,59.41,S3,60.8,60.8,0.0,39.2,60.8,0.0,59.47,2.02,52.88,66.1,48.3,High Sensitivity (Vulnerable)
+sugarcane,118,1.48,S3,59.41,S3,60.8,60.8,0.0,39.2,60.8,0.0,59.47,2.02,52.88,66.1,48.3,High Sensitivity (Vulnerable)
+sugarcane,119,6.86,S3,59.41,S3,60.8,60.8,0.0,39.2,60.8,0.0,59.47,2.02,52.88,66.1,48.3,High Sensitivity (Vulnerable)
+sugarcane,120,4.97,S2,64.62,S2,99.1,99.1,0.0,99.1,0.9,0.0,64.65,1.98,57.32,70.76,3.7,Low Sensitivity (Robust)
+sugarcane,121,3.27,S2,60.96,S2,68.2,68.2,0.0,68.2,31.8,0.0,60.98,2.05,52.97,67.28,45.11,Moderate Sensitivity
+sugarcane,122,7.45,S3,59.41,S3,60.8,60.8,0.0,39.2,60.8,0.0,59.47,2.02,52.88,66.1,48.3,High Sensitivity (Vulnerable)
+sugarcane,123,8.91,S2,60.18,S2,54.9,54.9,0.0,54.9,45.1,0.0,60.23,1.88,54.4,66.3,49.65,High Sensitivity (Vulnerable)
+sugarcane,124,13.95,S3,59.41,S3,60.8,60.8,0.0,39.2,60.8,0.0,59.47,2.02,52.88,66.1,48.3,High Sensitivity (Vulnerable)
+sugarcane,125,6.28,S3,59.41,S3,60.8,60.8,0.0,39.2,60.8,0.0,59.47,2.02,52.88,66.1,48.3,High Sensitivity (Vulnerable)
+sugarcane,126,6.82,S3,57.17,S3,89.9,89.9,0.0,10.1,89.9,0.0,57.26,2.07,50.54,65.02,23.61,Moderate Sensitivity
+sugarcane,127,2.49,S3,59.41,S3,60.8,60.8,0.0,39.2,60.8,0.0,59.47,2.02,52.88,66.1,48.3,High Sensitivity (Vulnerable)
+sugarcane,128,8.91,S3,59.41,S3,60.8,60.8,0.0,39.2,60.8,0.0,59.47,2.02,52.88,66.1,48.3,High Sensitivity (Vulnerable)
+sugarcane,129,10.63,S3,56.74,S3,95.3,95.3,0.0,4.7,95.3,0.0,56.8,1.85,51.05,63.28,13.68,Low Sensitivity (Robust)
+sugarcane,130,0.6,S3,57.17,S3,89.9,89.9,0.0,10.1,89.9,0.0,57.26,2.07,50.54,65.02,23.61,Moderate Sensitivity
+sugarcane,131,1.8,S3,56.74,S3,95.3,95.3,0.0,4.7,95.3,0.0,56.8,1.85,51.05,63.28,13.68,Low Sensitivity (Robust)
+sugarcane,132,2.74,S3,56.32,S3,97.8,97.8,0.0,2.2,97.8,0.0,56.38,1.82,50.62,62.99,7.63,Low Sensitivity (Robust)
+sugarcane,133,2.2,S3,59.41,S3,60.8,60.8,0.0,39.2,60.8,0.0,59.47,2.02,52.88,66.1,48.3,High Sensitivity (Vulnerable)
+sugarcane,134,0.81,S3,55.9,S3,98.6,98.6,0.0,1.4,98.6,0.0,55.95,1.82,50.19,62.7,5.31,Low Sensitivity (Robust)
+sugarcane,135,0.95,S3,55.9,S3,98.6,98.6,0.0,1.4,98.6,0.0,55.95,1.82,50.19,62.7,5.31,Low Sensitivity (Robust)
+sugarcane,136,3.02,S3,55.9,S3,98.6,98.6,0.0,1.4,98.6,0.0,55.95,1.82,50.19,62.7,5.31,Low Sensitivity (Robust)
+sugarcane,137,1.31,S3,59.41,S3,60.8,60.8,0.0,39.2,60.8,0.0,59.47,2.02,52.88,66.1,48.3,High Sensitivity (Vulnerable)
+sugarcane,138,1.17,S3,56.32,S3,97.8,97.8,0.0,2.2,97.8,0.0,56.38,1.82,50.62,62.99,7.63,Low Sensitivity (Robust)
+sugarcane,139,0.72,S3,56.32,S3,97.8,97.8,0.0,2.2,97.8,0.0,56.38,1.82,50.62,62.99,7.63,Low Sensitivity (Robust)
+sugarcane,140,0.75,S3,56.32,S3,97.8,97.8,0.0,2.2,97.8,0.0,56.38,1.82,50.62,62.99,7.63,Low Sensitivity (Robust)
+sugarcane,141,2.86,S3,56.32,S3,97.8,97.8,0.0,2.2,97.8,0.0,56.38,1.82,50.62,62.99,7.63,Low Sensitivity (Robust)
+sugarcane,142,3.01,S3,56.32,S3,97.8,97.8,0.0,2.2,97.8,0.0,56.38,1.82,50.62,62.99,7.63,Low Sensitivity (Robust)
+sugarcane,143,1.99,S3,52.6,S3,99.9,99.9,0.0,0.1,99.9,0.0,52.7,2.02,46.75,60.06,0.57,Low Sensitivity (Robust)
+sugarcane,144,2.16,S3,52.18,S3,100.0,100.0,0.0,0.0,100.0,0.0,52.27,1.99,46.2,59.77,-0.0,Low Sensitivity (Robust)
+sugarcane,145,0.78,S3,56.32,S3,97.8,97.8,0.0,2.2,97.8,0.0,56.38,1.82,50.62,62.99,7.63,Low Sensitivity (Robust)
+sugarcane,146,0.5,S3,56.32,S3,97.8,97.8,0.0,2.2,97.8,0.0,56.38,1.82,50.62,62.99,7.63,Low Sensitivity (Robust)
+sugarcane,147,0.19,S3,56.32,S3,97.8,97.8,0.0,2.2,97.8,0.0,56.38,1.82,50.62,62.99,7.63,Low Sensitivity (Robust)
+sugarcane,148,1.07,S3,56.32,S3,97.8,97.8,0.0,2.2,97.8,0.0,56.38,1.82,50.62,62.99,7.63,Low Sensitivity (Robust)
+sugarcane,149,1.51,S3,56.32,S3,97.8,97.8,0.0,2.2,97.8,0.0,56.38,1.82,50.62,62.99,7.63,Low Sensitivity (Robust)
+sugarcane,150,1.13,S3,56.32,S3,97.8,97.8,0.0,2.2,97.8,0.0,56.38,1.82,50.62,62.99,7.63,Low Sensitivity (Robust)
+sugarcane,151,0.58,S3,56.32,S3,97.8,97.8,0.0,2.2,97.8,0.0,56.38,1.82,50.62,62.99,7.63,Low Sensitivity (Robust)
+sugarcane,152,11.85,S3,53.23,S3,99.9,99.9,0.0,0.1,99.9,0.0,53.28,1.77,47.58,60.36,0.57,Low Sensitivity (Robust)
+sugarcane,153,0.95,S3,51.49,S3,100.0,100.0,0.0,0.0,100.0,0.0,51.54,1.7,46.35,57.88,-0.0,Low Sensitivity (Robust)
+sugarcane,154,0.19,S3,55.9,S3,98.6,98.6,0.0,1.4,98.6,0.0,55.95,1.82,50.19,62.7,5.31,Low Sensitivity (Robust)
+sugarcane,155,2.72,S3,56.74,S3,95.3,95.3,0.0,4.7,95.3,0.0,56.8,1.85,51.05,63.28,13.68,Low Sensitivity (Robust)
+sugarcane,156,0.61,S2,60.18,S2,54.9,54.9,0.0,54.9,45.1,0.0,60.23,1.88,54.4,66.3,49.65,High Sensitivity (Vulnerable)
+sugarcane,157,0.88,S2,60.18,S2,54.9,54.9,0.0,54.9,45.1,0.0,60.23,1.88,54.4,66.3,49.65,High Sensitivity (Vulnerable)
+sugarcane,159,0.84,S3,59.76,S3,54.5,54.5,0.0,45.5,54.5,0.0,59.8,1.85,53.99,65.96,49.71,High Sensitivity (Vulnerable)
+sugarcane,160,2.23,S2,64.75,S2,99.7,99.7,0.0,99.7,0.3,0.0,64.79,1.85,58.74,70.92,1.47,Low Sensitivity (Robust)
+sugarcane,161,0.12,S3,56.32,S3,97.8,97.8,0.0,2.2,97.8,0.0,56.38,1.82,50.62,62.99,7.63,Low Sensitivity (Robust)
+sugarcane,162,1.18,S3,55.9,S3,98.6,98.6,0.0,1.4,98.6,0.0,55.95,1.82,50.19,62.7,5.31,Low Sensitivity (Robust)
+sugarcane,163,0.99,S3,56.32,S3,97.8,97.8,0.0,2.2,97.8,0.0,56.38,1.82,50.62,62.99,7.63,Low Sensitivity (Robust)
+sugarcane,164,1.3,S3,56.74,S3,95.3,95.3,0.0,4.7,95.3,0.0,56.8,1.85,51.05,63.28,13.68,Low Sensitivity (Robust)
+sugarcane,165,1.69,S3,56.74,S3,95.3,95.3,0.0,4.7,95.3,0.0,56.8,1.85,51.05,63.28,13.68,Low Sensitivity (Robust)
+sugarcane,166,1.97,S3,56.32,S3,97.8,97.8,0.0,2.2,97.8,0.0,56.38,1.82,50.62,62.99,7.63,Low Sensitivity (Robust)
+sugarcane,167,0.21,S3,56.32,S3,97.8,97.8,0.0,2.2,97.8,0.0,56.38,1.82,50.62,62.99,7.63,Low Sensitivity (Robust)
+sugarcane,168,0.48,S3,56.74,S3,95.3,95.3,0.0,4.7,95.3,0.0,56.8,1.85,51.05,63.28,13.68,Low Sensitivity (Robust)
+sugarcane,169,0.72,S3,58.99,S3,70.1,70.1,0.0,29.9,70.1,0.0,59.04,1.99,52.46,65.73,44.0,Moderate Sensitivity
+sugarcane,170,0.44,S3,58.99,S3,70.1,70.1,0.0,29.9,70.1,0.0,59.04,1.99,52.46,65.73,44.0,Moderate Sensitivity
+sugarcane,171,0.8,S3,58.99,S3,70.1,70.1,0.0,29.9,70.1,0.0,59.04,1.99,52.46,65.73,44.0,Moderate Sensitivity
+sugarcane,172,0.99,S3,59.41,S3,60.8,60.8,0.0,39.2,60.8,0.0,59.47,2.02,52.88,66.1,48.3,High Sensitivity (Vulnerable)
+sugarcane,173,0.15,S3,59.41,S3,60.8,60.8,0.0,39.2,60.8,0.0,59.47,2.02,52.88,66.1,48.3,High Sensitivity (Vulnerable)
+sugarcane,174,0.4,S3,59.41,S3,60.8,60.8,0.0,39.2,60.8,0.0,59.47,2.02,52.88,66.1,48.3,High Sensitivity (Vulnerable)
+sugarcane,175,0.59,S3,59.41,S3,60.8,60.8,0.0,39.2,60.8,0.0,59.47,2.02,52.88,66.1,48.3,High Sensitivity (Vulnerable)
+sugarcane,176,0.71,S3,59.41,S3,60.8,60.8,0.0,39.2,60.8,0.0,59.47,2.02,52.88,66.1,48.3,High Sensitivity (Vulnerable)
+sugarcane,177,0.83,S3,59.41,S3,60.8,60.8,0.0,39.2,60.8,0.0,59.47,2.02,52.88,66.1,48.3,High Sensitivity (Vulnerable)
+sugarcane,179,3.01,S2,60.18,S2,54.9,54.9,0.0,54.9,45.1,0.0,60.23,1.88,54.4,66.3,49.65,High Sensitivity (Vulnerable)
+sugarcane,180,4.57,S2,60.18,S2,54.9,54.9,0.0,54.9,45.1,0.0,60.23,1.88,54.4,66.3,49.65,High Sensitivity (Vulnerable)
+sugarcane,181,0.57,S3,59.41,S3,60.8,60.8,0.0,39.2,60.8,0.0,59.47,2.02,52.88,66.1,48.3,High Sensitivity (Vulnerable)
+sugarcane,182,0.3,S3,59.41,S3,60.8,60.8,0.0,39.2,60.8,0.0,59.47,2.02,52.88,66.1,48.3,High Sensitivity (Vulnerable)
+sugarcane,183,0.25,S3,56.74,S3,95.3,95.3,0.0,4.7,95.3,0.0,56.8,1.85,51.05,63.28,13.68,Low Sensitivity (Robust)
+sugarcane,184,0.25,S3,56.74,S3,95.3,95.3,0.0,4.7,95.3,0.0,56.8,1.85,51.05,63.28,13.68,Low Sensitivity (Robust)
+sugarcane,185,0.05,S3,59.41,S3,60.8,60.8,0.0,39.2,60.8,0.0,59.47,2.02,52.88,66.1,48.3,High Sensitivity (Vulnerable)
+sugarcane,186,0.03,S3,59.41,S3,60.8,60.8,0.0,39.2,60.8,0.0,59.47,2.02,52.88,66.1,48.3,High Sensitivity (Vulnerable)
+sugarcane,187,0.28,S3,59.41,S3,60.8,60.8,0.0,39.2,60.8,0.0,59.47,2.02,52.88,66.1,48.3,High Sensitivity (Vulnerable)
+sugarcane,188,0.39,S3,56.74,S3,95.3,95.3,0.0,4.7,95.3,0.0,56.8,1.85,51.05,63.28,13.68,Low Sensitivity (Robust)
+sugarcane,189,0.21,S3,59.41,S3,60.8,60.8,0.0,39.2,60.8,0.0,59.47,2.02,52.88,66.1,48.3,High Sensitivity (Vulnerable)
+sugarcane,190,0.46,S3,56.74,S3,95.3,95.3,0.0,4.7,95.3,0.0,56.8,1.85,51.05,63.28,13.68,Low Sensitivity (Robust)
+sugarcane,191,0.34,S3,56.74,S3,95.3,95.3,0.0,4.7,95.3,0.0,56.8,1.85,51.05,63.28,13.68,Low Sensitivity (Robust)
+sugarcane,192,0.27,S3,56.74,S3,95.3,95.3,0.0,4.7,95.3,0.0,56.8,1.85,51.05,63.28,13.68,Low Sensitivity (Robust)
+sugarcane,193,0.05,S3,59.41,S3,60.8,60.8,0.0,39.2,60.8,0.0,59.47,2.02,52.88,66.1,48.3,High Sensitivity (Vulnerable)
+sugarcane,194,0.03,S3,59.41,S3,60.8,60.8,0.0,39.2,60.8,0.0,59.47,2.02,52.88,66.1,48.3,High Sensitivity (Vulnerable)
+sugarcane,195,0.3,S3,59.41,S3,60.8,60.8,0.0,39.2,60.8,0.0,59.47,2.02,52.88,66.1,48.3,High Sensitivity (Vulnerable)
+sugarcane,196,0.04,S3,59.41,S3,60.8,60.8,0.0,39.2,60.8,0.0,59.47,2.02,52.88,66.1,48.3,High Sensitivity (Vulnerable)
+sugarcane,197,2.49,S3,56.74,S3,95.3,95.3,0.0,4.7,95.3,0.0,56.8,1.85,51.05,63.28,13.68,Low Sensitivity (Robust)
+sugarcane,198,0.13,S3,59.41,S3,60.8,60.8,0.0,39.2,60.8,0.0,59.47,2.02,52.88,66.1,48.3,High Sensitivity (Vulnerable)
+sugarcane,200,0.09,S3,59.41,S3,60.8,60.8,0.0,39.2,60.8,0.0,59.47,2.02,52.88,66.1,48.3,High Sensitivity (Vulnerable)
+sugarcane,201,0.18,S3,56.74,S3,95.3,95.3,0.0,4.7,95.3,0.0,56.8,1.85,51.05,63.28,13.68,Low Sensitivity (Robust)
+sugarcane,202,0.44,S3,59.41,S3,60.8,60.8,0.0,39.2,60.8,0.0,59.47,2.02,52.88,66.1,48.3,High Sensitivity (Vulnerable)
+sugarcane,203,0.36,S3,58.87,S3,71.6,71.6,0.0,28.4,71.6,0.0,58.94,1.99,52.52,65.53,43.04,Moderate Sensitivity
+sugarcane,204,0.36,S3,59.41,S3,60.8,60.8,0.0,39.2,60.8,0.0,59.47,2.02,52.88,66.1,48.3,High Sensitivity (Vulnerable)
+sugarcane,205,0.18,S3,59.41,S3,60.8,60.8,0.0,39.2,60.8,0.0,59.47,2.02,52.88,66.1,48.3,High Sensitivity (Vulnerable)
+sugarcane,206,0.33,S3,58.87,S3,71.6,71.6,0.0,28.4,71.6,0.0,58.94,1.99,52.52,65.53,43.04,Moderate Sensitivity
+sugarcane,207,0.11,S3,59.41,S3,60.8,60.8,0.0,39.2,60.8,0.0,59.47,2.02,52.88,66.1,48.3,High Sensitivity (Vulnerable)
+sugarcane,208,0.92,S3,59.41,S3,60.8,60.8,0.0,39.2,60.8,0.0,59.47,2.02,52.88,66.1,48.3,High Sensitivity (Vulnerable)
+sugarcane,209,0.29,S3,59.41,S3,60.8,60.8,0.0,39.2,60.8,0.0,59.47,2.02,52.88,66.1,48.3,High Sensitivity (Vulnerable)
+sugarcane,210,0.46,S3,58.87,S3,71.6,71.6,0.0,28.4,71.6,0.0,58.94,1.99,52.52,65.53,43.04,Moderate Sensitivity
+sugarcane,211,0.48,S3,58.87,S3,71.6,71.6,0.0,28.4,71.6,0.0,58.94,1.99,52.52,65.53,43.04,Moderate Sensitivity
+sugarcane,212,0.47,S3,58.87,S3,71.6,71.6,0.0,28.4,71.6,0.0,58.94,1.99,52.52,65.53,43.04,Moderate Sensitivity
+sugarcane,213,0.11,S3,59.41,S3,60.8,60.8,0.0,39.2,60.8,0.0,59.47,2.02,52.88,66.1,48.3,High Sensitivity (Vulnerable)
+sugarcane,214,3.41,S3,59.41,S3,60.8,60.8,0.0,39.2,60.8,0.0,59.47,2.02,52.88,66.1,48.3,High Sensitivity (Vulnerable)
+sugarcane,215,2.31,S3,58.87,S3,71.6,71.6,0.0,28.4,71.6,0.0,58.94,1.99,52.52,65.53,43.04,Moderate Sensitivity
+sugarcane,217,4.06,S3,50.42,S3,100.0,100.0,0.0,0.0,100.0,0.0,50.47,2.03,44.45,57.83,-0.0,Low Sensitivity (Robust)
+sugarcane,218,0.3,S3,56.32,S3,97.8,97.8,0.0,2.2,97.8,0.0,56.38,1.82,50.62,62.99,7.63,Low Sensitivity (Robust)
+sugarcane,219,4.15,S2,64.98,S2,99.4,99.4,0.0,99.4,0.6,0.0,65.01,2.01,57.55,71.32,2.65,Low Sensitivity (Robust)
+sugarcane,220,0.29,S3,59.41,S3,60.8,60.8,0.0,39.2,60.8,0.0,59.47,2.02,52.88,66.1,48.3,High Sensitivity (Vulnerable)
+sugarcane,221,1.77,S3,59.41,S3,60.8,60.8,0.0,39.2,60.8,0.0,59.47,2.02,52.88,66.1,48.3,High Sensitivity (Vulnerable)
+sugarcane,222,1.67,S3,56.74,S3,95.3,95.3,0.0,4.7,95.3,0.0,56.8,1.85,51.05,63.28,13.68,Low Sensitivity (Robust)
+pomegranate,1,3.92,S3,57.22,S2,69.1,30.9,0.0,69.1,30.9,0.0,60.93,1.95,54.87,67.12,44.6,High Sensitivity (Vulnerable)
+pomegranate,2,21.48,S3,53.95,S3,88.8,88.8,0.0,11.2,88.8,0.0,57.67,1.92,51.1,63.43,25.3,Moderate Sensitivity
+pomegranate,4,0.11,S3,54.72,S3,78.6,78.6,0.0,21.4,78.6,0.0,58.43,2.01,51.39,64.95,37.45,Moderate Sensitivity
+pomegranate,5,0.24,S3,53.75,S3,88.8,88.8,0.0,11.2,88.8,0.0,57.45,2.05,50.77,64.1,25.3,Moderate Sensitivity
+pomegranate,6,0.91,S3,55.53,S3,64.3,64.3,0.0,35.7,64.3,0.0,59.25,2.02,51.9,65.65,47.01,High Sensitivity (Vulnerable)
+pomegranate,7,0.64,S3,55.53,S3,64.3,64.3,0.0,35.7,64.3,0.0,59.25,2.02,51.9,65.65,47.01,High Sensitivity (Vulnerable)
+pomegranate,8,1.53,S3,53.95,S3,88.8,88.8,0.0,11.2,88.8,0.0,57.67,1.92,51.1,63.43,25.3,Moderate Sensitivity
+pomegranate,9,0.14,S3,53.95,S3,88.8,88.8,0.0,11.2,88.8,0.0,57.67,1.92,51.1,63.43,25.3,Moderate Sensitivity
+pomegranate,10,0.66,S3,48.79,S3,100.0,100.0,0.0,0.0,100.0,0.0,52.51,2.13,45.26,59.08,-0.0,Low Sensitivity (Robust)
+pomegranate,11,5.52,S3,48.79,S3,100.0,100.0,0.0,0.0,100.0,0.0,52.51,2.13,45.26,59.08,-0.0,Low Sensitivity (Robust)
+pomegranate,13,1.71,S3,48.79,S3,100.0,100.0,0.0,0.0,100.0,0.0,52.51,2.13,45.26,59.08,-0.0,Low Sensitivity (Robust)
+pomegranate,14,2.47,S3,48.79,S3,100.0,100.0,0.0,0.0,100.0,0.0,52.51,2.13,45.26,59.08,-0.0,Low Sensitivity (Robust)
+pomegranate,15,0.72,S3,52.26,S3,98.8,98.8,0.0,1.2,98.8,0.0,55.97,1.82,49.51,61.47,4.69,Low Sensitivity (Robust)
+pomegranate,16,0.41,S3,48.33,S3,100.0,100.0,0.0,0.0,100.0,0.0,52.06,1.98,44.95,57.88,-0.0,Low Sensitivity (Robust)
+pomegranate,17,13.52,S3,47.52,S3,100.0,100.0,0.0,0.0,100.0,0.0,51.24,1.96,44.44,56.85,-0.0,Low Sensitivity (Robust)
+pomegranate,18,3.06,S3,47.52,S3,100.0,100.0,0.0,0.0,100.0,0.0,51.24,1.96,44.44,56.85,-0.0,Low Sensitivity (Robust)
+pomegranate,19,2.77,S3,53.14,S3,94.9,94.9,0.0,5.1,94.9,0.0,56.85,1.87,50.58,62.65,14.53,Low Sensitivity (Robust)
+pomegranate,20,3.2,S3,53.95,S3,88.8,88.8,0.0,11.2,88.8,0.0,57.67,1.92,51.1,63.43,25.3,Moderate Sensitivity
+pomegranate,21,0.68,S3,53.95,S3,88.8,88.8,0.0,11.2,88.8,0.0,57.67,1.92,51.1,63.43,25.3,Moderate Sensitivity
+pomegranate,22,5.95,S3,53.95,S3,88.8,88.8,0.0,11.2,88.8,0.0,57.67,1.92,51.1,63.43,25.3,Moderate Sensitivity
+pomegranate,23,12.41,S2,61.52,S2,99.5,99.5,0.0,99.5,0.5,0.0,65.23,1.94,59.08,71.78,2.27,Low Sensitivity (Robust)
+pomegranate,24,13.78,S3,53.95,S3,88.8,88.8,0.0,11.2,88.8,0.0,57.67,1.92,51.1,63.43,25.3,Moderate Sensitivity
+pomegranate,25,1.91,S2,61.52,S2,99.5,99.5,0.0,99.5,0.5,0.0,65.23,1.94,59.08,71.78,2.27,Low Sensitivity (Robust)
+pomegranate,26,1.06,S2,61.52,S2,99.5,99.5,0.0,99.5,0.5,0.0,65.23,1.94,59.08,71.78,2.27,Low Sensitivity (Robust)
+pomegranate,28,3.86,S2,61.52,S2,99.5,99.5,0.0,99.5,0.5,0.0,65.23,1.94,59.08,71.78,2.27,Low Sensitivity (Robust)
+pomegranate,29,17.22,S3,57.22,S2,69.1,30.9,0.0,69.1,30.9,0.0,60.93,1.95,54.87,67.12,44.6,High Sensitivity (Vulnerable)
+pomegranate,30,20.21,S2,61.52,S2,99.5,99.5,0.0,99.5,0.5,0.0,65.23,1.94,59.08,71.78,2.27,Low Sensitivity (Robust)
+pomegranate,31,12.55,S3,58.73,S2,87.8,12.2,0.0,87.8,12.2,0.0,62.42,2.11,55.36,70.27,26.75,High Sensitivity (Vulnerable)
+pomegranate,32,15.89,S2,63.91,S2,100.0,100.0,0.0,100.0,0.0,0.0,67.61,2.06,60.74,74.5,-0.0,Low Sensitivity (Robust)
+pomegranate,33,3.88,S2,61.52,S2,99.5,99.5,0.0,99.5,0.5,0.0,65.23,1.94,59.08,71.78,2.27,Low Sensitivity (Robust)
+pomegranate,34,5.1,S2,61.52,S2,99.5,99.5,0.0,99.5,0.5,0.0,65.23,1.94,59.08,71.78,2.27,Low Sensitivity (Robust)
+pomegranate,35,84.05,S2,61.52,S2,99.5,99.5,0.0,99.5,0.5,0.0,65.23,1.94,59.08,71.78,2.27,Low Sensitivity (Robust)
+pomegranate,37,0.54,S3,53.95,S3,88.8,88.8,0.0,11.2,88.8,0.0,57.67,1.92,51.1,63.43,25.3,Moderate Sensitivity
+pomegranate,38,6.15,S3,53.95,S3,88.8,88.8,0.0,11.2,88.8,0.0,57.67,1.92,51.1,63.43,25.3,Moderate Sensitivity
+pomegranate,39,27.43,S2,60.71,S2,98.6,98.6,0.0,98.6,1.4,0.0,64.41,1.9,58.54,70.75,5.31,Low Sensitivity (Robust)
+pomegranate,39/A,12.59,S3,57.22,S2,69.1,30.9,0.0,69.1,30.9,0.0,60.93,1.95,54.87,67.12,44.6,High Sensitivity (Vulnerable)
+pomegranate,39/B,14.84,S3,57.22,S2,69.1,30.9,0.0,69.1,30.9,0.0,60.93,1.95,54.87,67.12,44.6,High Sensitivity (Vulnerable)
+pomegranate,40,1.57,S3,53.14,S3,94.9,94.9,0.0,5.1,94.9,0.0,56.85,1.87,50.58,62.65,14.53,Low Sensitivity (Robust)
+pomegranate,41,6.71,S3,53.95,S3,88.8,88.8,0.0,11.2,88.8,0.0,57.67,1.92,51.1,63.43,25.3,Moderate Sensitivity
+pomegranate,42,1.33,S3,49.21,S3,100.0,100.0,0.0,0.0,100.0,0.0,52.94,2.02,46.02,58.91,-0.0,Low Sensitivity (Robust)
+pomegranate,43,16.41,S3,58.24,S2,84.6,15.4,0.0,84.6,15.4,0.0,61.97,1.93,55.86,68.79,30.99,High Sensitivity (Vulnerable)
+pomegranate,44,1.56,S3,58.24,S2,84.6,15.4,0.0,84.6,15.4,0.0,61.97,1.93,55.86,68.79,30.99,High Sensitivity (Vulnerable)
+pomegranate,45,1.73,S3,58.24,S2,84.6,15.4,0.0,84.6,15.4,0.0,61.97,1.93,55.86,68.79,30.99,High Sensitivity (Vulnerable)
+pomegranate,46,5.86,S2,61.52,S2,99.5,99.5,0.0,99.5,0.5,0.0,65.23,1.94,59.08,71.78,2.27,Low Sensitivity (Robust)
+pomegranate,47,5.1,S3,58.24,S2,84.6,15.4,0.0,84.6,15.4,0.0,61.97,1.93,55.86,68.79,30.99,High Sensitivity (Vulnerable)
+pomegranate,48,10.14,S2,61.52,S2,99.5,99.5,0.0,99.5,0.5,0.0,65.23,1.94,59.08,71.78,2.27,Low Sensitivity (Robust)
+pomegranate,49,4.01,S2,61.52,S2,99.5,99.5,0.0,99.5,0.5,0.0,65.23,1.94,59.08,71.78,2.27,Low Sensitivity (Robust)
+pomegranate,50,20.9,S2,60.48,S2,97.9,97.9,0.0,97.9,2.1,0.0,64.18,1.89,58.36,70.81,7.35,Low Sensitivity (Robust)
+pomegranate,51,6.5,S2,61.52,S2,99.5,99.5,0.0,99.5,0.5,0.0,65.23,1.94,59.08,71.78,2.27,Low Sensitivity (Robust)
+pomegranate,52,14.71,S3,53.95,S3,88.8,88.8,0.0,11.2,88.8,0.0,57.67,1.92,51.1,63.43,25.3,Moderate Sensitivity
+pomegranate,53,6.79,S3,53.95,S3,88.8,88.8,0.0,11.2,88.8,0.0,57.67,1.92,51.1,63.43,25.3,Moderate Sensitivity
+pomegranate,54,7.43,S3,53.95,S3,88.8,88.8,0.0,11.2,88.8,0.0,57.67,1.92,51.1,63.43,25.3,Moderate Sensitivity
+pomegranate,55,3.33,S2,63.91,S2,100.0,100.0,0.0,100.0,0.0,0.0,67.63,2.05,60.7,74.43,-0.0,Low Sensitivity (Robust)
+pomegranate,56,3.06,S2,61.52,S2,99.5,99.5,0.0,99.5,0.5,0.0,65.23,1.94,59.08,71.78,2.27,Low Sensitivity (Robust)
+pomegranate,57,12.61,S2,63.91,S2,100.0,100.0,0.0,100.0,0.0,0.0,67.63,2.05,60.7,74.43,-0.0,Low Sensitivity (Robust)
+pomegranate,58,9.92,S2,60.64,S2,98.0,98.0,0.0,98.0,2.0,0.0,64.37,2.06,57.28,71.44,7.07,Low Sensitivity (Robust)
+pomegranate,59,13.8,S2,63.91,S2,100.0,100.0,0.0,100.0,0.0,0.0,67.63,2.05,60.7,74.43,-0.0,Low Sensitivity (Robust)
+pomegranate,60,17.0,S3,53.95,S3,88.8,88.8,0.0,11.2,88.8,0.0,57.67,1.92,51.1,63.43,25.3,Moderate Sensitivity
+pomegranate,61,6.11,S2,61.52,S2,99.5,99.5,0.0,99.5,0.5,0.0,65.23,1.94,59.08,71.78,2.27,Low Sensitivity (Robust)
+pomegranate,62,9.49,S2,63.91,S2,100.0,100.0,0.0,100.0,0.0,0.0,67.63,2.05,60.7,74.43,-0.0,Low Sensitivity (Robust)
+pomegranate,63,2.97,S3,58.24,S2,84.6,15.4,0.0,84.6,15.4,0.0,61.97,1.93,55.86,68.79,30.99,High Sensitivity (Vulnerable)
+pomegranate,64,2.79,S3,58.24,S2,84.6,15.4,0.0,84.6,15.4,0.0,61.97,1.93,55.86,68.79,30.99,High Sensitivity (Vulnerable)
+pomegranate,65,2.48,S2,63.91,S2,100.0,100.0,0.0,100.0,0.0,0.0,67.63,2.05,60.7,74.43,-0.0,Low Sensitivity (Robust)
+pomegranate,66,7.29,S2,63.91,S2,100.0,100.0,0.0,100.0,0.0,0.0,67.63,2.05,60.7,74.43,-0.0,Low Sensitivity (Robust)
+pomegranate,67,32.06,S2,61.52,S2,99.5,99.5,0.0,99.5,0.5,0.0,65.23,1.94,59.08,71.78,2.27,Low Sensitivity (Robust)
+pomegranate,67/A,13.79,S3,57.22,S2,69.1,30.9,0.0,69.1,30.9,0.0,60.93,1.95,54.87,67.12,44.6,High Sensitivity (Vulnerable)
+pomegranate,67/B,18.27,S3,57.22,S2,69.1,30.9,0.0,69.1,30.9,0.0,60.93,1.95,54.87,67.12,44.6,High Sensitivity (Vulnerable)
+pomegranate,68,7.66,S3,58.24,S2,84.6,15.4,0.0,84.6,15.4,0.0,61.97,1.93,55.86,68.79,30.99,High Sensitivity (Vulnerable)
+pomegranate,69,12.05,S3,53.95,S3,88.8,88.8,0.0,11.2,88.8,0.0,57.67,1.92,51.1,63.43,25.3,Moderate Sensitivity
+pomegranate,70,6.17,S3,53.95,S3,88.8,88.8,0.0,11.2,88.8,0.0,57.67,1.92,51.1,63.43,25.3,Moderate Sensitivity
+pomegranate,71,7.77,S3,57.21,S2,69.8,30.2,0.0,69.8,30.2,0.0,60.92,1.88,54.96,67.37,44.19,High Sensitivity (Vulnerable)
+pomegranate,72,7.44,S3,53.95,S3,88.8,88.8,0.0,11.2,88.8,0.0,57.67,1.92,51.1,63.43,25.3,Moderate Sensitivity
+pomegranate,73,20.15,S2,63.91,S2,100.0,100.0,0.0,100.0,0.0,0.0,67.63,2.05,60.7,74.43,-0.0,Low Sensitivity (Robust)
+pomegranate,74,5.8,S3,53.95,S3,88.8,88.8,0.0,11.2,88.8,0.0,57.67,1.92,51.1,63.43,25.3,Moderate Sensitivity
+pomegranate,75,12.24,S2,61.52,S2,99.5,99.5,0.0,99.5,0.5,0.0,65.23,1.94,59.08,71.78,2.27,Low Sensitivity (Robust)
+pomegranate,76,9.43,S2,61.52,S2,99.5,99.5,0.0,99.5,0.5,0.0,65.23,1.94,59.08,71.78,2.27,Low Sensitivity (Robust)
+pomegranate,77,7.97,S2,60.64,S2,98.0,98.0,0.0,98.0,2.0,0.0,64.37,2.06,57.28,71.44,7.07,Low Sensitivity (Robust)
+pomegranate,78,5.7,S3,53.95,S3,88.8,88.8,0.0,11.2,88.8,0.0,57.67,1.92,51.1,63.43,25.3,Moderate Sensitivity
+pomegranate,79,10.38,S3,53.95,S3,88.8,88.8,0.0,11.2,88.8,0.0,57.67,1.92,51.1,63.43,25.3,Moderate Sensitivity
+pomegranate,80,3.64,S3,56.34,S2,50.4,49.6,0.0,50.4,49.6,0.0,60.07,2.07,52.42,66.36,50.0,High Sensitivity (Vulnerable)
+pomegranate,81,3.12,S3,56.34,S2,50.4,49.6,0.0,50.4,49.6,0.0,60.07,2.07,52.42,66.36,50.0,High Sensitivity (Vulnerable)
+pomegranate,82,43.78,S2,63.91,S2,100.0,100.0,0.0,100.0,0.0,0.0,67.63,2.05,60.7,74.43,-0.0,Low Sensitivity (Robust)
+pomegranate,83,12.25,S3,56.34,S2,50.4,49.6,0.0,50.4,49.6,0.0,60.07,2.07,52.42,66.36,50.0,High Sensitivity (Vulnerable)
+pomegranate,84,10.66,S3,56.34,S2,50.4,49.6,0.0,50.4,49.6,0.0,60.07,2.07,52.42,66.36,50.0,High Sensitivity (Vulnerable)
+pomegranate,85,6.6,S3,57.22,S2,69.1,30.9,0.0,69.1,30.9,0.0,60.93,1.95,54.87,67.12,44.6,High Sensitivity (Vulnerable)
+pomegranate,86,3.58,S3,57.22,S2,69.1,30.9,0.0,69.1,30.9,0.0,60.93,1.95,54.87,67.12,44.6,High Sensitivity (Vulnerable)
+pomegranate,87,4.71,S3,57.22,S2,69.1,30.9,0.0,69.1,30.9,0.0,60.93,1.95,54.87,67.12,44.6,High Sensitivity (Vulnerable)
+pomegranate,88,2.52,S3,57.22,S2,69.1,30.9,0.0,69.1,30.9,0.0,60.93,1.95,54.87,67.12,44.6,High Sensitivity (Vulnerable)
+pomegranate,89,1.87,S3,57.22,S2,69.1,30.9,0.0,69.1,30.9,0.0,60.93,1.95,54.87,67.12,44.6,High Sensitivity (Vulnerable)
+pomegranate,90,10.51,S3,57.22,S2,69.1,30.9,0.0,69.1,30.9,0.0,60.93,1.95,54.87,67.12,44.6,High Sensitivity (Vulnerable)
+pomegranate,91,2.54,S3,57.22,S2,69.1,30.9,0.0,69.1,30.9,0.0,60.93,1.95,54.87,67.12,44.6,High Sensitivity (Vulnerable)
+pomegranate,92,1.8,S3,57.22,S2,69.1,30.9,0.0,69.1,30.9,0.0,60.93,1.95,54.87,67.12,44.6,High Sensitivity (Vulnerable)
+pomegranate,93,2.65,S3,57.22,S2,69.1,30.9,0.0,69.1,30.9,0.0,60.93,1.95,54.87,67.12,44.6,High Sensitivity (Vulnerable)
+pomegranate,94,8.77,S3,57.22,S2,66.0,34.0,0.0,66.0,34.0,0.0,60.91,2.07,52.75,67.56,46.24,High Sensitivity (Vulnerable)
+pomegranate,95,5.41,S3,57.22,S2,69.1,30.9,0.0,69.1,30.9,0.0,60.93,1.95,54.87,67.12,44.6,High Sensitivity (Vulnerable)
+pomegranate,96,8.87,S3,56.19,S3,53.4,53.4,0.0,46.6,53.4,0.0,59.88,1.9,53.94,66.23,49.83,High Sensitivity (Vulnerable)
+pomegranate,97,4.68,S3,58.1,S2,79.9,20.1,0.0,79.9,20.1,0.0,61.79,2.11,53.62,68.2,36.2,High Sensitivity (Vulnerable)
+pomegranate,98,6.41,S3,59.12,S2,93.0,7.0,0.0,93.0,7.0,0.0,62.83,1.93,55.89,69.13,18.3,High Sensitivity (Vulnerable)
+pomegranate,99,8.02,S3,57.07,S2,63.5,36.5,0.0,63.5,36.5,0.0,60.74,2.07,53.13,67.11,47.34,High Sensitivity (Vulnerable)
+pomegranate,100,5.18,S2,61.36,S2,99.4,99.4,0.0,99.4,0.6,0.0,65.04,2.06,57.63,71.24,2.65,Low Sensitivity (Robust)
+pomegranate,101,1.23,S3,53.95,S3,88.8,88.8,0.0,11.2,88.8,0.0,57.67,1.92,51.1,63.43,25.3,Moderate Sensitivity
+pomegranate,102,9.79,S3,53.95,S3,88.8,88.8,0.0,11.2,88.8,0.0,57.67,1.92,51.1,63.43,25.3,Moderate Sensitivity
+pomegranate,104,4.51,S3,53.95,S3,88.8,88.8,0.0,11.2,88.8,0.0,57.67,1.92,51.1,63.43,25.3,Moderate Sensitivity
+pomegranate,105,1.51,S3,53.95,S3,88.8,88.8,0.0,11.2,88.8,0.0,57.67,1.92,51.1,63.43,25.3,Moderate Sensitivity
+pomegranate,106,11.01,S2,61.36,S2,99.4,99.4,0.0,99.4,0.6,0.0,65.04,2.06,57.63,71.24,2.65,Low Sensitivity (Robust)
+pomegranate,107,4.43,S3,53.95,S3,88.8,88.8,0.0,11.2,88.8,0.0,57.67,1.92,51.1,63.43,25.3,Moderate Sensitivity
+pomegranate,108,3.38,S3,55.53,S3,66.2,66.2,0.0,33.8,66.2,0.0,59.23,1.87,53.31,65.36,46.14,Moderate Sensitivity
+pomegranate,109,6.33,S3,56.34,S2,50.4,49.6,0.0,50.4,49.6,0.0,60.07,2.07,52.42,66.36,50.0,High Sensitivity (Vulnerable)
+pomegranate,110,4.75,S3,57.76,S2,74.2,25.8,0.0,74.2,25.8,0.0,61.45,2.2,52.19,67.53,41.19,High Sensitivity (Vulnerable)
+pomegranate,111,10.7,S2,62.4,S2,99.6,99.6,0.0,99.6,0.4,0.0,66.09,2.09,58.12,72.12,1.88,Low Sensitivity (Robust)
+pomegranate,112,9.18,S3,58.71,S2,85.4,14.6,0.0,85.4,14.6,0.0,62.4,2.19,53.6,68.32,29.99,High Sensitivity (Vulnerable)
+pomegranate,113,11.81,S3,54.83,S3,77.3,77.3,0.0,22.7,77.3,0.0,58.53,1.92,51.39,64.05,38.64,Moderate Sensitivity
+pomegranate,114,2.31,S3,53.95,S3,88.8,88.8,0.0,11.2,88.8,0.0,57.67,1.92,51.1,63.43,25.3,Moderate Sensitivity
+pomegranate,115,3.81,S3,58.1,S2,79.9,20.1,0.0,79.9,20.1,0.0,61.79,2.11,53.62,68.2,36.2,High Sensitivity (Vulnerable)
+pomegranate,116,4.59,S3,54.83,S3,77.3,77.3,0.0,22.7,77.3,0.0,58.53,1.92,51.39,64.05,38.64,Moderate Sensitivity
+pomegranate,117,2.4,S3,56.34,S2,50.4,49.6,0.0,50.4,49.6,0.0,60.07,2.07,52.42,66.36,50.0,High Sensitivity (Vulnerable)
+pomegranate,118,1.48,S3,56.34,S2,50.4,49.6,0.0,50.4,49.6,0.0,60.07,2.07,52.42,66.36,50.0,High Sensitivity (Vulnerable)
+pomegranate,119,6.86,S3,56.34,S2,50.4,49.6,0.0,50.4,49.6,0.0,60.07,2.07,52.42,66.36,50.0,High Sensitivity (Vulnerable)
+pomegranate,120,4.97,S2,61.36,S2,99.4,99.4,0.0,99.4,0.6,0.0,65.04,2.06,57.63,71.24,2.65,Low Sensitivity (Robust)
+pomegranate,121,3.27,S3,58.1,S2,79.9,20.1,0.0,79.9,20.1,0.0,61.79,2.11,53.62,68.2,36.2,High Sensitivity (Vulnerable)
+pomegranate,122,7.45,S3,56.34,S2,50.4,49.6,0.0,50.4,49.6,0.0,60.07,2.07,52.42,66.36,50.0,High Sensitivity (Vulnerable)
+pomegranate,123,8.91,S3,57.22,S2,69.1,30.9,0.0,69.1,30.9,0.0,60.93,1.95,54.87,67.12,44.6,High Sensitivity (Vulnerable)
+pomegranate,124,13.95,S3,56.34,S2,50.4,49.6,0.0,50.4,49.6,0.0,60.07,2.07,52.42,66.36,50.0,High Sensitivity (Vulnerable)
+pomegranate,125,6.28,S3,56.34,S2,50.4,49.6,0.0,50.4,49.6,0.0,60.07,2.07,52.42,66.36,50.0,High Sensitivity (Vulnerable)
+pomegranate,126,6.82,S3,54.31,S3,82.7,82.7,0.0,17.3,82.7,0.0,58.06,2.12,51.34,65.19,33.23,Moderate Sensitivity
+pomegranate,127,2.49,S3,56.34,S2,50.4,49.6,0.0,50.4,49.6,0.0,60.07,2.07,52.42,66.36,50.0,High Sensitivity (Vulnerable)
+pomegranate,128,8.91,S3,56.34,S2,50.4,49.6,0.0,50.4,49.6,0.0,60.07,2.07,52.42,66.36,50.0,High Sensitivity (Vulnerable)
+pomegranate,129,10.63,S3,53.95,S3,88.8,88.8,0.0,11.2,88.8,0.0,57.67,1.92,51.1,63.43,25.3,Moderate Sensitivity
+pomegranate,130,0.6,S3,54.31,S3,82.7,82.7,0.0,17.3,82.7,0.0,58.06,2.12,51.34,65.19,33.23,Moderate Sensitivity
+pomegranate,131,1.8,S3,53.95,S3,88.8,88.8,0.0,11.2,88.8,0.0,57.67,1.92,51.1,63.43,25.3,Moderate Sensitivity
+pomegranate,132,2.74,S3,53.95,S3,88.8,88.8,0.0,11.2,88.8,0.0,57.67,1.92,51.1,63.43,25.3,Moderate Sensitivity
+pomegranate,133,2.2,S3,56.34,S2,50.4,49.6,0.0,50.4,49.6,0.0,60.07,2.07,52.42,66.36,50.0,High Sensitivity (Vulnerable)
+pomegranate,134,0.81,S3,53.95,S3,88.8,88.8,0.0,11.2,88.8,0.0,57.67,1.92,51.1,63.43,25.3,Moderate Sensitivity
+pomegranate,135,0.95,S3,53.95,S3,88.8,88.8,0.0,11.2,88.8,0.0,57.67,1.92,51.1,63.43,25.3,Moderate Sensitivity
+pomegranate,136,3.02,S3,53.95,S3,88.8,88.8,0.0,11.2,88.8,0.0,57.67,1.92,51.1,63.43,25.3,Moderate Sensitivity
+pomegranate,137,1.31,S3,56.34,S2,50.4,49.6,0.0,50.4,49.6,0.0,60.07,2.07,52.42,66.36,50.0,High Sensitivity (Vulnerable)
+pomegranate,138,1.17,S3,53.95,S3,88.8,88.8,0.0,11.2,88.8,0.0,57.67,1.92,51.1,63.43,25.3,Moderate Sensitivity
+pomegranate,139,0.72,S3,53.95,S3,88.8,88.8,0.0,11.2,88.8,0.0,57.67,1.92,51.1,63.43,25.3,Moderate Sensitivity
+pomegranate,140,0.75,S3,53.95,S3,88.8,88.8,0.0,11.2,88.8,0.0,57.67,1.92,51.1,63.43,25.3,Moderate Sensitivity
+pomegranate,141,2.86,S3,53.95,S3,88.8,88.8,0.0,11.2,88.8,0.0,57.67,1.92,51.1,63.43,25.3,Moderate Sensitivity
+pomegranate,142,3.01,S3,53.95,S3,88.8,88.8,0.0,11.2,88.8,0.0,57.67,1.92,51.1,63.43,25.3,Moderate Sensitivity
+pomegranate,143,1.99,S3,50.02,S3,100.0,100.0,0.0,0.0,100.0,0.0,53.76,2.07,46.54,59.83,-0.0,Low Sensitivity (Robust)
+pomegranate,144,2.16,S3,50.02,S3,100.0,100.0,0.0,0.0,100.0,0.0,53.76,2.07,46.54,59.83,-0.0,Low Sensitivity (Robust)
+pomegranate,145,0.78,S3,53.95,S3,88.8,88.8,0.0,11.2,88.8,0.0,57.67,1.92,51.1,63.43,25.3,Moderate Sensitivity
+pomegranate,146,0.5,S3,53.95,S3,88.8,88.8,0.0,11.2,88.8,0.0,57.67,1.92,51.1,63.43,25.3,Moderate Sensitivity
+pomegranate,147,0.19,S3,53.95,S3,88.8,88.8,0.0,11.2,88.8,0.0,57.67,1.92,51.1,63.43,25.3,Moderate Sensitivity
+pomegranate,148,1.07,S3,53.95,S3,88.8,88.8,0.0,11.2,88.8,0.0,57.67,1.92,51.1,63.43,25.3,Moderate Sensitivity
+pomegranate,149,1.51,S3,53.95,S3,88.8,88.8,0.0,11.2,88.8,0.0,57.67,1.92,51.1,63.43,25.3,Moderate Sensitivity
+pomegranate,150,1.13,S3,53.95,S3,88.8,88.8,0.0,11.2,88.8,0.0,57.67,1.92,51.1,63.43,25.3,Moderate Sensitivity
+pomegranate,151,0.58,S3,53.95,S3,88.8,88.8,0.0,11.2,88.8,0.0,57.67,1.92,51.1,63.43,25.3,Moderate Sensitivity
+pomegranate,152,11.85,S3,51.55,S3,99.3,99.3,0.0,0.7,99.3,0.0,55.27,1.87,49.15,61.1,3.01,Low Sensitivity (Robust)
+pomegranate,153,0.95,S3,48.16,S3,100.0,100.0,0.0,0.0,100.0,0.0,51.9,1.67,46.46,57.36,-0.0,Low Sensitivity (Robust)
+pomegranate,154,0.19,S3,53.95,S3,88.8,88.8,0.0,11.2,88.8,0.0,57.67,1.92,51.1,63.43,25.3,Moderate Sensitivity
+pomegranate,155,2.72,S3,53.95,S3,88.8,88.8,0.0,11.2,88.8,0.0,57.67,1.92,51.1,63.43,25.3,Moderate Sensitivity
+pomegranate,156,0.61,S3,57.22,S2,69.1,30.9,0.0,69.1,30.9,0.0,60.93,1.95,54.87,67.12,44.6,High Sensitivity (Vulnerable)
+pomegranate,157,0.88,S3,57.22,S2,69.1,30.9,0.0,69.1,30.9,0.0,60.93,1.95,54.87,67.12,44.6,High Sensitivity (Vulnerable)
+pomegranate,159,0.84,S3,57.22,S2,69.1,30.9,0.0,69.1,30.9,0.0,60.93,1.95,54.87,67.12,44.6,High Sensitivity (Vulnerable)
+pomegranate,160,2.23,S2,61.52,S2,99.5,99.5,0.0,99.5,0.5,0.0,65.23,1.94,59.08,71.78,2.27,Low Sensitivity (Robust)
+pomegranate,161,0.12,S3,53.95,S3,88.8,88.8,0.0,11.2,88.8,0.0,57.67,1.92,51.1,63.43,25.3,Moderate Sensitivity
+pomegranate,162,1.18,S3,53.95,S3,88.8,88.8,0.0,11.2,88.8,0.0,57.67,1.92,51.1,63.43,25.3,Moderate Sensitivity
+pomegranate,163,0.99,S3,53.95,S3,88.8,88.8,0.0,11.2,88.8,0.0,57.67,1.92,51.1,63.43,25.3,Moderate Sensitivity
+pomegranate,164,1.3,S3,53.95,S3,88.8,88.8,0.0,11.2,88.8,0.0,57.67,1.92,51.1,63.43,25.3,Moderate Sensitivity
+pomegranate,165,1.69,S3,53.95,S3,88.8,88.8,0.0,11.2,88.8,0.0,57.67,1.92,51.1,63.43,25.3,Moderate Sensitivity
+pomegranate,166,1.97,S3,53.95,S3,88.8,88.8,0.0,11.2,88.8,0.0,57.67,1.92,51.1,63.43,25.3,Moderate Sensitivity
+pomegranate,167,0.21,S3,53.95,S3,88.8,88.8,0.0,11.2,88.8,0.0,57.67,1.92,51.1,63.43,25.3,Moderate Sensitivity
+pomegranate,168,0.48,S3,53.95,S3,88.8,88.8,0.0,11.2,88.8,0.0,57.67,1.92,51.1,63.43,25.3,Moderate Sensitivity
+pomegranate,169,0.72,S3,56.34,S2,50.4,49.6,0.0,50.4,49.6,0.0,60.07,2.07,52.42,66.36,50.0,High Sensitivity (Vulnerable)
+pomegranate,170,0.44,S3,56.34,S2,50.4,49.6,0.0,50.4,49.6,0.0,60.07,2.07,52.42,66.36,50.0,High Sensitivity (Vulnerable)
+pomegranate,171,0.8,S3,56.34,S2,50.4,49.6,0.0,50.4,49.6,0.0,60.07,2.07,52.42,66.36,50.0,High Sensitivity (Vulnerable)
+pomegranate,172,0.99,S3,56.34,S2,50.4,49.6,0.0,50.4,49.6,0.0,60.07,2.07,52.42,66.36,50.0,High Sensitivity (Vulnerable)
+pomegranate,173,0.15,S3,56.34,S2,50.4,49.6,0.0,50.4,49.6,0.0,60.07,2.07,52.42,66.36,50.0,High Sensitivity (Vulnerable)
+pomegranate,174,0.4,S3,56.34,S2,50.4,49.6,0.0,50.4,49.6,0.0,60.07,2.07,52.42,66.36,50.0,High Sensitivity (Vulnerable)
+pomegranate,175,0.59,S3,56.34,S2,50.4,49.6,0.0,50.4,49.6,0.0,60.07,2.07,52.42,66.36,50.0,High Sensitivity (Vulnerable)
+pomegranate,176,0.71,S3,56.34,S2,50.4,49.6,0.0,50.4,49.6,0.0,60.07,2.07,52.42,66.36,50.0,High Sensitivity (Vulnerable)
+pomegranate,177,0.83,S3,56.34,S2,50.4,49.6,0.0,50.4,49.6,0.0,60.07,2.07,52.42,66.36,50.0,High Sensitivity (Vulnerable)
+pomegranate,179,3.01,S3,57.22,S2,69.1,30.9,0.0,69.1,30.9,0.0,60.93,1.95,54.87,67.12,44.6,High Sensitivity (Vulnerable)
+pomegranate,180,4.57,S3,57.22,S2,69.1,30.9,0.0,69.1,30.9,0.0,60.93,1.95,54.87,67.12,44.6,High Sensitivity (Vulnerable)
+pomegranate,181,0.57,S3,56.34,S2,50.4,49.6,0.0,50.4,49.6,0.0,60.07,2.07,52.42,66.36,50.0,High Sensitivity (Vulnerable)
+pomegranate,182,0.3,S3,56.34,S2,50.4,49.6,0.0,50.4,49.6,0.0,60.07,2.07,52.42,66.36,50.0,High Sensitivity (Vulnerable)
+pomegranate,183,0.25,S3,53.95,S3,88.8,88.8,0.0,11.2,88.8,0.0,57.67,1.92,51.1,63.43,25.3,Moderate Sensitivity
+pomegranate,184,0.25,S3,53.95,S3,88.8,88.8,0.0,11.2,88.8,0.0,57.67,1.92,51.1,63.43,25.3,Moderate Sensitivity
+pomegranate,185,0.05,S3,56.34,S2,50.4,49.6,0.0,50.4,49.6,0.0,60.07,2.07,52.42,66.36,50.0,High Sensitivity (Vulnerable)
+pomegranate,186,0.03,S3,56.34,S2,50.4,49.6,0.0,50.4,49.6,0.0,60.07,2.07,52.42,66.36,50.0,High Sensitivity (Vulnerable)
+pomegranate,187,0.28,S3,56.34,S2,50.4,49.6,0.0,50.4,49.6,0.0,60.07,2.07,52.42,66.36,50.0,High Sensitivity (Vulnerable)
+pomegranate,188,0.39,S3,53.95,S3,88.8,88.8,0.0,11.2,88.8,0.0,57.67,1.92,51.1,63.43,25.3,Moderate Sensitivity
+pomegranate,189,0.21,S3,56.34,S2,50.4,49.6,0.0,50.4,49.6,0.0,60.07,2.07,52.42,66.36,50.0,High Sensitivity (Vulnerable)
+pomegranate,190,0.46,S3,53.95,S3,88.8,88.8,0.0,11.2,88.8,0.0,57.67,1.92,51.1,63.43,25.3,Moderate Sensitivity
+pomegranate,191,0.34,S3,53.95,S3,88.8,88.8,0.0,11.2,88.8,0.0,57.67,1.92,51.1,63.43,25.3,Moderate Sensitivity
+pomegranate,192,0.27,S3,53.95,S3,88.8,88.8,0.0,11.2,88.8,0.0,57.67,1.92,51.1,63.43,25.3,Moderate Sensitivity
+pomegranate,193,0.05,S3,56.34,S2,50.4,49.6,0.0,50.4,49.6,0.0,60.07,2.07,52.42,66.36,50.0,High Sensitivity (Vulnerable)
+pomegranate,194,0.03,S3,56.34,S2,50.4,49.6,0.0,50.4,49.6,0.0,60.07,2.07,52.42,66.36,50.0,High Sensitivity (Vulnerable)
+pomegranate,195,0.3,S3,56.34,S2,50.4,49.6,0.0,50.4,49.6,0.0,60.07,2.07,52.42,66.36,50.0,High Sensitivity (Vulnerable)
+pomegranate,196,0.04,S3,56.34,S2,50.4,49.6,0.0,50.4,49.6,0.0,60.07,2.07,52.42,66.36,50.0,High Sensitivity (Vulnerable)
+pomegranate,197,2.49,S3,53.95,S3,88.8,88.8,0.0,11.2,88.8,0.0,57.67,1.92,51.1,63.43,25.3,Moderate Sensitivity
+pomegranate,198,0.13,S3,56.34,S2,50.4,49.6,0.0,50.4,49.6,0.0,60.07,2.07,52.42,66.36,50.0,High Sensitivity (Vulnerable)
+pomegranate,200,0.09,S3,56.34,S2,50.4,49.6,0.0,50.4,49.6,0.0,60.07,2.07,52.42,66.36,50.0,High Sensitivity (Vulnerable)
+pomegranate,201,0.18,S3,53.95,S3,88.8,88.8,0.0,11.2,88.8,0.0,57.67,1.92,51.1,63.43,25.3,Moderate Sensitivity
+pomegranate,202,0.44,S3,56.34,S2,50.4,49.6,0.0,50.4,49.6,0.0,60.07,2.07,52.42,66.36,50.0,High Sensitivity (Vulnerable)
+pomegranate,203,0.36,S3,55.53,S3,64.3,64.3,0.0,35.7,64.3,0.0,59.25,2.02,51.9,65.65,47.01,High Sensitivity (Vulnerable)
+pomegranate,204,0.36,S3,56.34,S2,50.4,49.6,0.0,50.4,49.6,0.0,60.07,2.07,52.42,66.36,50.0,High Sensitivity (Vulnerable)
+pomegranate,205,0.18,S3,56.34,S2,50.4,49.6,0.0,50.4,49.6,0.0,60.07,2.07,52.42,66.36,50.0,High Sensitivity (Vulnerable)
+pomegranate,206,0.33,S3,55.53,S3,64.3,64.3,0.0,35.7,64.3,0.0,59.25,2.02,51.9,65.65,47.01,High Sensitivity (Vulnerable)
+pomegranate,207,0.11,S3,56.34,S2,50.4,49.6,0.0,50.4,49.6,0.0,60.07,2.07,52.42,66.36,50.0,High Sensitivity (Vulnerable)
+pomegranate,208,0.92,S3,56.34,S2,50.4,49.6,0.0,50.4,49.6,0.0,60.07,2.07,52.42,66.36,50.0,High Sensitivity (Vulnerable)
+pomegranate,209,0.29,S3,56.34,S2,50.4,49.6,0.0,50.4,49.6,0.0,60.07,2.07,52.42,66.36,50.0,High Sensitivity (Vulnerable)
+pomegranate,210,0.46,S3,55.53,S3,64.3,64.3,0.0,35.7,64.3,0.0,59.25,2.02,51.9,65.65,47.01,High Sensitivity (Vulnerable)
+pomegranate,211,0.48,S3,55.53,S3,64.3,64.3,0.0,35.7,64.3,0.0,59.25,2.02,51.9,65.65,47.01,High Sensitivity (Vulnerable)
+pomegranate,212,0.47,S3,55.53,S3,64.3,64.3,0.0,35.7,64.3,0.0,59.25,2.02,51.9,65.65,47.01,High Sensitivity (Vulnerable)
+pomegranate,213,0.11,S3,56.34,S2,50.4,49.6,0.0,50.4,49.6,0.0,60.07,2.07,52.42,66.36,50.0,High Sensitivity (Vulnerable)
+pomegranate,214,3.41,S3,56.34,S2,50.4,49.6,0.0,50.4,49.6,0.0,60.07,2.07,52.42,66.36,50.0,High Sensitivity (Vulnerable)
+pomegranate,215,2.31,S3,55.53,S3,64.3,64.3,0.0,35.7,64.3,0.0,59.25,2.02,51.9,65.65,47.01,High Sensitivity (Vulnerable)
+pomegranate,217,4.06,S3,48.79,S3,100.0,100.0,0.0,0.0,100.0,0.0,52.51,2.13,45.26,59.08,-0.0,Low Sensitivity (Robust)
+pomegranate,218,0.3,S3,53.95,S3,88.8,88.8,0.0,11.2,88.8,0.0,57.67,1.92,51.1,63.43,25.3,Moderate Sensitivity
+pomegranate,219,4.15,S2,61.59,S2,99.4,99.4,0.0,99.4,0.6,0.0,65.28,2.05,57.79,71.1,2.65,Low Sensitivity (Robust)
+pomegranate,220,0.29,S3,56.34,S2,50.4,49.6,0.0,50.4,49.6,0.0,60.07,2.07,52.42,66.36,50.0,High Sensitivity (Vulnerable)
+pomegranate,221,1.77,S3,56.34,S2,50.4,49.6,0.0,50.4,49.6,0.0,60.07,2.07,52.42,66.36,50.0,High Sensitivity (Vulnerable)
+pomegranate,222,1.67,S3,53.95,S3,88.8,88.8,0.0,11.2,88.8,0.0,57.67,1.92,51.1,63.43,25.3,Moderate Sensitivity
+soybean,1,3.92,S3,56.89,S2,78.1,21.9,0.0,78.1,21.9,0.0,61.56,1.99,54.79,67.38,37.92,High Sensitivity (Vulnerable)
+soybean,2,21.48,S3,54.14,S3,72.5,72.5,0.0,27.5,72.5,0.0,58.82,1.98,52.47,64.69,42.43,Moderate Sensitivity
+soybean,4,0.11,S3,54.77,S3,60.4,60.4,0.0,39.6,60.4,0.0,59.46,2.06,52.93,65.74,48.43,High Sensitivity (Vulnerable)
+soybean,5,0.24,S3,53.91,S3,74.2,74.2,0.0,25.8,74.2,0.0,58.61,2.1,51.91,64.83,41.19,Moderate Sensitivity
+soybean,6,0.91,S3,55.49,S2,54.8,45.2,0.0,54.8,45.2,0.0,60.17,2.06,53.4,66.51,49.67,High Sensitivity (Vulnerable)
+soybean,7,0.64,S3,55.49,S2,54.8,45.2,0.0,54.8,45.2,0.0,60.17,2.06,53.4,66.51,49.67,High Sensitivity (Vulnerable)
+soybean,8,1.53,S3,53.56,S3,82.6,82.6,0.0,17.4,82.6,0.0,58.24,1.93,52.02,64.13,33.34,Moderate Sensitivity
+soybean,9,0.14,S3,54.14,S3,72.5,72.5,0.0,27.5,72.5,0.0,58.82,1.98,52.47,64.69,42.43,Moderate Sensitivity
+soybean,10,0.66,S3,48.54,S3,99.8,99.8,0.0,0.2,99.8,0.0,53.22,2.12,45.93,60.35,1.04,Low Sensitivity (Robust)
+soybean,11,5.52,S3,47.95,S3,100.0,100.0,0.0,0.0,100.0,0.0,52.64,2.1,45.47,59.82,-0.0,Low Sensitivity (Robust)
+soybean,13,1.71,S3,48.54,S3,99.8,99.8,0.0,0.2,99.8,0.0,53.22,2.12,45.93,60.35,1.04,Low Sensitivity (Robust)
+soybean,14,2.47,S3,48.54,S3,99.8,99.8,0.0,0.2,99.8,0.0,53.22,2.12,45.93,60.35,1.04,Low Sensitivity (Robust)
+soybean,15,0.72,S3,52.08,S3,96.4,96.4,0.0,3.6,96.4,0.0,56.75,1.84,50.91,62.11,11.18,Low Sensitivity (Robust)
+soybean,16,0.41,S3,48.79,S3,100.0,100.0,0.0,0.0,100.0,0.0,53.47,1.97,46.85,58.93,-0.0,Low Sensitivity (Robust)
+soybean,17,13.52,S3,48.65,S3,100.0,100.0,0.0,0.0,100.0,0.0,53.35,2.01,46.59,58.94,-0.0,Low Sensitivity (Robust)
+soybean,18,3.06,S3,48.65,S3,100.0,100.0,0.0,0.0,100.0,0.0,53.35,2.01,46.59,58.94,-0.0,Low Sensitivity (Robust)
+soybean,19,2.77,S3,53.43,S3,83.2,83.2,0.0,16.8,83.2,0.0,58.11,1.94,52.03,63.87,32.66,Moderate Sensitivity
+soybean,20,3.2,S3,54.14,S3,72.5,72.5,0.0,27.5,72.5,0.0,58.82,1.98,52.47,64.69,42.43,Moderate Sensitivity
+soybean,21,0.68,S3,54.14,S3,72.5,72.5,0.0,27.5,72.5,0.0,58.82,1.98,52.47,64.69,42.43,Moderate Sensitivity
+soybean,22,5.95,S3,54.14,S3,72.5,72.5,0.0,27.5,72.5,0.0,58.82,1.98,52.47,64.69,42.43,Moderate Sensitivity
+soybean,23,12.41,S2,61.07,S2,99.5,99.5,0.0,99.5,0.5,0.0,65.74,1.99,59.83,70.88,2.27,Low Sensitivity (Robust)
+soybean,24,13.78,S3,54.14,S3,72.5,72.5,0.0,27.5,72.5,0.0,58.82,1.98,52.47,64.69,42.43,Moderate Sensitivity
+soybean,25,1.91,S2,61.07,S2,99.5,99.5,0.0,99.5,0.5,0.0,65.74,1.99,59.83,70.88,2.27,Low Sensitivity (Robust)
+soybean,26,1.06,S2,61.07,S2,99.5,99.5,0.0,99.5,0.5,0.0,65.74,1.99,59.83,70.88,2.27,Low Sensitivity (Robust)
+soybean,28,3.86,S2,61.07,S2,99.5,99.5,0.0,99.5,0.5,0.0,65.74,1.99,59.83,70.88,2.27,Low Sensitivity (Robust)
+soybean,29,17.22,S3,56.89,S2,78.1,21.9,0.0,78.1,21.9,0.0,61.56,1.99,54.79,67.38,37.92,High Sensitivity (Vulnerable)
+soybean,30,20.21,S2,61.07,S2,99.5,99.5,0.0,99.5,0.5,0.0,65.74,1.99,59.83,70.88,2.27,Low Sensitivity (Robust)
+soybean,31,12.55,S3,56.24,S2,66.8,33.2,0.0,66.8,33.2,0.0,60.87,2.08,54.31,67.34,45.85,High Sensitivity (Vulnerable)
+soybean,32,15.89,S2,61.89,S2,100.0,100.0,0.0,100.0,0.0,0.0,66.53,2.05,60.02,72.44,-0.0,Low Sensitivity (Robust)
+soybean,33,3.88,S2,60.49,S2,99.5,99.5,0.0,99.5,0.5,0.0,65.15,1.96,59.37,70.46,2.27,Low Sensitivity (Robust)
+soybean,34,5.1,S2,60.49,S2,99.5,99.5,0.0,99.5,0.5,0.0,65.15,1.96,59.37,70.46,2.27,Low Sensitivity (Robust)
+soybean,35,84.05,S2,61.07,S2,99.5,99.5,0.0,99.5,0.5,0.0,65.74,1.99,59.83,70.88,2.27,Low Sensitivity (Robust)
+soybean,37,0.54,S3,54.14,S3,72.5,72.5,0.0,27.5,72.5,0.0,58.82,1.98,52.47,64.69,42.43,Moderate Sensitivity
+soybean,38,6.15,S3,54.14,S3,72.5,72.5,0.0,27.5,72.5,0.0,58.82,1.98,52.47,64.69,42.43,Moderate Sensitivity
+soybean,39,27.43,S3,59.77,S2,98.4,1.6,0.0,98.4,1.6,0.0,64.44,1.93,58.91,69.81,5.92,High Sensitivity (Vulnerable)
+soybean,39/A,12.59,S3,56.89,S2,78.1,21.9,0.0,78.1,21.9,0.0,61.56,1.99,54.79,67.38,37.92,High Sensitivity (Vulnerable)
+soybean,39/B,14.84,S3,56.89,S2,78.1,21.9,0.0,78.1,21.9,0.0,61.56,1.99,54.79,67.38,37.92,High Sensitivity (Vulnerable)
+soybean,40,1.57,S3,52.84,S3,89.8,89.8,0.0,10.2,89.8,0.0,57.53,1.89,51.58,62.97,23.77,Moderate Sensitivity
+soybean,41,6.71,S3,53.56,S3,82.6,82.6,0.0,17.4,82.6,0.0,58.24,1.93,52.02,64.13,33.34,Moderate Sensitivity
+soybean,42,1.33,S3,49.55,S3,100.0,100.0,0.0,0.0,100.0,0.0,54.25,2.02,47.39,59.98,-0.0,Low Sensitivity (Robust)
+soybean,43,16.41,S3,58.33,S2,93.1,6.9,0.0,93.1,6.9,0.0,63.0,1.99,57.01,68.12,18.11,High Sensitivity (Vulnerable)
+soybean,44,1.56,S3,57.74,S2,89.1,10.9,0.0,89.1,10.9,0.0,62.42,1.95,56.53,67.7,24.84,High Sensitivity (Vulnerable)
+soybean,45,1.73,S3,57.74,S2,89.1,10.9,0.0,89.1,10.9,0.0,62.42,1.95,56.53,67.7,24.84,High Sensitivity (Vulnerable)
+soybean,46,5.86,S3,59.9,S2,98.5,1.5,0.0,98.5,1.5,0.0,64.57,1.95,58.78,70.08,5.62,High Sensitivity (Vulnerable)
+soybean,47,5.1,S3,56.46,S2,74.2,25.8,0.0,74.2,25.8,0.0,61.14,1.97,55.38,67.03,41.19,High Sensitivity (Vulnerable)
+soybean,48,10.14,S3,59.9,S2,98.5,1.5,0.0,98.5,1.5,0.0,64.57,1.95,58.78,70.08,5.62,High Sensitivity (Vulnerable)
+soybean,49,4.01,S2,60.49,S2,99.5,99.5,0.0,99.5,0.5,0.0,65.15,1.96,59.37,70.46,2.27,Low Sensitivity (Robust)
+soybean,50,20.9,S3,59.89,S2,98.5,1.5,0.0,98.5,1.5,0.0,64.55,1.94,58.39,69.63,5.62,High Sensitivity (Vulnerable)
+soybean,51,6.5,S2,61.07,S2,99.5,99.5,0.0,99.5,0.5,0.0,65.74,1.99,59.83,70.88,2.27,Low Sensitivity (Robust)
+soybean,52,14.71,S3,54.14,S3,72.5,72.5,0.0,27.5,72.5,0.0,58.82,1.98,52.47,64.69,42.43,Moderate Sensitivity
+soybean,53,6.79,S3,54.14,S3,72.5,72.5,0.0,27.5,72.5,0.0,58.82,1.98,52.47,64.69,42.43,Moderate Sensitivity
+soybean,54,7.43,S3,54.14,S3,72.5,72.5,0.0,27.5,72.5,0.0,58.82,1.98,52.47,64.69,42.43,Moderate Sensitivity
+soybean,55,3.33,S2,63.13,S2,100.0,100.0,0.0,100.0,0.0,0.0,67.8,2.08,61.24,73.86,-0.0,Low Sensitivity (Robust)
+soybean,56,3.06,S2,61.07,S2,99.5,99.5,0.0,99.5,0.5,0.0,65.74,1.99,59.83,70.88,2.27,Low Sensitivity (Robust)
+soybean,57,12.61,S2,63.13,S2,100.0,100.0,0.0,100.0,0.0,0.0,67.8,2.08,61.24,73.86,-0.0,Low Sensitivity (Robust)
+soybean,58,9.92,S2,60.39,S2,98.6,98.6,0.0,98.6,1.4,0.0,65.06,2.1,58.34,71.24,5.31,Low Sensitivity (Robust)
+soybean,59,13.8,S2,63.13,S2,100.0,100.0,0.0,100.0,0.0,0.0,67.8,2.08,61.24,73.86,-0.0,Low Sensitivity (Robust)
+soybean,60,17.0,S3,54.14,S3,72.5,72.5,0.0,27.5,72.5,0.0,58.82,1.98,52.47,64.69,42.43,Moderate Sensitivity
+soybean,61,6.11,S2,61.07,S2,99.5,99.5,0.0,99.5,0.5,0.0,65.74,1.99,59.83,70.88,2.27,Low Sensitivity (Robust)
+soybean,62,9.49,S2,63.13,S2,100.0,100.0,0.0,100.0,0.0,0.0,67.8,2.08,61.24,73.86,-0.0,Low Sensitivity (Robust)
+soybean,63,2.97,S3,58.33,S2,93.1,6.9,0.0,93.1,6.9,0.0,63.0,1.99,57.01,68.12,18.11,High Sensitivity (Vulnerable)
+soybean,64,2.79,S3,58.33,S2,93.1,6.9,0.0,93.1,6.9,0.0,63.0,1.99,57.01,68.12,18.11,High Sensitivity (Vulnerable)
+soybean,65,2.48,S2,63.13,S2,100.0,100.0,0.0,100.0,0.0,0.0,67.8,2.08,61.24,73.86,-0.0,Low Sensitivity (Robust)
+soybean,66,7.29,S2,63.13,S2,100.0,100.0,0.0,100.0,0.0,0.0,67.8,2.08,61.24,73.86,-0.0,Low Sensitivity (Robust)
+soybean,67,32.06,S2,60.49,S2,99.5,99.5,0.0,99.5,0.5,0.0,65.15,1.96,59.37,70.46,2.27,Low Sensitivity (Robust)
+soybean,67/A,13.79,S3,56.89,S2,78.1,21.9,0.0,78.1,21.9,0.0,61.56,1.99,54.79,67.38,37.92,High Sensitivity (Vulnerable)
+soybean,67/B,18.27,S3,56.89,S2,78.1,21.9,0.0,78.1,21.9,0.0,61.56,1.99,54.79,67.38,37.92,High Sensitivity (Vulnerable)
+soybean,68,7.66,S3,57.74,S2,89.1,10.9,0.0,89.1,10.9,0.0,62.42,1.95,56.53,67.7,24.84,High Sensitivity (Vulnerable)
+soybean,69,12.05,S3,54.14,S3,72.5,72.5,0.0,27.5,72.5,0.0,58.82,1.98,52.47,64.69,42.43,Moderate Sensitivity
+soybean,70,6.17,S3,54.14,S3,72.5,72.5,0.0,27.5,72.5,0.0,58.82,1.98,52.47,64.69,42.43,Moderate Sensitivity
+soybean,71,7.77,S3,55.98,S2,65.6,34.4,0.0,65.6,34.4,0.0,60.65,1.89,54.77,65.94,46.43,High Sensitivity (Vulnerable)
+soybean,72,7.44,S3,52.97,S3,89.0,89.0,0.0,11.0,89.0,0.0,57.66,1.92,51.57,63.71,25.0,Moderate Sensitivity
+soybean,73,20.15,S2,63.13,S2,100.0,100.0,0.0,100.0,0.0,0.0,67.8,2.08,61.24,73.86,-0.0,Low Sensitivity (Robust)
+soybean,74,5.8,S3,52.97,S3,89.0,89.0,0.0,11.0,89.0,0.0,57.66,1.92,51.57,63.71,25.0,Moderate Sensitivity
+soybean,75,12.24,S2,61.07,S2,99.5,99.5,0.0,99.5,0.5,0.0,65.74,1.99,59.83,70.88,2.27,Low Sensitivity (Robust)
+soybean,76,9.43,S2,61.07,S2,99.5,99.5,0.0,99.5,0.5,0.0,65.74,1.99,59.83,70.88,2.27,Low Sensitivity (Robust)
+soybean,77,7.97,S2,60.39,S2,98.6,98.6,0.0,98.6,1.4,0.0,65.06,2.1,58.34,71.24,5.31,Low Sensitivity (Robust)
+soybean,78,5.7,S3,54.14,S3,72.5,72.5,0.0,27.5,72.5,0.0,58.82,1.98,52.47,64.69,42.43,Moderate Sensitivity
+soybean,79,10.38,S3,53.56,S3,82.6,82.6,0.0,17.4,82.6,0.0,58.24,1.93,52.02,64.13,33.34,Moderate Sensitivity
+soybean,80,3.64,S3,56.2,S2,66.3,33.7,0.0,66.3,33.7,0.0,60.88,2.1,53.84,67.27,46.1,High Sensitivity (Vulnerable)
+soybean,81,3.12,S3,56.2,S2,66.3,33.7,0.0,66.3,33.7,0.0,60.88,2.1,53.84,67.27,46.1,High Sensitivity (Vulnerable)
+soybean,82,43.78,S2,63.13,S2,100.0,100.0,0.0,100.0,0.0,0.0,67.8,2.08,61.24,73.86,-0.0,Low Sensitivity (Robust)
+soybean,83,12.25,S3,56.2,S2,66.3,33.7,0.0,66.3,33.7,0.0,60.88,2.1,53.84,67.27,46.1,High Sensitivity (Vulnerable)
+soybean,84,10.66,S3,56.2,S2,66.3,33.7,0.0,66.3,33.7,0.0,60.88,2.1,53.84,67.27,46.1,High Sensitivity (Vulnerable)
+soybean,85,6.6,S3,56.89,S2,78.1,21.9,0.0,78.1,21.9,0.0,61.56,1.99,54.79,67.38,37.92,High Sensitivity (Vulnerable)
+soybean,86,3.58,S3,56.89,S2,78.1,21.9,0.0,78.1,21.9,0.0,61.56,1.99,54.79,67.38,37.92,High Sensitivity (Vulnerable)
+soybean,87,4.71,S3,56.89,S2,78.1,21.9,0.0,78.1,21.9,0.0,61.56,1.99,54.79,67.38,37.92,High Sensitivity (Vulnerable)
+soybean,88,2.52,S3,56.89,S2,78.1,21.9,0.0,78.1,21.9,0.0,61.56,1.99,54.79,67.38,37.92,High Sensitivity (Vulnerable)
+soybean,89,1.87,S3,56.89,S2,78.1,21.9,0.0,78.1,21.9,0.0,61.56,1.99,54.79,67.38,37.92,High Sensitivity (Vulnerable)
+soybean,90,10.51,S3,56.89,S2,78.1,21.9,0.0,78.1,21.9,0.0,61.56,1.99,54.79,67.38,37.92,High Sensitivity (Vulnerable)
+soybean,91,2.54,S3,56.89,S2,78.1,21.9,0.0,78.1,21.9,0.0,61.56,1.99,54.79,67.38,37.92,High Sensitivity (Vulnerable)
+soybean,92,1.8,S3,56.89,S2,78.1,21.9,0.0,78.1,21.9,0.0,61.56,1.99,54.79,67.38,37.92,High Sensitivity (Vulnerable)
+soybean,93,2.65,S3,56.89,S2,78.1,21.9,0.0,78.1,21.9,0.0,61.56,1.99,54.79,67.38,37.92,High Sensitivity (Vulnerable)
+soybean,94,8.77,S3,56.81,S2,74.7,25.3,0.0,74.7,25.3,0.0,61.45,2.08,53.54,67.68,40.8,High Sensitivity (Vulnerable)
+soybean,95,5.41,S3,56.89,S2,78.1,21.9,0.0,78.1,21.9,0.0,61.56,1.99,54.79,67.38,37.92,High Sensitivity (Vulnerable)
+soybean,96,8.87,S3,55.71,S2,59.6,40.4,0.0,59.6,40.4,0.0,60.37,1.94,53.88,66.11,48.66,High Sensitivity (Vulnerable)
+soybean,97,4.68,S3,57.57,S2,84.4,15.6,0.0,84.4,15.6,0.0,62.23,2.12,54.29,68.26,31.23,High Sensitivity (Vulnerable)
+soybean,98,6.41,S3,59.01,S2,96.1,3.9,0.0,96.1,3.9,0.0,63.68,1.99,56.88,68.96,11.88,High Sensitivity (Vulnerable)
+soybean,99,8.02,S3,56.39,S2,69.1,30.9,0.0,69.1,30.9,0.0,61.04,2.08,53.7,66.97,44.6,High Sensitivity (Vulnerable)
+soybean,100,5.18,S2,60.58,S2,99.4,99.4,0.0,99.4,0.6,0.0,65.22,2.07,58.08,70.5,2.65,Low Sensitivity (Robust)
+soybean,101,1.23,S3,54.14,S3,72.5,72.5,0.0,27.5,72.5,0.0,58.82,1.98,52.47,64.69,42.43,Moderate Sensitivity
+soybean,102,9.79,S3,54.14,S3,72.5,72.5,0.0,27.5,72.5,0.0,58.82,1.98,52.47,64.69,42.43,Moderate Sensitivity
+soybean,104,4.51,S3,54.14,S3,72.5,72.5,0.0,27.5,72.5,0.0,58.82,1.98,52.47,64.69,42.43,Moderate Sensitivity
+soybean,105,1.51,S3,54.14,S3,72.5,72.5,0.0,27.5,72.5,0.0,58.82,1.98,52.47,64.69,42.43,Moderate Sensitivity
+soybean,106,11.01,S2,60.58,S2,99.4,99.4,0.0,99.4,0.6,0.0,65.22,2.07,58.08,70.5,2.65,Low Sensitivity (Robust)
+soybean,107,4.43,S3,54.14,S3,72.5,72.5,0.0,27.5,72.5,0.0,58.82,1.98,52.47,64.69,42.43,Moderate Sensitivity
+soybean,108,3.38,S3,54.24,S3,72.8,72.8,0.0,27.2,72.8,0.0,58.9,1.86,52.78,64.36,42.22,Moderate Sensitivity
+soybean,109,6.33,S3,56.2,S2,66.3,33.7,0.0,66.3,33.7,0.0,60.88,2.1,53.84,67.27,46.1,High Sensitivity (Vulnerable)
+soybean,110,4.75,S3,57.77,S2,85.1,14.9,0.0,85.1,14.9,0.0,62.38,2.22,53.49,68.23,30.37,High Sensitivity (Vulnerable)
+soybean,111,10.7,S2,61.76,S2,99.9,99.9,0.0,99.9,0.1,0.0,66.41,2.12,58.67,72.15,0.57,Low Sensitivity (Robust)
+soybean,112,9.18,S3,58.57,S2,92.3,7.7,0.0,92.3,7.7,0.0,63.23,2.22,54.71,69.22,19.58,High Sensitivity (Vulnerable)
+soybean,113,11.81,S3,54.83,S3,59.0,59.0,0.0,41.0,59.0,0.0,59.49,1.99,52.49,65.56,48.83,High Sensitivity (Vulnerable)
+soybean,114,2.31,S3,54.14,S3,72.5,72.5,0.0,27.5,72.5,0.0,58.82,1.98,52.47,64.69,42.43,Moderate Sensitivity
+soybean,115,3.81,S3,57.57,S2,84.4,15.6,0.0,84.4,15.6,0.0,62.23,2.12,54.29,68.26,31.23,High Sensitivity (Vulnerable)
+soybean,116,4.59,S3,54.83,S3,59.0,59.0,0.0,41.0,59.0,0.0,59.49,1.99,52.49,65.56,48.83,High Sensitivity (Vulnerable)
+soybean,117,2.4,S3,56.2,S2,66.3,33.7,0.0,66.3,33.7,0.0,60.88,2.1,53.84,67.27,46.1,High Sensitivity (Vulnerable)
+soybean,118,1.48,S3,56.2,S2,66.3,33.7,0.0,66.3,33.7,0.0,60.88,2.1,53.84,67.27,46.1,High Sensitivity (Vulnerable)
+soybean,119,6.86,S3,56.2,S2,66.3,33.7,0.0,66.3,33.7,0.0,60.88,2.1,53.84,67.27,46.1,High Sensitivity (Vulnerable)
+soybean,120,4.97,S2,60.58,S2,99.4,99.4,0.0,99.4,0.6,0.0,65.22,2.07,58.08,70.5,2.65,Low Sensitivity (Robust)
+soybean,121,3.27,S3,57.57,S2,84.4,15.6,0.0,84.4,15.6,0.0,62.23,2.12,54.29,68.26,31.23,High Sensitivity (Vulnerable)
+soybean,122,7.45,S3,56.2,S2,66.3,33.7,0.0,66.3,33.7,0.0,60.88,2.1,53.84,67.27,46.1,High Sensitivity (Vulnerable)
+soybean,123,8.91,S3,56.89,S2,78.1,21.9,0.0,78.1,21.9,0.0,61.56,1.99,54.79,67.38,37.92,High Sensitivity (Vulnerable)
+soybean,124,13.95,S3,56.2,S2,66.3,33.7,0.0,66.3,33.7,0.0,60.88,2.1,53.84,67.27,46.1,High Sensitivity (Vulnerable)
+soybean,125,6.28,S3,56.2,S2,66.3,33.7,0.0,66.3,33.7,0.0,60.88,2.1,53.84,67.27,46.1,High Sensitivity (Vulnerable)
+soybean,126,6.82,S3,55.03,S3,52.0,52.0,0.0,48.0,52.0,0.0,59.72,2.14,52.55,65.44,49.94,High Sensitivity (Vulnerable)
+soybean,127,2.49,S3,56.2,S2,66.3,33.7,0.0,66.3,33.7,0.0,60.88,2.1,53.84,67.27,46.1,High Sensitivity (Vulnerable)
+soybean,128,8.91,S3,56.2,S2,66.3,33.7,0.0,66.3,33.7,0.0,60.88,2.1,53.84,67.27,46.1,High Sensitivity (Vulnerable)
+soybean,129,10.63,S3,54.14,S3,72.5,72.5,0.0,27.5,72.5,0.0,58.82,1.98,52.47,64.69,42.43,Moderate Sensitivity
+soybean,130,0.6,S3,55.03,S3,52.0,52.0,0.0,48.0,52.0,0.0,59.72,2.14,52.55,65.44,49.94,High Sensitivity (Vulnerable)
+soybean,131,1.8,S3,54.14,S3,72.5,72.5,0.0,27.5,72.5,0.0,58.82,1.98,52.47,64.69,42.43,Moderate Sensitivity
+soybean,132,2.74,S3,53.56,S3,82.6,82.6,0.0,17.4,82.6,0.0,58.24,1.93,52.02,64.13,33.34,Moderate Sensitivity
+soybean,133,2.2,S3,56.2,S2,66.3,33.7,0.0,66.3,33.7,0.0,60.88,2.1,53.84,67.27,46.1,High Sensitivity (Vulnerable)
+soybean,134,0.81,S3,52.97,S3,89.0,89.0,0.0,11.0,89.0,0.0,57.66,1.92,51.57,63.71,25.0,Moderate Sensitivity
+soybean,135,0.95,S3,52.97,S3,89.0,89.0,0.0,11.0,89.0,0.0,57.66,1.92,51.57,63.71,25.0,Moderate Sensitivity
+soybean,136,3.02,S3,52.97,S3,89.0,89.0,0.0,11.0,89.0,0.0,57.66,1.92,51.57,63.71,25.0,Moderate Sensitivity
+soybean,137,1.31,S3,56.2,S2,66.3,33.7,0.0,66.3,33.7,0.0,60.88,2.1,53.84,67.27,46.1,High Sensitivity (Vulnerable)
+soybean,138,1.17,S3,53.56,S3,82.6,82.6,0.0,17.4,82.6,0.0,58.24,1.93,52.02,64.13,33.34,Moderate Sensitivity
+soybean,139,0.72,S3,53.56,S3,82.6,82.6,0.0,17.4,82.6,0.0,58.24,1.93,52.02,64.13,33.34,Moderate Sensitivity
+soybean,140,0.75,S3,53.56,S3,82.6,82.6,0.0,17.4,82.6,0.0,58.24,1.93,52.02,64.13,33.34,Moderate Sensitivity
+soybean,141,2.86,S3,53.56,S3,82.6,82.6,0.0,17.4,82.6,0.0,58.24,1.93,52.02,64.13,33.34,Moderate Sensitivity
+soybean,142,3.01,S3,53.56,S3,82.6,82.6,0.0,17.4,82.6,0.0,58.24,1.93,52.02,64.13,33.34,Moderate Sensitivity
+soybean,143,1.99,S3,50.85,S3,98.2,98.2,0.0,1.8,98.2,0.0,55.54,2.11,48.61,61.6,6.5,Low Sensitivity (Robust)
+soybean,144,2.16,S3,50.26,S3,99.4,99.4,0.0,0.6,99.4,0.0,54.96,2.06,48.13,61.19,2.65,Low Sensitivity (Robust)
+soybean,145,0.78,S3,53.56,S3,82.6,82.6,0.0,17.4,82.6,0.0,58.24,1.93,52.02,64.13,33.34,Moderate Sensitivity
+soybean,146,0.5,S3,53.56,S3,82.6,82.6,0.0,17.4,82.6,0.0,58.24,1.93,52.02,64.13,33.34,Moderate Sensitivity
+soybean,147,0.19,S3,53.56,S3,82.6,82.6,0.0,17.4,82.6,0.0,58.24,1.93,52.02,64.13,33.34,Moderate Sensitivity
+soybean,148,1.07,S3,53.56,S3,82.6,82.6,0.0,17.4,82.6,0.0,58.24,1.93,52.02,64.13,33.34,Moderate Sensitivity
+soybean,149,1.51,S3,53.56,S3,82.6,82.6,0.0,17.4,82.6,0.0,58.24,1.93,52.02,64.13,33.34,Moderate Sensitivity
+soybean,150,1.13,S3,53.56,S3,82.6,82.6,0.0,17.4,82.6,0.0,58.24,1.93,52.02,64.13,33.34,Moderate Sensitivity
+soybean,151,0.58,S3,53.56,S3,82.6,82.6,0.0,17.4,82.6,0.0,58.24,1.93,52.02,64.13,33.34,Moderate Sensitivity
+soybean,152,11.85,S3,50.91,S3,99.1,99.1,0.0,0.9,99.1,0.0,55.6,1.9,49.72,61.81,3.7,Low Sensitivity (Robust)
+soybean,153,0.95,S3,48.73,S3,100.0,100.0,0.0,0.0,100.0,0.0,53.41,1.81,48.11,58.6,-0.0,Low Sensitivity (Robust)
+soybean,154,0.19,S3,52.97,S3,89.0,89.0,0.0,11.0,89.0,0.0,57.66,1.92,51.57,63.71,25.0,Moderate Sensitivity
+soybean,155,2.72,S3,54.14,S3,72.5,72.5,0.0,27.5,72.5,0.0,58.82,1.98,52.47,64.69,42.43,Moderate Sensitivity
+soybean,156,0.61,S3,56.89,S2,78.1,21.9,0.0,78.1,21.9,0.0,61.56,1.99,54.79,67.38,37.92,High Sensitivity (Vulnerable)
+soybean,157,0.88,S3,56.89,S2,78.1,21.9,0.0,78.1,21.9,0.0,61.56,1.99,54.79,67.38,37.92,High Sensitivity (Vulnerable)
+soybean,159,0.84,S3,56.3,S2,69.6,30.4,0.0,69.6,30.4,0.0,60.97,1.96,54.34,66.58,44.31,High Sensitivity (Vulnerable)
+soybean,160,2.23,S2,61.07,S2,99.5,99.5,0.0,99.5,0.5,0.0,65.74,1.99,59.83,70.88,2.27,Low Sensitivity (Robust)
+soybean,161,0.12,S3,53.56,S3,82.6,82.6,0.0,17.4,82.6,0.0,58.24,1.93,52.02,64.13,33.34,Moderate Sensitivity
+soybean,162,1.18,S3,52.97,S3,89.0,89.0,0.0,11.0,89.0,0.0,57.66,1.92,51.57,63.71,25.0,Moderate Sensitivity
+soybean,163,0.99,S3,53.56,S3,82.6,82.6,0.0,17.4,82.6,0.0,58.24,1.93,52.02,64.13,33.34,Moderate Sensitivity
+soybean,164,1.3,S3,54.14,S3,72.5,72.5,0.0,27.5,72.5,0.0,58.82,1.98,52.47,64.69,42.43,Moderate Sensitivity
+soybean,165,1.69,S3,54.14,S3,72.5,72.5,0.0,27.5,72.5,0.0,58.82,1.98,52.47,64.69,42.43,Moderate Sensitivity
+soybean,166,1.97,S3,53.56,S3,82.6,82.6,0.0,17.4,82.6,0.0,58.24,1.93,52.02,64.13,33.34,Moderate Sensitivity
+soybean,167,0.21,S3,53.56,S3,82.6,82.6,0.0,17.4,82.6,0.0,58.24,1.93,52.02,64.13,33.34,Moderate Sensitivity
+soybean,168,0.48,S3,54.14,S3,72.5,72.5,0.0,27.5,72.5,0.0,58.82,1.98,52.47,64.69,42.43,Moderate Sensitivity
+soybean,169,0.72,S3,55.62,S2,58.7,41.3,0.0,58.7,41.3,0.0,60.3,2.06,53.39,66.74,48.9,High Sensitivity (Vulnerable)
+soybean,170,0.44,S3,55.62,S2,58.7,41.3,0.0,58.7,41.3,0.0,60.3,2.06,53.39,66.74,48.9,High Sensitivity (Vulnerable)
+soybean,171,0.8,S3,55.62,S2,58.7,41.3,0.0,58.7,41.3,0.0,60.3,2.06,53.39,66.74,48.9,High Sensitivity (Vulnerable)
+soybean,172,0.99,S3,56.2,S2,66.3,33.7,0.0,66.3,33.7,0.0,60.88,2.1,53.84,67.27,46.1,High Sensitivity (Vulnerable)
+soybean,173,0.15,S3,56.2,S2,66.3,33.7,0.0,66.3,33.7,0.0,60.88,2.1,53.84,67.27,46.1,High Sensitivity (Vulnerable)
+soybean,174,0.4,S3,56.2,S2,66.3,33.7,0.0,66.3,33.7,0.0,60.88,2.1,53.84,67.27,46.1,High Sensitivity (Vulnerable)
+soybean,175,0.59,S3,56.2,S2,66.3,33.7,0.0,66.3,33.7,0.0,60.88,2.1,53.84,67.27,46.1,High Sensitivity (Vulnerable)
+soybean,176,0.71,S3,56.2,S2,66.3,33.7,0.0,66.3,33.7,0.0,60.88,2.1,53.84,67.27,46.1,High Sensitivity (Vulnerable)
+soybean,177,0.83,S3,56.2,S2,66.3,33.7,0.0,66.3,33.7,0.0,60.88,2.1,53.84,67.27,46.1,High Sensitivity (Vulnerable)
+soybean,179,3.01,S3,56.89,S2,78.1,21.9,0.0,78.1,21.9,0.0,61.56,1.99,54.79,67.38,37.92,High Sensitivity (Vulnerable)
+soybean,180,4.57,S3,56.89,S2,78.1,21.9,0.0,78.1,21.9,0.0,61.56,1.99,54.79,67.38,37.92,High Sensitivity (Vulnerable)
+soybean,181,0.57,S3,56.2,S2,66.3,33.7,0.0,66.3,33.7,0.0,60.88,2.1,53.84,67.27,46.1,High Sensitivity (Vulnerable)
+soybean,182,0.3,S3,56.2,S2,66.3,33.7,0.0,66.3,33.7,0.0,60.88,2.1,53.84,67.27,46.1,High Sensitivity (Vulnerable)
+soybean,183,0.25,S3,54.14,S3,72.5,72.5,0.0,27.5,72.5,0.0,58.82,1.98,52.47,64.69,42.43,Moderate Sensitivity
+soybean,184,0.25,S3,54.14,S3,72.5,72.5,0.0,27.5,72.5,0.0,58.82,1.98,52.47,64.69,42.43,Moderate Sensitivity
+soybean,185,0.05,S3,56.2,S2,66.3,33.7,0.0,66.3,33.7,0.0,60.88,2.1,53.84,67.27,46.1,High Sensitivity (Vulnerable)
+soybean,186,0.03,S3,56.2,S2,66.3,33.7,0.0,66.3,33.7,0.0,60.88,2.1,53.84,67.27,46.1,High Sensitivity (Vulnerable)
+soybean,187,0.28,S3,56.2,S2,66.3,33.7,0.0,66.3,33.7,0.0,60.88,2.1,53.84,67.27,46.1,High Sensitivity (Vulnerable)
+soybean,188,0.39,S3,54.14,S3,72.5,72.5,0.0,27.5,72.5,0.0,58.82,1.98,52.47,64.69,42.43,Moderate Sensitivity
+soybean,189,0.21,S3,56.2,S2,66.3,33.7,0.0,66.3,33.7,0.0,60.88,2.1,53.84,67.27,46.1,High Sensitivity (Vulnerable)
+soybean,190,0.46,S3,54.14,S3,72.5,72.5,0.0,27.5,72.5,0.0,58.82,1.98,52.47,64.69,42.43,Moderate Sensitivity
+soybean,191,0.34,S3,54.14,S3,72.5,72.5,0.0,27.5,72.5,0.0,58.82,1.98,52.47,64.69,42.43,Moderate Sensitivity
+soybean,192,0.27,S3,54.14,S3,72.5,72.5,0.0,27.5,72.5,0.0,58.82,1.98,52.47,64.69,42.43,Moderate Sensitivity
+soybean,193,0.05,S3,56.2,S2,66.3,33.7,0.0,66.3,33.7,0.0,60.88,2.1,53.84,67.27,46.1,High Sensitivity (Vulnerable)
+soybean,194,0.03,S3,56.2,S2,66.3,33.7,0.0,66.3,33.7,0.0,60.88,2.1,53.84,67.27,46.1,High Sensitivity (Vulnerable)
+soybean,195,0.3,S3,56.2,S2,66.3,33.7,0.0,66.3,33.7,0.0,60.88,2.1,53.84,67.27,46.1,High Sensitivity (Vulnerable)
+soybean,196,0.04,S3,56.2,S2,66.3,33.7,0.0,66.3,33.7,0.0,60.88,2.1,53.84,67.27,46.1,High Sensitivity (Vulnerable)
+soybean,197,2.49,S3,54.14,S3,72.5,72.5,0.0,27.5,72.5,0.0,58.82,1.98,52.47,64.69,42.43,Moderate Sensitivity
+soybean,198,0.13,S3,56.2,S2,66.3,33.7,0.0,66.3,33.7,0.0,60.88,2.1,53.84,67.27,46.1,High Sensitivity (Vulnerable)
+soybean,200,0.09,S3,56.2,S2,66.3,33.7,0.0,66.3,33.7,0.0,60.88,2.1,53.84,67.27,46.1,High Sensitivity (Vulnerable)
+soybean,201,0.18,S3,54.14,S3,72.5,72.5,0.0,27.5,72.5,0.0,58.82,1.98,52.47,64.69,42.43,Moderate Sensitivity
+soybean,202,0.44,S3,56.2,S2,66.3,33.7,0.0,66.3,33.7,0.0,60.88,2.1,53.84,67.27,46.1,High Sensitivity (Vulnerable)
+soybean,203,0.36,S3,55.49,S2,54.8,45.2,0.0,54.8,45.2,0.0,60.17,2.06,53.4,66.51,49.67,High Sensitivity (Vulnerable)
+soybean,204,0.36,S3,56.2,S2,66.3,33.7,0.0,66.3,33.7,0.0,60.88,2.1,53.84,67.27,46.1,High Sensitivity (Vulnerable)
+soybean,205,0.18,S3,56.2,S2,66.3,33.7,0.0,66.3,33.7,0.0,60.88,2.1,53.84,67.27,46.1,High Sensitivity (Vulnerable)
+soybean,206,0.33,S3,55.49,S2,54.8,45.2,0.0,54.8,45.2,0.0,60.17,2.06,53.4,66.51,49.67,High Sensitivity (Vulnerable)
+soybean,207,0.11,S3,56.2,S2,66.3,33.7,0.0,66.3,33.7,0.0,60.88,2.1,53.84,67.27,46.1,High Sensitivity (Vulnerable)
+soybean,208,0.92,S3,56.2,S2,66.3,33.7,0.0,66.3,33.7,0.0,60.88,2.1,53.84,67.27,46.1,High Sensitivity (Vulnerable)
+soybean,209,0.29,S3,56.2,S2,66.3,33.7,0.0,66.3,33.7,0.0,60.88,2.1,53.84,67.27,46.1,High Sensitivity (Vulnerable)
+soybean,210,0.46,S3,55.49,S2,54.8,45.2,0.0,54.8,45.2,0.0,60.17,2.06,53.4,66.51,49.67,High Sensitivity (Vulnerable)
+soybean,211,0.48,S3,55.49,S2,54.8,45.2,0.0,54.8,45.2,0.0,60.17,2.06,53.4,66.51,49.67,High Sensitivity (Vulnerable)
+soybean,212,0.47,S3,55.49,S2,54.8,45.2,0.0,54.8,45.2,0.0,60.17,2.06,53.4,66.51,49.67,High Sensitivity (Vulnerable)
+soybean,213,0.11,S3,56.2,S2,66.3,33.7,0.0,66.3,33.7,0.0,60.88,2.1,53.84,67.27,46.1,High Sensitivity (Vulnerable)
+soybean,214,3.41,S3,56.2,S2,66.3,33.7,0.0,66.3,33.7,0.0,60.88,2.1,53.84,67.27,46.1,High Sensitivity (Vulnerable)
+soybean,215,2.31,S3,55.49,S2,54.8,45.2,0.0,54.8,45.2,0.0,60.17,2.06,53.4,66.51,49.67,High Sensitivity (Vulnerable)
+soybean,217,4.06,S3,47.95,S3,100.0,100.0,0.0,0.0,100.0,0.0,52.64,2.1,45.47,59.82,-0.0,Low Sensitivity (Robust)
+soybean,218,0.3,S3,53.56,S3,82.6,82.6,0.0,17.4,82.6,0.0,58.24,1.93,52.02,64.13,33.34,Moderate Sensitivity
+soybean,219,4.15,S2,61.04,S2,99.6,99.6,0.0,99.6,0.4,0.0,65.7,2.08,58.4,71.5,1.88,Low Sensitivity (Robust)
+soybean,220,0.29,S3,56.2,S2,66.3,33.7,0.0,66.3,33.7,0.0,60.88,2.1,53.84,67.27,46.1,High Sensitivity (Vulnerable)
+soybean,221,1.77,S3,56.2,S2,66.3,33.7,0.0,66.3,33.7,0.0,60.88,2.1,53.84,67.27,46.1,High Sensitivity (Vulnerable)
+soybean,222,1.67,S3,54.14,S3,72.5,72.5,0.0,27.5,72.5,0.0,58.82,1.98,52.47,64.69,42.43,Moderate Sensitivity
+maize,1,3.92,S3,56.79,S2,69.5,30.5,0.0,69.5,30.5,0.0,60.96,2.06,54.43,67.06,44.37,High Sensitivity (Vulnerable)
+maize,2,21.48,S3,54.23,S3,78.3,78.3,0.0,21.7,78.3,0.0,58.42,2.06,52.26,64.61,37.73,Moderate Sensitivity
+maize,4,0.11,S3,54.02,S3,81.1,81.1,0.0,18.9,81.1,0.0,58.19,2.14,51.81,65.04,34.97,Moderate Sensitivity
+maize,5,0.24,S3,52.81,S3,91.5,91.5,0.0,8.5,91.5,0.0,56.97,2.2,50.39,64.07,20.98,Low Sensitivity (Robust)
+maize,6,0.91,S3,55.02,S3,64.5,64.5,0.0,35.5,64.5,0.0,59.2,2.14,52.71,65.86,46.92,High Sensitivity (Vulnerable)
+maize,7,0.64,S3,55.02,S3,64.5,64.5,0.0,35.5,64.5,0.0,59.2,2.14,52.71,65.86,46.92,High Sensitivity (Vulnerable)
+maize,8,1.53,S3,53.37,S3,89.7,89.7,0.0,10.3,89.7,0.0,57.55,2.02,51.39,63.62,23.92,Moderate Sensitivity
+maize,9,0.14,S3,54.23,S3,78.3,78.3,0.0,21.7,78.3,0.0,58.42,2.06,52.26,64.61,37.73,Moderate Sensitivity
+maize,10,0.66,S3,48.77,S3,100.0,100.0,0.0,0.0,100.0,0.0,52.98,2.21,46.94,59.91,-0.0,Low Sensitivity (Robust)
+maize,11,5.52,S3,47.91,S3,100.0,100.0,0.0,0.0,100.0,0.0,52.11,2.2,46.18,59.26,-0.0,Low Sensitivity (Robust)
+maize,13,1.71,S3,48.77,S3,100.0,100.0,0.0,0.0,100.0,0.0,52.98,2.21,46.94,59.91,-0.0,Low Sensitivity (Robust)
+maize,14,2.47,S3,48.77,S3,100.0,100.0,0.0,0.0,100.0,0.0,52.98,2.21,46.94,59.91,-0.0,Low Sensitivity (Robust)
+maize,15,0.72,S3,51.3,S3,99.1,99.1,0.0,0.9,99.1,0.0,55.45,1.89,49.71,60.73,3.7,Low Sensitivity (Robust)
+maize,16,0.41,S3,48.24,S3,100.0,100.0,0.0,0.0,100.0,0.0,52.4,2.02,46.05,58.21,-0.0,Low Sensitivity (Robust)
+maize,17,13.52,S3,48.1,S3,100.0,100.0,0.0,0.0,100.0,0.0,52.25,2.07,45.68,58.46,-0.0,Low Sensitivity (Robust)
+maize,18,3.06,S3,48.1,S3,100.0,100.0,0.0,0.0,100.0,0.0,52.25,2.07,45.68,58.46,-0.0,Low Sensitivity (Robust)
+maize,19,2.77,S3,53.23,S3,89.6,89.6,0.0,10.4,89.6,0.0,57.4,2.02,51.57,63.39,24.08,Moderate Sensitivity
+maize,20,3.2,S3,54.23,S3,78.3,78.3,0.0,21.7,78.3,0.0,58.42,2.06,52.26,64.61,37.73,Moderate Sensitivity
+maize,21,0.68,S3,54.23,S3,78.3,78.3,0.0,21.7,78.3,0.0,58.42,2.06,52.26,64.61,37.73,Moderate Sensitivity
+maize,22,5.95,S3,54.23,S3,78.3,78.3,0.0,21.7,78.3,0.0,58.42,2.06,52.26,64.61,37.73,Moderate Sensitivity
+maize,23,12.41,S2,60.61,S2,99.0,99.0,0.0,99.0,1.0,0.0,64.77,2.04,58.37,71.11,4.04,Low Sensitivity (Robust)
+maize,24,13.78,S3,54.23,S3,78.3,78.3,0.0,21.7,78.3,0.0,58.42,2.06,52.26,64.61,37.73,Moderate Sensitivity
+maize,25,1.91,S2,60.61,S2,99.0,99.0,0.0,99.0,1.0,0.0,64.77,2.04,58.37,71.11,4.04,Low Sensitivity (Robust)
+maize,26,1.06,S2,60.61,S2,99.0,99.0,0.0,99.0,1.0,0.0,64.77,2.04,58.37,71.11,4.04,Low Sensitivity (Robust)
+maize,28,3.86,S2,60.61,S2,99.0,99.0,0.0,99.0,1.0,0.0,64.77,2.04,58.37,71.11,4.04,Low Sensitivity (Robust)
+maize,29,17.22,S3,56.79,S2,69.5,30.5,0.0,69.5,30.5,0.0,60.96,2.06,54.43,67.06,44.37,High Sensitivity (Vulnerable)
+maize,30,20.21,S2,60.61,S2,99.0,99.0,0.0,99.0,1.0,0.0,64.77,2.04,58.37,71.11,4.04,Low Sensitivity (Robust)
+maize,31,12.55,S3,54.45,S3,73.7,73.7,0.0,26.3,73.7,0.0,58.56,2.14,51.53,64.13,41.56,Moderate Sensitivity
+maize,32,15.89,S2,60.37,S2,98.3,98.3,0.0,98.3,1.7,0.0,64.49,2.07,57.53,70.34,6.21,Low Sensitivity (Robust)
+maize,33,3.88,S3,59.75,S2,97.1,2.9,0.0,97.1,2.9,0.0,63.9,2.01,57.5,70.29,9.47,High Sensitivity (Vulnerable)
+maize,34,5.1,S3,59.75,S2,97.1,2.9,0.0,97.1,2.9,0.0,63.9,2.01,57.5,70.29,9.47,High Sensitivity (Vulnerable)
+maize,35,84.05,S2,60.61,S2,99.0,99.0,0.0,99.0,1.0,0.0,64.77,2.04,58.37,71.11,4.04,Low Sensitivity (Robust)
+maize,37,0.54,S3,54.23,S3,78.3,78.3,0.0,21.7,78.3,0.0,58.42,2.06,52.26,64.61,37.73,Moderate Sensitivity
+maize,38,6.15,S3,54.23,S3,78.3,78.3,0.0,21.7,78.3,0.0,58.42,2.06,52.26,64.61,37.73,Moderate Sensitivity
+maize,39,27.43,S3,58.74,S2,92.4,7.6,0.0,92.4,7.6,0.0,62.88,1.97,56.77,69.4,19.4,High Sensitivity (Vulnerable)
+maize,39/A,12.59,S3,56.79,S2,69.5,30.5,0.0,69.5,30.5,0.0,60.96,2.06,54.43,67.06,44.37,High Sensitivity (Vulnerable)
+maize,39/B,14.84,S3,56.79,S2,69.5,30.5,0.0,69.5,30.5,0.0,60.96,2.06,54.43,67.06,44.37,High Sensitivity (Vulnerable)
+maize,40,1.57,S3,52.36,S3,95.9,95.9,0.0,4.1,95.9,0.0,56.53,1.97,50.7,62.56,12.34,Low Sensitivity (Robust)
+maize,41,6.71,S3,53.37,S3,89.7,89.7,0.0,10.3,89.7,0.0,57.55,2.02,51.39,63.62,23.92,Moderate Sensitivity
+maize,42,1.33,S3,49.3,S3,100.0,100.0,0.0,0.0,100.0,0.0,53.48,2.1,46.85,59.31,-0.0,Low Sensitivity (Robust)
+maize,43,16.41,S3,58.06,S2,86.9,13.1,0.0,86.9,13.1,0.0,62.22,2.06,55.87,68.4,28.01,High Sensitivity (Vulnerable)
+maize,44,1.56,S3,57.19,S2,74.4,25.6,0.0,74.4,25.6,0.0,61.35,2.02,55.0,67.58,41.03,High Sensitivity (Vulnerable)
+maize,45,1.73,S3,57.19,S2,74.4,25.6,0.0,74.4,25.6,0.0,61.35,2.02,55.0,67.58,41.03,High Sensitivity (Vulnerable)
+maize,46,5.86,S3,58.88,S2,94.0,6.0,0.0,94.0,6.0,0.0,63.03,2.02,56.63,69.46,16.37,High Sensitivity (Vulnerable)
+maize,47,5.1,S3,55.28,S3,59.8,59.8,0.0,40.2,59.8,0.0,59.44,2.08,53.08,65.87,48.61,High Sensitivity (Vulnerable)
+maize,48,10.14,S3,58.88,S2,94.0,6.0,0.0,94.0,6.0,0.0,63.03,2.02,56.63,69.46,16.37,High Sensitivity (Vulnerable)
+maize,49,4.01,S3,59.75,S2,97.1,2.9,0.0,97.1,2.9,0.0,63.9,2.01,57.5,70.29,9.47,High Sensitivity (Vulnerable)
+maize,50,20.9,S3,59.46,S2,96.2,3.8,0.0,96.2,3.8,0.0,63.62,1.98,57.52,70.47,11.65,High Sensitivity (Vulnerable)
+maize,51,6.5,S2,60.61,S2,99.0,99.0,0.0,99.0,1.0,0.0,64.77,2.04,58.37,71.11,4.04,Low Sensitivity (Robust)
+maize,52,14.71,S3,54.23,S3,78.3,78.3,0.0,21.7,78.3,0.0,58.42,2.06,52.26,64.61,37.73,Moderate Sensitivity
+maize,53,6.79,S3,54.23,S3,78.3,78.3,0.0,21.7,78.3,0.0,58.42,2.06,52.26,64.61,37.73,Moderate Sensitivity
+maize,54,7.43,S3,54.23,S3,78.3,78.3,0.0,21.7,78.3,0.0,58.42,2.06,52.26,64.61,37.73,Moderate Sensitivity
+maize,55,3.33,S2,62.41,S2,99.9,99.9,0.0,99.9,0.1,0.0,66.57,2.13,59.51,73.45,0.57,Low Sensitivity (Robust)
+maize,56,3.06,S2,60.61,S2,99.0,99.0,0.0,99.0,1.0,0.0,64.77,2.04,58.37,71.11,4.04,Low Sensitivity (Robust)
+maize,57,12.61,S2,62.41,S2,99.9,99.9,0.0,99.9,0.1,0.0,66.57,2.13,59.51,73.45,0.57,Low Sensitivity (Robust)
+maize,58,9.92,S3,59.85,S2,96.6,3.4,0.0,96.6,3.4,0.0,64.02,2.16,57.01,70.74,10.7,High Sensitivity (Vulnerable)
+maize,59,13.8,S2,62.41,S2,99.9,99.9,0.0,99.9,0.1,0.0,66.57,2.13,59.51,73.45,0.57,Low Sensitivity (Robust)
+maize,60,17.0,S3,54.23,S3,78.3,78.3,0.0,21.7,78.3,0.0,58.42,2.06,52.26,64.61,37.73,Moderate Sensitivity
+maize,61,6.11,S2,60.61,S2,99.0,99.0,0.0,99.0,1.0,0.0,64.77,2.04,58.37,71.11,4.04,Low Sensitivity (Robust)
+maize,62,9.49,S2,62.41,S2,99.9,99.9,0.0,99.9,0.1,0.0,66.57,2.13,59.51,73.45,0.57,Low Sensitivity (Robust)
+maize,63,2.97,S3,58.06,S2,86.9,13.1,0.0,86.9,13.1,0.0,62.22,2.06,55.87,68.4,28.01,High Sensitivity (Vulnerable)
+maize,64,2.79,S3,58.06,S2,86.9,13.1,0.0,86.9,13.1,0.0,62.22,2.06,55.87,68.4,28.01,High Sensitivity (Vulnerable)
+maize,65,2.48,S2,62.41,S2,99.9,99.9,0.0,99.9,0.1,0.0,66.57,2.13,59.51,73.45,0.57,Low Sensitivity (Robust)
+maize,66,7.29,S2,62.41,S2,99.9,99.9,0.0,99.9,0.1,0.0,66.57,2.13,59.51,73.45,0.57,Low Sensitivity (Robust)
+maize,67,32.06,S3,59.75,S2,97.1,2.9,0.0,97.1,2.9,0.0,63.9,2.01,57.5,70.29,9.47,High Sensitivity (Vulnerable)
+maize,67/A,13.79,S3,56.79,S2,69.5,30.5,0.0,69.5,30.5,0.0,60.96,2.06,54.43,67.06,44.37,High Sensitivity (Vulnerable)
+maize,67/B,18.27,S3,56.79,S2,69.5,30.5,0.0,69.5,30.5,0.0,60.96,2.06,54.43,67.06,44.37,High Sensitivity (Vulnerable)
+maize,68,7.66,S3,57.19,S2,74.4,25.6,0.0,74.4,25.6,0.0,61.35,2.02,55.0,67.58,41.03,High Sensitivity (Vulnerable)
+maize,69,12.05,S3,54.23,S3,78.3,78.3,0.0,21.7,78.3,0.0,58.42,2.06,52.26,64.61,37.73,Moderate Sensitivity
+maize,70,6.17,S3,54.23,S3,78.3,78.3,0.0,21.7,78.3,0.0,58.42,2.06,52.26,64.61,37.73,Moderate Sensitivity
+maize,71,7.77,S3,55.17,S3,63.6,63.6,0.0,36.4,63.6,0.0,59.33,1.96,53.53,66.1,47.3,High Sensitivity (Vulnerable)
+maize,72,7.44,S3,52.5,S3,94.7,94.7,0.0,5.3,94.7,0.0,56.68,2.02,50.52,62.97,14.95,Low Sensitivity (Robust)
+maize,73,20.15,S2,62.41,S2,99.9,99.9,0.0,99.9,0.1,0.0,66.57,2.13,59.51,73.45,0.57,Low Sensitivity (Robust)
+maize,74,5.8,S3,52.5,S3,94.7,94.7,0.0,5.3,94.7,0.0,56.68,2.02,50.52,62.97,14.95,Low Sensitivity (Robust)
+maize,75,12.24,S2,60.61,S2,99.0,99.0,0.0,99.0,1.0,0.0,64.77,2.04,58.37,71.11,4.04,Low Sensitivity (Robust)
+maize,76,9.43,S2,60.61,S2,99.0,99.0,0.0,99.0,1.0,0.0,64.77,2.04,58.37,71.11,4.04,Low Sensitivity (Robust)
+maize,77,7.97,S3,59.85,S2,96.6,3.4,0.0,96.6,3.4,0.0,64.02,2.16,57.01,70.74,10.7,High Sensitivity (Vulnerable)
+maize,78,5.7,S3,54.23,S3,78.3,78.3,0.0,21.7,78.3,0.0,58.42,2.06,52.26,64.61,37.73,Moderate Sensitivity
+maize,79,10.38,S3,53.37,S3,89.7,89.7,0.0,10.3,89.7,0.0,57.55,2.02,51.39,63.62,23.92,Moderate Sensitivity
+maize,80,3.64,S3,56.03,S2,54.2,45.8,0.0,54.2,45.8,0.0,60.22,2.18,53.4,66.84,49.75,High Sensitivity (Vulnerable)
+maize,81,3.12,S3,56.03,S2,54.2,45.8,0.0,54.2,45.8,0.0,60.22,2.18,53.4,66.84,49.75,High Sensitivity (Vulnerable)
+maize,82,43.78,S2,62.41,S2,99.9,99.9,0.0,99.9,0.1,0.0,66.57,2.13,59.51,73.45,0.57,Low Sensitivity (Robust)
+maize,83,12.25,S3,56.03,S2,54.2,45.8,0.0,54.2,45.8,0.0,60.22,2.18,53.4,66.84,49.75,High Sensitivity (Vulnerable)
+maize,84,10.66,S3,56.03,S2,54.2,45.8,0.0,54.2,45.8,0.0,60.22,2.18,53.4,66.84,49.75,High Sensitivity (Vulnerable)
+maize,85,6.6,S3,56.79,S2,69.5,30.5,0.0,69.5,30.5,0.0,60.96,2.06,54.43,67.06,44.37,High Sensitivity (Vulnerable)
+maize,86,3.58,S3,56.79,S2,69.5,30.5,0.0,69.5,30.5,0.0,60.96,2.06,54.43,67.06,44.37,High Sensitivity (Vulnerable)
+maize,87,4.71,S3,56.79,S2,69.5,30.5,0.0,69.5,30.5,0.0,60.96,2.06,54.43,67.06,44.37,High Sensitivity (Vulnerable)
+maize,88,2.52,S3,56.79,S2,69.5,30.5,0.0,69.5,30.5,0.0,60.96,2.06,54.43,67.06,44.37,High Sensitivity (Vulnerable)
+maize,89,1.87,S3,56.79,S2,69.5,30.5,0.0,69.5,30.5,0.0,60.96,2.06,54.43,67.06,44.37,High Sensitivity (Vulnerable)
+maize,90,10.51,S3,56.79,S2,69.5,30.5,0.0,69.5,30.5,0.0,60.96,2.06,54.43,67.06,44.37,High Sensitivity (Vulnerable)
+maize,91,2.54,S3,56.79,S2,69.5,30.5,0.0,69.5,30.5,0.0,60.96,2.06,54.43,67.06,44.37,High Sensitivity (Vulnerable)
+maize,92,1.8,S3,56.79,S2,69.5,30.5,0.0,69.5,30.5,0.0,60.96,2.06,54.43,67.06,44.37,High Sensitivity (Vulnerable)
+maize,93,2.65,S3,56.79,S2,69.5,30.5,0.0,69.5,30.5,0.0,60.96,2.06,54.43,67.06,44.37,High Sensitivity (Vulnerable)
+maize,94,8.77,S3,56.49,S2,62.8,37.2,0.0,62.8,37.2,0.0,60.62,2.1,52.27,66.49,47.61,High Sensitivity (Vulnerable)
+maize,95,5.41,S3,56.79,S2,69.5,30.5,0.0,69.5,30.5,0.0,60.96,2.06,54.43,67.06,44.37,High Sensitivity (Vulnerable)
+maize,96,8.87,S3,55.63,S3,52.9,52.9,0.0,47.1,52.9,0.0,59.81,2.0,53.86,66.35,49.88,High Sensitivity (Vulnerable)
+maize,97,4.68,S3,57.55,S2,78.0,22.0,0.0,78.0,22.0,0.0,61.7,2.16,53.33,67.94,38.01,High Sensitivity (Vulnerable)
+maize,98,6.41,S3,58.82,S2,92.1,7.9,0.0,92.1,7.9,0.0,62.97,2.03,55.71,68.78,19.93,High Sensitivity (Vulnerable)
+maize,99,8.02,S3,56.39,S2,61.3,38.7,0.0,61.3,38.7,0.0,60.55,2.1,52.75,66.72,48.14,High Sensitivity (Vulnerable)
+maize,100,5.18,S2,60.22,S2,98.0,98.0,0.0,98.0,2.0,0.0,64.36,2.07,56.78,70.84,7.07,Low Sensitivity (Robust)
+maize,101,1.23,S3,54.23,S3,78.3,78.3,0.0,21.7,78.3,0.0,58.42,2.06,52.26,64.61,37.73,Moderate Sensitivity
+maize,102,9.79,S3,54.23,S3,78.3,78.3,0.0,21.7,78.3,0.0,58.42,2.06,52.26,64.61,37.73,Moderate Sensitivity
+maize,104,4.51,S3,54.23,S3,78.3,78.3,0.0,21.7,78.3,0.0,58.42,2.06,52.26,64.61,37.73,Moderate Sensitivity
+maize,105,1.51,S3,54.23,S3,78.3,78.3,0.0,21.7,78.3,0.0,58.42,2.06,52.26,64.61,37.73,Moderate Sensitivity
+maize,106,11.01,S2,60.22,S2,98.0,98.0,0.0,98.0,2.0,0.0,64.36,2.07,56.78,70.84,7.07,Low Sensitivity (Robust)
+maize,107,4.43,S3,54.23,S3,78.3,78.3,0.0,21.7,78.3,0.0,58.42,2.06,52.26,64.61,37.73,Moderate Sensitivity
+maize,108,3.38,S3,52.99,S3,93.3,93.3,0.0,6.7,93.3,0.0,57.13,1.91,51.39,62.61,17.73,Low Sensitivity (Robust)
+maize,109,6.33,S3,56.03,S2,54.2,45.8,0.0,54.2,45.8,0.0,60.22,2.18,53.4,66.84,49.75,High Sensitivity (Vulnerable)
+maize,110,4.75,S3,57.11,S2,70.2,29.8,0.0,70.2,29.8,0.0,61.19,2.18,51.94,67.2,43.94,High Sensitivity (Vulnerable)
+maize,111,10.7,S2,61.37,S2,99.4,99.4,0.0,99.4,0.6,0.0,65.51,2.13,57.36,71.88,2.65,Low Sensitivity (Robust)
+maize,112,9.18,S3,58.22,S2,85.6,14.4,0.0,85.6,14.4,0.0,62.33,2.2,53.59,68.85,29.73,High Sensitivity (Vulnerable)
+maize,113,11.81,S3,54.99,S3,65.7,65.7,0.0,34.3,65.7,0.0,59.16,2.04,51.68,65.35,46.38,Moderate Sensitivity
+maize,114,2.31,S3,54.23,S3,78.3,78.3,0.0,21.7,78.3,0.0,58.42,2.06,52.26,64.61,37.73,Moderate Sensitivity
+maize,115,3.81,S3,57.55,S2,78.0,22.0,0.0,78.0,22.0,0.0,61.7,2.16,53.33,67.94,38.01,High Sensitivity (Vulnerable)
+maize,116,4.59,S3,54.99,S3,65.7,65.7,0.0,34.3,65.7,0.0,59.16,2.04,51.68,65.35,46.38,Moderate Sensitivity
+maize,117,2.4,S3,56.03,S2,54.2,45.8,0.0,54.2,45.8,0.0,60.22,2.18,53.4,66.84,49.75,High Sensitivity (Vulnerable)
+maize,118,1.48,S3,56.03,S2,54.2,45.8,0.0,54.2,45.8,0.0,60.22,2.18,53.4,66.84,49.75,High Sensitivity (Vulnerable)
+maize,119,6.86,S3,56.03,S2,54.2,45.8,0.0,54.2,45.8,0.0,60.22,2.18,53.4,66.84,49.75,High Sensitivity (Vulnerable)
+maize,120,4.97,S2,60.22,S2,98.0,98.0,0.0,98.0,2.0,0.0,64.36,2.07,56.78,70.84,7.07,Low Sensitivity (Robust)
+maize,121,3.27,S3,57.55,S2,78.0,22.0,0.0,78.0,22.0,0.0,61.7,2.16,53.33,67.94,38.01,High Sensitivity (Vulnerable)
+maize,122,7.45,S3,56.03,S2,54.2,45.8,0.0,54.2,45.8,0.0,60.22,2.18,53.4,66.84,49.75,High Sensitivity (Vulnerable)
+maize,123,8.91,S3,56.79,S2,69.5,30.5,0.0,69.5,30.5,0.0,60.96,2.06,54.43,67.06,44.37,High Sensitivity (Vulnerable)
+maize,124,13.95,S3,56.03,S2,54.2,45.8,0.0,54.2,45.8,0.0,60.22,2.18,53.4,66.84,49.75,High Sensitivity (Vulnerable)
+maize,125,6.28,S3,56.03,S2,54.2,45.8,0.0,54.2,45.8,0.0,60.22,2.18,53.4,66.84,49.75,High Sensitivity (Vulnerable)
+maize,126,6.82,S3,55.0,S3,65.6,65.6,0.0,34.4,65.6,0.0,59.17,2.22,52.21,65.39,46.43,Moderate Sensitivity
+maize,127,2.49,S3,56.03,S2,54.2,45.8,0.0,54.2,45.8,0.0,60.22,2.18,53.4,66.84,49.75,High Sensitivity (Vulnerable)
+maize,128,8.91,S3,56.03,S2,54.2,45.8,0.0,54.2,45.8,0.0,60.22,2.18,53.4,66.84,49.75,High Sensitivity (Vulnerable)
+maize,129,10.63,S3,54.23,S3,78.3,78.3,0.0,21.7,78.3,0.0,58.42,2.06,52.26,64.61,37.73,Moderate Sensitivity
+maize,130,0.6,S3,55.0,S3,65.6,65.6,0.0,34.4,65.6,0.0,59.17,2.22,52.21,65.39,46.43,Moderate Sensitivity
+maize,131,1.8,S3,54.23,S3,78.3,78.3,0.0,21.7,78.3,0.0,58.42,2.06,52.26,64.61,37.73,Moderate Sensitivity
+maize,132,2.74,S3,53.37,S3,89.7,89.7,0.0,10.3,89.7,0.0,57.55,2.02,51.39,63.62,23.92,Moderate Sensitivity
+maize,133,2.2,S3,56.03,S2,54.2,45.8,0.0,54.2,45.8,0.0,60.22,2.18,53.4,66.84,49.75,High Sensitivity (Vulnerable)
+maize,134,0.81,S3,52.5,S3,94.7,94.7,0.0,5.3,94.7,0.0,56.68,2.02,50.52,62.97,14.95,Low Sensitivity (Robust)
+maize,135,0.95,S3,52.5,S3,94.7,94.7,0.0,5.3,94.7,0.0,56.68,2.02,50.52,62.97,14.95,Low Sensitivity (Robust)
+maize,136,3.02,S3,52.5,S3,94.7,94.7,0.0,5.3,94.7,0.0,56.68,2.02,50.52,62.97,14.95,Low Sensitivity (Robust)
+maize,137,1.31,S3,56.03,S2,54.2,45.8,0.0,54.2,45.8,0.0,60.22,2.18,53.4,66.84,49.75,High Sensitivity (Vulnerable)
+maize,138,1.17,S3,53.37,S3,89.7,89.7,0.0,10.3,89.7,0.0,57.55,2.02,51.39,63.62,23.92,Moderate Sensitivity
+maize,139,0.72,S3,53.37,S3,89.7,89.7,0.0,10.3,89.7,0.0,57.55,2.02,51.39,63.62,23.92,Moderate Sensitivity
+maize,140,0.75,S3,53.37,S3,89.7,89.7,0.0,10.3,89.7,0.0,57.55,2.02,51.39,63.62,23.92,Moderate Sensitivity
+maize,141,2.86,S3,53.37,S3,89.7,89.7,0.0,10.3,89.7,0.0,57.55,2.02,51.39,63.62,23.92,Moderate Sensitivity
+maize,142,3.01,S3,53.37,S3,89.7,89.7,0.0,10.3,89.7,0.0,57.55,2.02,51.39,63.62,23.92,Moderate Sensitivity
+maize,143,1.99,S3,51.17,S3,97.5,97.5,0.0,2.5,97.5,0.0,55.36,2.2,48.62,61.68,8.43,Low Sensitivity (Robust)
+maize,144,2.16,S3,50.3,S3,99.1,99.1,0.0,0.9,99.1,0.0,54.49,2.15,47.88,60.92,3.7,Low Sensitivity (Robust)
+maize,145,0.78,S3,53.37,S3,89.7,89.7,0.0,10.3,89.7,0.0,57.55,2.02,51.39,63.62,23.92,Moderate Sensitivity
+maize,146,0.5,S3,53.37,S3,89.7,89.7,0.0,10.3,89.7,0.0,57.55,2.02,51.39,63.62,23.92,Moderate Sensitivity
+maize,147,0.19,S3,53.37,S3,89.7,89.7,0.0,10.3,89.7,0.0,57.55,2.02,51.39,63.62,23.92,Moderate Sensitivity
+maize,148,1.07,S3,53.37,S3,89.7,89.7,0.0,10.3,89.7,0.0,57.55,2.02,51.39,63.62,23.92,Moderate Sensitivity
+maize,149,1.51,S3,53.37,S3,89.7,89.7,0.0,10.3,89.7,0.0,57.55,2.02,51.39,63.62,23.92,Moderate Sensitivity
+maize,150,1.13,S3,53.37,S3,89.7,89.7,0.0,10.3,89.7,0.0,57.55,2.02,51.39,63.62,23.92,Moderate Sensitivity
+maize,151,0.58,S3,53.37,S3,89.7,89.7,0.0,10.3,89.7,0.0,57.55,2.02,51.39,63.62,23.92,Moderate Sensitivity
+maize,152,11.85,S3,50.71,S3,99.3,99.3,0.0,0.7,99.3,0.0,54.88,1.98,48.51,61.34,3.01,Low Sensitivity (Robust)
+maize,153,0.95,S3,47.6,S3,100.0,100.0,0.0,0.0,100.0,0.0,51.74,1.88,46.05,57.31,-0.0,Low Sensitivity (Robust)
+maize,154,0.19,S3,52.5,S3,94.7,94.7,0.0,5.3,94.7,0.0,56.68,2.02,50.52,62.97,14.95,Low Sensitivity (Robust)
+maize,155,2.72,S3,54.23,S3,78.3,78.3,0.0,21.7,78.3,0.0,58.42,2.06,52.26,64.61,37.73,Moderate Sensitivity
+maize,156,0.61,S3,56.79,S2,69.5,30.5,0.0,69.5,30.5,0.0,60.96,2.06,54.43,67.06,44.37,High Sensitivity (Vulnerable)
+maize,157,0.88,S3,56.79,S2,69.5,30.5,0.0,69.5,30.5,0.0,60.96,2.06,54.43,67.06,44.37,High Sensitivity (Vulnerable)
+maize,159,0.84,S3,55.92,S2,51.9,48.1,0.0,51.9,48.1,0.0,60.09,2.03,53.67,66.17,49.95,High Sensitivity (Vulnerable)
+maize,160,2.23,S2,60.61,S2,99.0,99.0,0.0,99.0,1.0,0.0,64.77,2.04,58.37,71.11,4.04,Low Sensitivity (Robust)
+maize,161,0.12,S3,53.37,S3,89.7,89.7,0.0,10.3,89.7,0.0,57.55,2.02,51.39,63.62,23.92,Moderate Sensitivity
+maize,162,1.18,S3,52.5,S3,94.7,94.7,0.0,5.3,94.7,0.0,56.68,2.02,50.52,62.97,14.95,Low Sensitivity (Robust)
+maize,163,0.99,S3,53.37,S3,89.7,89.7,0.0,10.3,89.7,0.0,57.55,2.02,51.39,63.62,23.92,Moderate Sensitivity
+maize,164,1.3,S3,54.23,S3,78.3,78.3,0.0,21.7,78.3,0.0,58.42,2.06,52.26,64.61,37.73,Moderate Sensitivity
+maize,165,1.69,S3,54.23,S3,78.3,78.3,0.0,21.7,78.3,0.0,58.42,2.06,52.26,64.61,37.73,Moderate Sensitivity
+maize,166,1.97,S3,53.37,S3,89.7,89.7,0.0,10.3,89.7,0.0,57.55,2.02,51.39,63.62,23.92,Moderate Sensitivity
+maize,167,0.21,S3,53.37,S3,89.7,89.7,0.0,10.3,89.7,0.0,57.55,2.02,51.39,63.62,23.92,Moderate Sensitivity
+maize,168,0.48,S3,54.23,S3,78.3,78.3,0.0,21.7,78.3,0.0,58.42,2.06,52.26,64.61,37.73,Moderate Sensitivity
+maize,169,0.72,S3,55.16,S3,62.4,62.4,0.0,37.6,62.4,0.0,59.35,2.14,52.53,65.8,47.76,High Sensitivity (Vulnerable)
+maize,170,0.44,S3,55.16,S3,62.4,62.4,0.0,37.6,62.4,0.0,59.35,2.14,52.53,65.8,47.76,High Sensitivity (Vulnerable)
+maize,171,0.8,S3,55.16,S3,62.4,62.4,0.0,37.6,62.4,0.0,59.35,2.14,52.53,65.8,47.76,High Sensitivity (Vulnerable)
+maize,172,0.99,S3,56.03,S2,54.2,45.8,0.0,54.2,45.8,0.0,60.22,2.18,53.4,66.84,49.75,High Sensitivity (Vulnerable)
+maize,173,0.15,S3,56.03,S2,54.2,45.8,0.0,54.2,45.8,0.0,60.22,2.18,53.4,66.84,49.75,High Sensitivity (Vulnerable)
+maize,174,0.4,S3,56.03,S2,54.2,45.8,0.0,54.2,45.8,0.0,60.22,2.18,53.4,66.84,49.75,High Sensitivity (Vulnerable)
+maize,175,0.59,S3,56.03,S2,54.2,45.8,0.0,54.2,45.8,0.0,60.22,2.18,53.4,66.84,49.75,High Sensitivity (Vulnerable)
+maize,176,0.71,S3,56.03,S2,54.2,45.8,0.0,54.2,45.8,0.0,60.22,2.18,53.4,66.84,49.75,High Sensitivity (Vulnerable)
+maize,177,0.83,S3,56.03,S2,54.2,45.8,0.0,54.2,45.8,0.0,60.22,2.18,53.4,66.84,49.75,High Sensitivity (Vulnerable)
+maize,179,3.01,S3,56.79,S2,69.5,30.5,0.0,69.5,30.5,0.0,60.96,2.06,54.43,67.06,44.37,High Sensitivity (Vulnerable)
+maize,180,4.57,S3,56.79,S2,69.5,30.5,0.0,69.5,30.5,0.0,60.96,2.06,54.43,67.06,44.37,High Sensitivity (Vulnerable)
+maize,181,0.57,S3,56.03,S2,54.2,45.8,0.0,54.2,45.8,0.0,60.22,2.18,53.4,66.84,49.75,High Sensitivity (Vulnerable)
+maize,182,0.3,S3,56.03,S2,54.2,45.8,0.0,54.2,45.8,0.0,60.22,2.18,53.4,66.84,49.75,High Sensitivity (Vulnerable)
+maize,183,0.25,S3,54.23,S3,78.3,78.3,0.0,21.7,78.3,0.0,58.42,2.06,52.26,64.61,37.73,Moderate Sensitivity
+maize,184,0.25,S3,54.23,S3,78.3,78.3,0.0,21.7,78.3,0.0,58.42,2.06,52.26,64.61,37.73,Moderate Sensitivity
+maize,185,0.05,S3,56.03,S2,54.2,45.8,0.0,54.2,45.8,0.0,60.22,2.18,53.4,66.84,49.75,High Sensitivity (Vulnerable)
+maize,186,0.03,S3,56.03,S2,54.2,45.8,0.0,54.2,45.8,0.0,60.22,2.18,53.4,66.84,49.75,High Sensitivity (Vulnerable)
+maize,187,0.28,S3,56.03,S2,54.2,45.8,0.0,54.2,45.8,0.0,60.22,2.18,53.4,66.84,49.75,High Sensitivity (Vulnerable)
+maize,188,0.39,S3,54.23,S3,78.3,78.3,0.0,21.7,78.3,0.0,58.42,2.06,52.26,64.61,37.73,Moderate Sensitivity
+maize,189,0.21,S3,56.03,S2,54.2,45.8,0.0,54.2,45.8,0.0,60.22,2.18,53.4,66.84,49.75,High Sensitivity (Vulnerable)
+maize,190,0.46,S3,54.23,S3,78.3,78.3,0.0,21.7,78.3,0.0,58.42,2.06,52.26,64.61,37.73,Moderate Sensitivity
+maize,191,0.34,S3,54.23,S3,78.3,78.3,0.0,21.7,78.3,0.0,58.42,2.06,52.26,64.61,37.73,Moderate Sensitivity
+maize,192,0.27,S3,54.23,S3,78.3,78.3,0.0,21.7,78.3,0.0,58.42,2.06,52.26,64.61,37.73,Moderate Sensitivity
+maize,193,0.05,S3,56.03,S2,54.2,45.8,0.0,54.2,45.8,0.0,60.22,2.18,53.4,66.84,49.75,High Sensitivity (Vulnerable)
+maize,194,0.03,S3,56.03,S2,54.2,45.8,0.0,54.2,45.8,0.0,60.22,2.18,53.4,66.84,49.75,High Sensitivity (Vulnerable)
+maize,195,0.3,S3,56.03,S2,54.2,45.8,0.0,54.2,45.8,0.0,60.22,2.18,53.4,66.84,49.75,High Sensitivity (Vulnerable)
+maize,196,0.04,S3,56.03,S2,54.2,45.8,0.0,54.2,45.8,0.0,60.22,2.18,53.4,66.84,49.75,High Sensitivity (Vulnerable)
+maize,197,2.49,S3,54.23,S3,78.3,78.3,0.0,21.7,78.3,0.0,58.42,2.06,52.26,64.61,37.73,Moderate Sensitivity
+maize,198,0.13,S3,56.03,S2,54.2,45.8,0.0,54.2,45.8,0.0,60.22,2.18,53.4,66.84,49.75,High Sensitivity (Vulnerable)
+maize,200,0.09,S3,56.03,S2,54.2,45.8,0.0,54.2,45.8,0.0,60.22,2.18,53.4,66.84,49.75,High Sensitivity (Vulnerable)
+maize,201,0.18,S3,54.23,S3,78.3,78.3,0.0,21.7,78.3,0.0,58.42,2.06,52.26,64.61,37.73,Moderate Sensitivity
+maize,202,0.44,S3,56.03,S2,54.2,45.8,0.0,54.2,45.8,0.0,60.22,2.18,53.4,66.84,49.75,High Sensitivity (Vulnerable)
+maize,203,0.36,S3,55.02,S3,64.5,64.5,0.0,35.5,64.5,0.0,59.2,2.14,52.71,65.86,46.92,High Sensitivity (Vulnerable)
+maize,204,0.36,S3,56.03,S2,54.2,45.8,0.0,54.2,45.8,0.0,60.22,2.18,53.4,66.84,49.75,High Sensitivity (Vulnerable)
+maize,205,0.18,S3,56.03,S2,54.2,45.8,0.0,54.2,45.8,0.0,60.22,2.18,53.4,66.84,49.75,High Sensitivity (Vulnerable)
+maize,206,0.33,S3,55.02,S3,64.5,64.5,0.0,35.5,64.5,0.0,59.2,2.14,52.71,65.86,46.92,High Sensitivity (Vulnerable)
+maize,207,0.11,S3,56.03,S2,54.2,45.8,0.0,54.2,45.8,0.0,60.22,2.18,53.4,66.84,49.75,High Sensitivity (Vulnerable)
+maize,208,0.92,S3,56.03,S2,54.2,45.8,0.0,54.2,45.8,0.0,60.22,2.18,53.4,66.84,49.75,High Sensitivity (Vulnerable)
+maize,209,0.29,S3,56.03,S2,54.2,45.8,0.0,54.2,45.8,0.0,60.22,2.18,53.4,66.84,49.75,High Sensitivity (Vulnerable)
+maize,210,0.46,S3,55.02,S3,64.5,64.5,0.0,35.5,64.5,0.0,59.2,2.14,52.71,65.86,46.92,High Sensitivity (Vulnerable)
+maize,211,0.48,S3,55.02,S3,64.5,64.5,0.0,35.5,64.5,0.0,59.2,2.14,52.71,65.86,46.92,High Sensitivity (Vulnerable)
+maize,212,0.47,S3,55.02,S3,64.5,64.5,0.0,35.5,64.5,0.0,59.2,2.14,52.71,65.86,46.92,High Sensitivity (Vulnerable)
+maize,213,0.11,S3,56.03,S2,54.2,45.8,0.0,54.2,45.8,0.0,60.22,2.18,53.4,66.84,49.75,High Sensitivity (Vulnerable)
+maize,214,3.41,S3,56.03,S2,54.2,45.8,0.0,54.2,45.8,0.0,60.22,2.18,53.4,66.84,49.75,High Sensitivity (Vulnerable)
+maize,215,2.31,S3,55.02,S3,64.5,64.5,0.0,35.5,64.5,0.0,59.2,2.14,52.71,65.86,46.92,High Sensitivity (Vulnerable)
+maize,217,4.06,S3,47.91,S3,100.0,100.0,0.0,0.0,100.0,0.0,52.11,2.2,46.18,59.26,-0.0,Low Sensitivity (Robust)
+maize,218,0.3,S3,53.37,S3,89.7,89.7,0.0,10.3,89.7,0.0,57.55,2.02,51.39,63.62,23.92,Moderate Sensitivity
+maize,219,4.15,S2,60.37,S2,98.3,98.3,0.0,98.3,1.7,0.0,64.49,2.1,56.89,70.66,6.21,Low Sensitivity (Robust)
+maize,220,0.29,S3,56.03,S2,54.2,45.8,0.0,54.2,45.8,0.0,60.22,2.18,53.4,66.84,49.75,High Sensitivity (Vulnerable)
+maize,221,1.77,S3,56.03,S2,54.2,45.8,0.0,54.2,45.8,0.0,60.22,2.18,53.4,66.84,49.75,High Sensitivity (Vulnerable)
+maize,222,1.67,S3,54.23,S3,78.3,78.3,0.0,21.7,78.3,0.0,58.42,2.06,52.26,64.61,37.73,Moderate Sensitivity
+tomato,1,3.92,S3,54.73,S3,66.7,66.7,0.0,33.3,66.7,0.0,59.09,2.03,53.25,65.23,45.9,Moderate Sensitivity
+tomato,2,21.48,S3,52.12,S3,96.4,96.4,0.0,3.6,96.4,0.0,56.47,2.02,50.53,62.52,11.18,Low Sensitivity (Robust)
+tomato,4,0.11,S3,52.23,S3,94.6,94.6,0.0,5.4,94.6,0.0,56.56,2.09,50.5,63.34,15.16,Low Sensitivity (Robust)
+tomato,5,0.24,S3,51.16,S3,98.4,98.4,0.0,1.6,98.4,0.0,55.48,2.13,49.29,62.4,5.92,Low Sensitivity (Robust)
+tomato,6,0.91,S3,53.12,S3,88.2,88.2,0.0,11.8,88.2,0.0,57.46,2.09,51.41,64.12,26.18,Moderate Sensitivity
+tomato,7,0.64,S3,53.12,S3,88.2,88.2,0.0,11.8,88.2,0.0,57.46,2.09,51.41,64.12,26.18,Moderate Sensitivity
+tomato,8,1.53,S3,53.24,S3,89.2,89.2,0.0,10.8,89.2,0.0,57.59,1.99,51.82,63.87,24.69,Moderate Sensitivity
+tomato,9,0.14,S3,52.12,S3,96.4,96.4,0.0,3.6,96.4,0.0,56.47,2.02,50.53,62.52,11.18,Low Sensitivity (Robust)
+tomato,10,0.66,S3,48.5,S3,100.0,100.0,0.0,0.0,100.0,0.0,52.85,2.17,46.88,59.96,-0.0,Low Sensitivity (Robust)
+tomato,11,5.52,S3,49.44,S3,99.8,99.8,0.0,0.2,99.8,0.0,53.78,2.21,47.47,61.15,1.04,Low Sensitivity (Robust)
+tomato,13,1.71,S3,48.5,S3,100.0,100.0,0.0,0.0,100.0,0.0,52.85,2.17,46.88,59.96,-0.0,Low Sensitivity (Robust)
+tomato,14,2.47,S3,48.5,S3,100.0,100.0,0.0,0.0,100.0,0.0,52.85,2.17,46.88,59.96,-0.0,Low Sensitivity (Robust)
+tomato,15,0.72,S3,51.37,S3,99.3,99.3,0.0,0.7,99.3,0.0,55.69,1.88,50.44,61.06,3.01,Low Sensitivity (Robust)
+tomato,16,0.41,S3,48.24,S3,100.0,100.0,0.0,0.0,100.0,0.0,52.56,2.02,46.18,58.09,-0.0,Low Sensitivity (Robust)
+tomato,17,13.52,S3,46.23,S3,100.0,100.0,0.0,0.0,100.0,0.0,50.54,2.03,44.31,56.35,-0.0,Low Sensitivity (Robust)
+tomato,18,3.06,S3,46.23,S3,100.0,100.0,0.0,0.0,100.0,0.0,50.54,2.03,44.31,56.35,-0.0,Low Sensitivity (Robust)
+tomato,19,2.77,S3,51.23,S3,98.9,98.9,0.0,1.1,98.9,0.0,55.57,1.97,50.07,61.68,4.37,Low Sensitivity (Robust)
+tomato,20,3.2,S3,52.12,S3,96.4,96.4,0.0,3.6,96.4,0.0,56.47,2.02,50.53,62.52,11.18,Low Sensitivity (Robust)
+tomato,21,0.68,S3,52.12,S3,96.4,96.4,0.0,3.6,96.4,0.0,56.47,2.02,50.53,62.52,11.18,Low Sensitivity (Robust)
+tomato,22,5.95,S3,52.12,S3,96.4,96.4,0.0,3.6,96.4,0.0,56.47,2.02,50.53,62.52,11.18,Low Sensitivity (Robust)
+tomato,23,12.41,S3,58.67,S2,93.0,7.0,0.0,93.0,7.0,0.0,63.04,2.04,56.86,69.47,18.3,High Sensitivity (Vulnerable)
+tomato,24,13.78,S3,52.12,S3,96.4,96.4,0.0,3.6,96.4,0.0,56.47,2.02,50.53,62.52,11.18,Low Sensitivity (Robust)
+tomato,25,1.91,S3,58.67,S2,93.0,7.0,0.0,93.0,7.0,0.0,63.04,2.04,56.86,69.47,18.3,High Sensitivity (Vulnerable)
+tomato,26,1.06,S3,58.67,S2,93.0,7.0,0.0,93.0,7.0,0.0,63.04,2.04,56.86,69.47,18.3,High Sensitivity (Vulnerable)
+tomato,28,3.86,S3,58.67,S2,93.0,7.0,0.0,93.0,7.0,0.0,63.04,2.04,56.86,69.47,18.3,High Sensitivity (Vulnerable)
+tomato,29,17.22,S3,54.73,S3,66.7,66.7,0.0,33.3,66.7,0.0,59.09,2.03,53.25,65.23,45.9,Moderate Sensitivity
+tomato,30,20.21,S3,58.67,S2,93.0,7.0,0.0,93.0,7.0,0.0,63.04,2.04,56.86,69.47,18.3,High Sensitivity (Vulnerable)
+tomato,31,12.55,S3,58.36,S2,89.3,10.7,0.0,89.3,10.7,0.0,62.68,2.13,55.62,70.14,24.54,High Sensitivity (Vulnerable)
+tomato,32,15.89,S2,62.35,S2,99.9,99.9,0.0,99.9,0.1,0.0,66.7,2.06,59.92,72.86,0.57,Low Sensitivity (Robust)
+tomato,33,3.88,S3,59.79,S2,98.3,1.7,0.0,98.3,1.7,0.0,64.15,1.99,58.15,70.54,6.21,High Sensitivity (Vulnerable)
+tomato,34,5.1,S3,59.79,S2,98.3,1.7,0.0,98.3,1.7,0.0,64.15,1.99,58.15,70.54,6.21,High Sensitivity (Vulnerable)
+tomato,35,84.05,S3,58.67,S2,93.0,7.0,0.0,93.0,7.0,0.0,63.04,2.04,56.86,69.47,18.3,High Sensitivity (Vulnerable)
+tomato,37,0.54,S3,52.12,S3,96.4,96.4,0.0,3.6,96.4,0.0,56.47,2.02,50.53,62.52,11.18,Low Sensitivity (Robust)
+tomato,38,6.15,S3,52.12,S3,96.4,96.4,0.0,3.6,96.4,0.0,56.47,2.02,50.53,62.52,11.18,Low Sensitivity (Robust)
+tomato,39,27.43,S3,58.91,S2,95.2,4.8,0.0,95.2,4.8,0.0,63.25,1.96,57.69,69.75,13.89,High Sensitivity (Vulnerable)
+tomato,39/A,12.59,S3,54.73,S3,66.7,66.7,0.0,33.3,66.7,0.0,59.09,2.03,53.25,65.23,45.9,Moderate Sensitivity
+tomato,39/B,14.84,S3,54.73,S3,66.7,66.7,0.0,33.3,66.7,0.0,59.09,2.03,53.25,65.23,45.9,Moderate Sensitivity
+tomato,40,1.57,S3,52.35,S3,95.8,95.8,0.0,4.2,95.8,0.0,56.69,1.94,51.18,62.74,12.57,Low Sensitivity (Robust)
+tomato,41,6.71,S3,53.24,S3,89.2,89.2,0.0,10.8,89.2,0.0,57.59,1.99,51.82,63.87,24.69,Moderate Sensitivity
+tomato,42,1.33,S3,49.22,S3,100.0,100.0,0.0,0.0,100.0,0.0,53.55,2.09,46.91,59.53,-0.0,Low Sensitivity (Robust)
+tomato,43,16.41,S3,56.06,S2,56.8,43.2,0.0,56.8,43.2,0.0,60.42,2.04,54.08,66.7,49.33,High Sensitivity (Vulnerable)
+tomato,44,1.56,S3,57.18,S2,77.9,22.1,0.0,77.9,22.1,0.0,61.54,2.01,55.38,67.77,38.1,High Sensitivity (Vulnerable)
+tomato,45,1.73,S3,57.18,S2,77.9,22.1,0.0,77.9,22.1,0.0,61.54,2.01,55.38,67.77,38.1,High Sensitivity (Vulnerable)
+tomato,46,5.86,S2,60.73,S2,99.7,99.7,0.0,99.7,0.3,0.0,65.08,2.0,59.21,71.43,1.47,Low Sensitivity (Robust)
+tomato,47,5.1,S3,59.05,S2,94.3,5.7,0.0,94.3,5.7,0.0,63.4,2.08,57.39,69.97,15.77,High Sensitivity (Vulnerable)
+tomato,48,10.14,S2,60.73,S2,99.7,99.7,0.0,99.7,0.3,0.0,65.08,2.0,59.21,71.43,1.47,Low Sensitivity (Robust)
+tomato,49,4.01,S3,59.79,S2,98.3,1.7,0.0,98.3,1.7,0.0,64.15,1.99,58.15,70.54,6.21,High Sensitivity (Vulnerable)
+tomato,50,20.9,S3,57.51,S2,82.0,18.0,0.0,82.0,18.0,0.0,61.88,1.99,55.67,68.82,34.0,High Sensitivity (Vulnerable)
+tomato,51,6.5,S3,58.67,S2,93.0,7.0,0.0,93.0,7.0,0.0,63.04,2.04,56.86,69.47,18.3,High Sensitivity (Vulnerable)
+tomato,52,14.71,S3,52.12,S3,96.4,96.4,0.0,3.6,96.4,0.0,56.47,2.02,50.53,62.52,11.18,Low Sensitivity (Robust)
+tomato,53,6.79,S3,52.12,S3,96.4,96.4,0.0,3.6,96.4,0.0,56.47,2.02,50.53,62.52,11.18,Low Sensitivity (Robust)
+tomato,54,7.43,S3,52.12,S3,96.4,96.4,0.0,3.6,96.4,0.0,56.47,2.02,50.53,62.52,11.18,Low Sensitivity (Robust)
+tomato,55,3.33,S2,60.56,S2,99.0,99.0,0.0,99.0,1.0,0.0,64.92,2.14,58.55,71.91,4.04,Low Sensitivity (Robust)
+tomato,56,3.06,S3,58.67,S2,93.0,7.0,0.0,93.0,7.0,0.0,63.04,2.04,56.86,69.47,18.3,High Sensitivity (Vulnerable)
+tomato,57,12.61,S2,60.56,S2,99.0,99.0,0.0,99.0,1.0,0.0,64.92,2.14,58.55,71.91,4.04,Low Sensitivity (Robust)
+tomato,58,9.92,S3,57.95,S2,85.4,14.6,0.0,85.4,14.6,0.0,62.31,2.15,55.77,69.14,29.99,High Sensitivity (Vulnerable)
+tomato,59,13.8,S2,60.56,S2,99.0,99.0,0.0,99.0,1.0,0.0,64.92,2.14,58.55,71.91,4.04,Low Sensitivity (Robust)
+tomato,60,17.0,S3,52.12,S3,96.4,96.4,0.0,3.6,96.4,0.0,56.47,2.02,50.53,62.52,11.18,Low Sensitivity (Robust)
+tomato,61,6.11,S3,58.67,S2,93.0,7.0,0.0,93.0,7.0,0.0,63.04,2.04,56.86,69.47,18.3,High Sensitivity (Vulnerable)
+tomato,62,9.49,S2,60.56,S2,99.0,99.0,0.0,99.0,1.0,0.0,64.92,2.14,58.55,71.91,4.04,Low Sensitivity (Robust)
+tomato,63,2.97,S3,56.06,S2,56.8,43.2,0.0,56.8,43.2,0.0,60.42,2.04,54.08,66.7,49.33,High Sensitivity (Vulnerable)
+tomato,64,2.79,S3,56.06,S2,56.8,43.2,0.0,56.8,43.2,0.0,60.42,2.04,54.08,66.7,49.33,High Sensitivity (Vulnerable)
+tomato,65,2.48,S2,60.56,S2,99.0,99.0,0.0,99.0,1.0,0.0,64.92,2.14,58.55,71.91,4.04,Low Sensitivity (Robust)
+tomato,66,7.29,S2,60.56,S2,99.0,99.0,0.0,99.0,1.0,0.0,64.92,2.14,58.55,71.91,4.04,Low Sensitivity (Robust)
+tomato,67,32.06,S3,59.79,S2,98.3,1.7,0.0,98.3,1.7,0.0,64.15,1.99,58.15,70.54,6.21,High Sensitivity (Vulnerable)
+tomato,67/A,13.79,S3,54.73,S3,66.7,66.7,0.0,33.3,66.7,0.0,59.09,2.03,53.25,65.23,45.9,Moderate Sensitivity
+tomato,67/B,18.27,S3,54.73,S3,66.7,66.7,0.0,33.3,66.7,0.0,59.09,2.03,53.25,65.23,45.9,Moderate Sensitivity
+tomato,68,7.66,S3,57.18,S2,77.9,22.1,0.0,77.9,22.1,0.0,61.54,2.01,55.38,67.77,38.1,High Sensitivity (Vulnerable)
+tomato,69,12.05,S3,52.12,S3,96.4,96.4,0.0,3.6,96.4,0.0,56.47,2.02,50.53,62.52,11.18,Low Sensitivity (Robust)
+tomato,70,6.17,S3,52.12,S3,96.4,96.4,0.0,3.6,96.4,0.0,56.47,2.02,50.53,62.52,11.18,Low Sensitivity (Robust)
+tomato,71,7.77,S3,56.95,S2,74.4,25.6,0.0,74.4,25.6,0.0,61.31,1.97,55.27,68.0,41.03,High Sensitivity (Vulnerable)
+tomato,72,7.44,S3,54.17,S3,76.7,76.7,0.0,23.3,76.7,0.0,58.52,2.02,52.89,65.07,39.16,Moderate Sensitivity
+tomato,73,20.15,S2,60.56,S2,99.0,99.0,0.0,99.0,1.0,0.0,64.92,2.14,58.55,71.91,4.04,Low Sensitivity (Robust)
+tomato,74,5.8,S3,54.17,S3,76.7,76.7,0.0,23.3,76.7,0.0,58.52,2.02,52.89,65.07,39.16,Moderate Sensitivity
+tomato,75,12.24,S3,58.67,S2,93.0,7.0,0.0,93.0,7.0,0.0,63.04,2.04,56.86,69.47,18.3,High Sensitivity (Vulnerable)
+tomato,76,9.43,S3,58.67,S2,93.0,7.0,0.0,93.0,7.0,0.0,63.04,2.04,56.86,69.47,18.3,High Sensitivity (Vulnerable)
+tomato,77,7.97,S3,57.95,S2,85.4,14.6,0.0,85.4,14.6,0.0,62.31,2.15,55.77,69.14,29.99,High Sensitivity (Vulnerable)
+tomato,78,5.7,S3,52.12,S3,96.4,96.4,0.0,3.6,96.4,0.0,56.47,2.02,50.53,62.52,11.18,Low Sensitivity (Robust)
+tomato,79,10.38,S3,53.24,S3,89.2,89.2,0.0,10.8,89.2,0.0,57.59,1.99,51.82,63.87,24.69,Moderate Sensitivity
+tomato,80,3.64,S3,54.0,S3,77.5,77.5,0.0,22.5,77.5,0.0,58.36,2.14,52.22,64.9,38.46,Moderate Sensitivity
+tomato,81,3.12,S3,54.0,S3,77.5,77.5,0.0,22.5,77.5,0.0,58.36,2.14,52.22,64.9,38.46,Moderate Sensitivity
+tomato,82,43.78,S2,60.56,S2,99.0,99.0,0.0,99.0,1.0,0.0,64.92,2.14,58.55,71.91,4.04,Low Sensitivity (Robust)
+tomato,83,12.25,S3,54.0,S3,77.5,77.5,0.0,22.5,77.5,0.0,58.36,2.14,52.22,64.9,38.46,Moderate Sensitivity
+tomato,84,10.66,S3,54.0,S3,77.5,77.5,0.0,22.5,77.5,0.0,58.36,2.14,52.22,64.9,38.46,Moderate Sensitivity
+tomato,85,6.6,S3,54.73,S3,66.7,66.7,0.0,33.3,66.7,0.0,59.09,2.03,53.25,65.23,45.9,Moderate Sensitivity
+tomato,86,3.58,S3,54.73,S3,66.7,66.7,0.0,33.3,66.7,0.0,59.09,2.03,53.25,65.23,45.9,Moderate Sensitivity
+tomato,87,4.71,S3,54.73,S3,66.7,66.7,0.0,33.3,66.7,0.0,59.09,2.03,53.25,65.23,45.9,Moderate Sensitivity
+tomato,88,2.52,S3,54.73,S3,66.7,66.7,0.0,33.3,66.7,0.0,59.09,2.03,53.25,65.23,45.9,Moderate Sensitivity
+tomato,89,1.87,S3,54.73,S3,66.7,66.7,0.0,33.3,66.7,0.0,59.09,2.03,53.25,65.23,45.9,Moderate Sensitivity
+tomato,90,10.51,S3,54.73,S3,66.7,66.7,0.0,33.3,66.7,0.0,59.09,2.03,53.25,65.23,45.9,Moderate Sensitivity
+tomato,91,2.54,S3,54.73,S3,66.7,66.7,0.0,33.3,66.7,0.0,59.09,2.03,53.25,65.23,45.9,Moderate Sensitivity
+tomato,92,1.8,S3,54.73,S3,66.7,66.7,0.0,33.3,66.7,0.0,59.09,2.03,53.25,65.23,45.9,Moderate Sensitivity
+tomato,93,2.65,S3,54.73,S3,66.7,66.7,0.0,33.3,66.7,0.0,59.09,2.03,53.25,65.23,45.9,Moderate Sensitivity
+tomato,94,8.77,S3,54.47,S3,70.0,70.0,0.0,30.0,70.0,0.0,58.81,2.09,51.1,64.44,44.06,Moderate Sensitivity
+tomato,95,5.41,S3,54.73,S3,66.7,66.7,0.0,33.3,66.7,0.0,59.09,2.03,53.25,65.23,45.9,Moderate Sensitivity
+tomato,96,8.87,S3,53.57,S3,83.8,83.8,0.0,16.2,83.8,0.0,57.93,1.98,52.12,64.58,31.95,Moderate Sensitivity
+tomato,97,4.68,S3,55.45,S3,54.0,54.0,0.0,46.0,54.0,0.0,59.81,2.15,52.07,65.66,49.77,High Sensitivity (Vulnerable)
+tomato,98,6.41,S3,56.79,S2,70.7,29.3,0.0,70.7,29.3,0.0,61.15,2.02,54.53,67.06,43.63,High Sensitivity (Vulnerable)
+tomato,99,8.02,S3,54.29,S3,72.2,72.2,0.0,27.8,72.2,0.0,58.65,2.1,51.49,64.91,42.64,Moderate Sensitivity
+tomato,100,5.18,S3,58.24,S2,89.9,10.1,0.0,89.9,10.1,0.0,62.6,2.1,55.64,69.15,23.61,High Sensitivity (Vulnerable)
+tomato,101,1.23,S3,52.12,S3,96.4,96.4,0.0,3.6,96.4,0.0,56.47,2.02,50.53,62.52,11.18,Low Sensitivity (Robust)
+tomato,102,9.79,S3,52.12,S3,96.4,96.4,0.0,3.6,96.4,0.0,56.47,2.02,50.53,62.52,11.18,Low Sensitivity (Robust)
+tomato,104,4.51,S3,52.12,S3,96.4,96.4,0.0,3.6,96.4,0.0,56.47,2.02,50.53,62.52,11.18,Low Sensitivity (Robust)
+tomato,105,1.51,S3,52.12,S3,96.4,96.4,0.0,3.6,96.4,0.0,56.47,2.02,50.53,62.52,11.18,Low Sensitivity (Robust)
+tomato,106,11.01,S3,58.24,S2,89.9,10.1,0.0,89.9,10.1,0.0,62.6,2.1,55.64,69.15,23.61,High Sensitivity (Vulnerable)
+tomato,107,4.43,S3,52.12,S3,96.4,96.4,0.0,3.6,96.4,0.0,56.47,2.02,50.53,62.52,11.18,Low Sensitivity (Robust)
+tomato,108,3.38,S3,54.91,S3,63.9,63.9,0.0,36.1,63.9,0.0,59.23,1.91,53.69,64.77,47.18,High Sensitivity (Vulnerable)
+tomato,109,6.33,S3,54.0,S3,77.5,77.5,0.0,22.5,77.5,0.0,58.36,2.14,52.22,64.9,38.46,Moderate Sensitivity
+tomato,110,4.75,S3,55.17,S3,59.2,59.2,0.0,40.8,59.2,0.0,59.5,2.2,50.83,65.68,48.77,High Sensitivity (Vulnerable)
+tomato,111,10.7,S3,59.4,S2,96.1,3.9,0.0,96.1,3.9,0.0,63.76,2.14,56.22,69.8,11.88,High Sensitivity (Vulnerable)
+tomato,112,9.18,S3,56.25,S2,58.9,41.1,0.0,58.9,41.1,0.0,60.6,2.22,52.4,66.56,48.85,High Sensitivity (Vulnerable)
+tomato,113,11.81,S3,52.84,S3,91.9,91.9,0.0,8.1,91.9,0.0,57.2,2.01,50.38,63.15,20.28,Low Sensitivity (Robust)
+tomato,114,2.31,S3,52.12,S3,96.4,96.4,0.0,3.6,96.4,0.0,56.47,2.02,50.53,62.52,11.18,Low Sensitivity (Robust)
+tomato,115,3.81,S3,55.45,S3,54.0,54.0,0.0,46.0,54.0,0.0,59.81,2.15,52.07,65.66,49.77,High Sensitivity (Vulnerable)
+tomato,116,4.59,S3,52.84,S3,91.9,91.9,0.0,8.1,91.9,0.0,57.2,2.01,50.38,63.15,20.28,Low Sensitivity (Robust)
+tomato,117,2.4,S3,54.0,S3,77.5,77.5,0.0,22.5,77.5,0.0,58.36,2.14,52.22,64.9,38.46,Moderate Sensitivity
+tomato,118,1.48,S3,54.0,S3,77.5,77.5,0.0,22.5,77.5,0.0,58.36,2.14,52.22,64.9,38.46,Moderate Sensitivity
+tomato,119,6.86,S3,54.0,S3,77.5,77.5,0.0,22.5,77.5,0.0,58.36,2.14,52.22,64.9,38.46,Moderate Sensitivity
+tomato,120,4.97,S3,58.24,S2,89.9,10.1,0.0,89.9,10.1,0.0,62.6,2.1,55.64,69.15,23.61,High Sensitivity (Vulnerable)
+tomato,121,3.27,S3,55.45,S3,54.0,54.0,0.0,46.0,54.0,0.0,59.81,2.15,52.07,65.66,49.77,High Sensitivity (Vulnerable)
+tomato,122,7.45,S3,54.0,S3,77.5,77.5,0.0,22.5,77.5,0.0,58.36,2.14,52.22,64.9,38.46,Moderate Sensitivity
+tomato,123,8.91,S3,54.73,S3,66.7,66.7,0.0,33.3,66.7,0.0,59.09,2.03,53.25,65.23,45.9,Moderate Sensitivity
+tomato,124,13.95,S3,54.0,S3,77.5,77.5,0.0,22.5,77.5,0.0,58.36,2.14,52.22,64.9,38.46,Moderate Sensitivity
+tomato,125,6.28,S3,54.0,S3,77.5,77.5,0.0,22.5,77.5,0.0,58.36,2.14,52.22,64.9,38.46,Moderate Sensitivity
+tomato,126,6.82,S3,52.93,S3,89.5,89.5,0.0,10.5,89.5,0.0,57.29,2.2,50.56,63.97,24.23,Moderate Sensitivity
+tomato,127,2.49,S3,54.0,S3,77.5,77.5,0.0,22.5,77.5,0.0,58.36,2.14,52.22,64.9,38.46,Moderate Sensitivity
+tomato,128,8.91,S3,54.0,S3,77.5,77.5,0.0,22.5,77.5,0.0,58.36,2.14,52.22,64.9,38.46,Moderate Sensitivity
+tomato,129,10.63,S3,52.12,S3,96.4,96.4,0.0,3.6,96.4,0.0,56.47,2.02,50.53,62.52,11.18,Low Sensitivity (Robust)
+tomato,130,0.6,S3,52.93,S3,89.5,89.5,0.0,10.5,89.5,0.0,57.29,2.2,50.56,63.97,24.23,Moderate Sensitivity
+tomato,131,1.8,S3,52.12,S3,96.4,96.4,0.0,3.6,96.4,0.0,56.47,2.02,50.53,62.52,11.18,Low Sensitivity (Robust)
+tomato,132,2.74,S3,53.24,S3,89.2,89.2,0.0,10.8,89.2,0.0,57.59,1.99,51.82,63.87,24.69,Moderate Sensitivity
+tomato,133,2.2,S3,54.0,S3,77.5,77.5,0.0,22.5,77.5,0.0,58.36,2.14,52.22,64.9,38.46,Moderate Sensitivity
+tomato,134,0.81,S3,54.17,S3,76.7,76.7,0.0,23.3,76.7,0.0,58.52,2.02,52.89,65.07,39.16,Moderate Sensitivity
+tomato,135,0.95,S3,54.17,S3,76.7,76.7,0.0,23.3,76.7,0.0,58.52,2.02,52.89,65.07,39.16,Moderate Sensitivity
+tomato,136,3.02,S3,54.17,S3,76.7,76.7,0.0,23.3,76.7,0.0,58.52,2.02,52.89,65.07,39.16,Moderate Sensitivity
+tomato,137,1.31,S3,54.0,S3,77.5,77.5,0.0,22.5,77.5,0.0,58.36,2.14,52.22,64.9,38.46,Moderate Sensitivity
+tomato,138,1.17,S3,53.24,S3,89.2,89.2,0.0,10.8,89.2,0.0,57.59,1.99,51.82,63.87,24.69,Moderate Sensitivity
+tomato,139,0.72,S3,53.24,S3,89.2,89.2,0.0,10.8,89.2,0.0,57.59,1.99,51.82,63.87,24.69,Moderate Sensitivity
+tomato,140,0.75,S3,53.24,S3,89.2,89.2,0.0,10.8,89.2,0.0,57.59,1.99,51.82,63.87,24.69,Moderate Sensitivity
+tomato,141,2.86,S3,53.24,S3,89.2,89.2,0.0,10.8,89.2,0.0,57.59,1.99,51.82,63.87,24.69,Moderate Sensitivity
+tomato,142,3.01,S3,53.24,S3,89.2,89.2,0.0,10.8,89.2,0.0,57.59,1.99,51.82,63.87,24.69,Moderate Sensitivity
+tomato,143,1.99,S3,48.99,S3,100.0,100.0,0.0,0.0,100.0,0.0,53.34,2.16,46.86,59.67,-0.0,Low Sensitivity (Robust)
+tomato,144,2.16,S3,50.11,S3,99.4,99.4,0.0,0.6,99.4,0.0,54.45,2.14,47.82,60.87,2.65,Low Sensitivity (Robust)
+tomato,145,0.78,S3,53.24,S3,89.2,89.2,0.0,10.8,89.2,0.0,57.59,1.99,51.82,63.87,24.69,Moderate Sensitivity
+tomato,146,0.5,S3,53.24,S3,89.2,89.2,0.0,10.8,89.2,0.0,57.59,1.99,51.82,63.87,24.69,Moderate Sensitivity
+tomato,147,0.19,S3,53.24,S3,89.2,89.2,0.0,10.8,89.2,0.0,57.59,1.99,51.82,63.87,24.69,Moderate Sensitivity
+tomato,148,1.07,S3,53.24,S3,89.2,89.2,0.0,10.8,89.2,0.0,57.59,1.99,51.82,63.87,24.69,Moderate Sensitivity
+tomato,149,1.51,S3,53.24,S3,89.2,89.2,0.0,10.8,89.2,0.0,57.59,1.99,51.82,63.87,24.69,Moderate Sensitivity
+tomato,150,1.13,S3,53.24,S3,89.2,89.2,0.0,10.8,89.2,0.0,57.59,1.99,51.82,63.87,24.69,Moderate Sensitivity
+tomato,151,0.58,S3,53.24,S3,89.2,89.2,0.0,10.8,89.2,0.0,57.59,1.99,51.82,63.87,24.69,Moderate Sensitivity
+tomato,152,11.85,S3,52.29,S3,95.6,95.6,0.0,4.4,95.6,0.0,56.63,1.98,50.5,63.26,13.02,Low Sensitivity (Robust)
+tomato,153,0.95,S3,51.35,S3,99.0,99.0,0.0,1.0,99.0,0.0,55.66,1.93,49.96,61.8,4.04,Low Sensitivity (Robust)
+tomato,154,0.19,S3,54.17,S3,76.7,76.7,0.0,23.3,76.7,0.0,58.52,2.02,52.89,65.07,39.16,Moderate Sensitivity
+tomato,155,2.72,S3,52.12,S3,96.4,96.4,0.0,3.6,96.4,0.0,56.47,2.02,50.53,62.52,11.18,Low Sensitivity (Robust)
+tomato,156,0.61,S3,54.73,S3,66.7,66.7,0.0,33.3,66.7,0.0,59.09,2.03,53.25,65.23,45.9,Moderate Sensitivity
+tomato,157,0.88,S3,54.73,S3,66.7,66.7,0.0,33.3,66.7,0.0,59.09,2.03,53.25,65.23,45.9,Moderate Sensitivity
+tomato,159,0.84,S3,55.85,S2,54.1,45.9,0.0,54.1,45.9,0.0,60.2,2.0,54.24,66.38,49.76,High Sensitivity (Vulnerable)
+tomato,160,2.23,S3,58.67,S2,93.0,7.0,0.0,93.0,7.0,0.0,63.04,2.04,56.86,69.47,18.3,High Sensitivity (Vulnerable)
+tomato,161,0.12,S3,53.24,S3,89.2,89.2,0.0,10.8,89.2,0.0,57.59,1.99,51.82,63.87,24.69,Moderate Sensitivity
+tomato,162,1.18,S3,54.17,S3,76.7,76.7,0.0,23.3,76.7,0.0,58.52,2.02,52.89,65.07,39.16,Moderate Sensitivity
+tomato,163,0.99,S3,53.24,S3,89.2,89.2,0.0,10.8,89.2,0.0,57.59,1.99,51.82,63.87,24.69,Moderate Sensitivity
+tomato,164,1.3,S3,52.12,S3,96.4,96.4,0.0,3.6,96.4,0.0,56.47,2.02,50.53,62.52,11.18,Low Sensitivity (Robust)
+tomato,165,1.69,S3,52.12,S3,96.4,96.4,0.0,3.6,96.4,0.0,56.47,2.02,50.53,62.52,11.18,Low Sensitivity (Robust)
+tomato,166,1.97,S3,53.24,S3,89.2,89.2,0.0,10.8,89.2,0.0,57.59,1.99,51.82,63.87,24.69,Moderate Sensitivity
+tomato,167,0.21,S3,53.24,S3,89.2,89.2,0.0,10.8,89.2,0.0,57.59,1.99,51.82,63.87,24.69,Moderate Sensitivity
+tomato,168,0.48,S3,52.12,S3,96.4,96.4,0.0,3.6,96.4,0.0,56.47,2.02,50.53,62.52,11.18,Low Sensitivity (Robust)
+tomato,169,0.72,S3,55.12,S3,60.5,60.5,0.0,39.5,60.5,0.0,59.48,2.11,53.28,65.97,48.4,High Sensitivity (Vulnerable)
+tomato,170,0.44,S3,55.12,S3,60.5,60.5,0.0,39.5,60.5,0.0,59.48,2.11,53.28,65.97,48.4,High Sensitivity (Vulnerable)
+tomato,171,0.8,S3,55.12,S3,60.5,60.5,0.0,39.5,60.5,0.0,59.48,2.11,53.28,65.97,48.4,High Sensitivity (Vulnerable)
+tomato,172,0.99,S3,54.0,S3,77.5,77.5,0.0,22.5,77.5,0.0,58.36,2.14,52.22,64.9,38.46,Moderate Sensitivity
+tomato,173,0.15,S3,54.0,S3,77.5,77.5,0.0,22.5,77.5,0.0,58.36,2.14,52.22,64.9,38.46,Moderate Sensitivity
+tomato,174,0.4,S3,54.0,S3,77.5,77.5,0.0,22.5,77.5,0.0,58.36,2.14,52.22,64.9,38.46,Moderate Sensitivity
+tomato,175,0.59,S3,54.0,S3,77.5,77.5,0.0,22.5,77.5,0.0,58.36,2.14,52.22,64.9,38.46,Moderate Sensitivity
+tomato,176,0.71,S3,54.0,S3,77.5,77.5,0.0,22.5,77.5,0.0,58.36,2.14,52.22,64.9,38.46,Moderate Sensitivity
+tomato,177,0.83,S3,54.0,S3,77.5,77.5,0.0,22.5,77.5,0.0,58.36,2.14,52.22,64.9,38.46,Moderate Sensitivity
+tomato,179,3.01,S3,54.73,S3,66.7,66.7,0.0,33.3,66.7,0.0,59.09,2.03,53.25,65.23,45.9,Moderate Sensitivity
+tomato,180,4.57,S3,54.73,S3,66.7,66.7,0.0,33.3,66.7,0.0,59.09,2.03,53.25,65.23,45.9,Moderate Sensitivity
+tomato,181,0.57,S3,54.0,S3,77.5,77.5,0.0,22.5,77.5,0.0,58.36,2.14,52.22,64.9,38.46,Moderate Sensitivity
+tomato,182,0.3,S3,54.0,S3,77.5,77.5,0.0,22.5,77.5,0.0,58.36,2.14,52.22,64.9,38.46,Moderate Sensitivity
+tomato,183,0.25,S3,52.12,S3,96.4,96.4,0.0,3.6,96.4,0.0,56.47,2.02,50.53,62.52,11.18,Low Sensitivity (Robust)
+tomato,184,0.25,S3,52.12,S3,96.4,96.4,0.0,3.6,96.4,0.0,56.47,2.02,50.53,62.52,11.18,Low Sensitivity (Robust)
+tomato,185,0.05,S3,54.0,S3,77.5,77.5,0.0,22.5,77.5,0.0,58.36,2.14,52.22,64.9,38.46,Moderate Sensitivity
+tomato,186,0.03,S3,54.0,S3,77.5,77.5,0.0,22.5,77.5,0.0,58.36,2.14,52.22,64.9,38.46,Moderate Sensitivity
+tomato,187,0.28,S3,54.0,S3,77.5,77.5,0.0,22.5,77.5,0.0,58.36,2.14,52.22,64.9,38.46,Moderate Sensitivity
+tomato,188,0.39,S3,52.12,S3,96.4,96.4,0.0,3.6,96.4,0.0,56.47,2.02,50.53,62.52,11.18,Low Sensitivity (Robust)
+tomato,189,0.21,S3,54.0,S3,77.5,77.5,0.0,22.5,77.5,0.0,58.36,2.14,52.22,64.9,38.46,Moderate Sensitivity
+tomato,190,0.46,S3,52.12,S3,96.4,96.4,0.0,3.6,96.4,0.0,56.47,2.02,50.53,62.52,11.18,Low Sensitivity (Robust)
+tomato,191,0.34,S3,52.12,S3,96.4,96.4,0.0,3.6,96.4,0.0,56.47,2.02,50.53,62.52,11.18,Low Sensitivity (Robust)
+tomato,192,0.27,S3,52.12,S3,96.4,96.4,0.0,3.6,96.4,0.0,56.47,2.02,50.53,62.52,11.18,Low Sensitivity (Robust)
+tomato,193,0.05,S3,54.0,S3,77.5,77.5,0.0,22.5,77.5,0.0,58.36,2.14,52.22,64.9,38.46,Moderate Sensitivity
+tomato,194,0.03,S3,54.0,S3,77.5,77.5,0.0,22.5,77.5,0.0,58.36,2.14,52.22,64.9,38.46,Moderate Sensitivity
+tomato,195,0.3,S3,54.0,S3,77.5,77.5,0.0,22.5,77.5,0.0,58.36,2.14,52.22,64.9,38.46,Moderate Sensitivity
+tomato,196,0.04,S3,54.0,S3,77.5,77.5,0.0,22.5,77.5,0.0,58.36,2.14,52.22,64.9,38.46,Moderate Sensitivity
+tomato,197,2.49,S3,52.12,S3,96.4,96.4,0.0,3.6,96.4,0.0,56.47,2.02,50.53,62.52,11.18,Low Sensitivity (Robust)
+tomato,198,0.13,S3,54.0,S3,77.5,77.5,0.0,22.5,77.5,0.0,58.36,2.14,52.22,64.9,38.46,Moderate Sensitivity
+tomato,200,0.09,S3,54.0,S3,77.5,77.5,0.0,22.5,77.5,0.0,58.36,2.14,52.22,64.9,38.46,Moderate Sensitivity
+tomato,201,0.18,S3,52.12,S3,96.4,96.4,0.0,3.6,96.4,0.0,56.47,2.02,50.53,62.52,11.18,Low Sensitivity (Robust)
+tomato,202,0.44,S3,54.0,S3,77.5,77.5,0.0,22.5,77.5,0.0,58.36,2.14,52.22,64.9,38.46,Moderate Sensitivity
+tomato,203,0.36,S3,53.12,S3,88.2,88.2,0.0,11.8,88.2,0.0,57.46,2.09,51.41,64.12,26.18,Moderate Sensitivity
+tomato,204,0.36,S3,54.0,S3,77.5,77.5,0.0,22.5,77.5,0.0,58.36,2.14,52.22,64.9,38.46,Moderate Sensitivity
+tomato,205,0.18,S3,54.0,S3,77.5,77.5,0.0,22.5,77.5,0.0,58.36,2.14,52.22,64.9,38.46,Moderate Sensitivity
+tomato,206,0.33,S3,53.12,S3,88.2,88.2,0.0,11.8,88.2,0.0,57.46,2.09,51.41,64.12,26.18,Moderate Sensitivity
+tomato,207,0.11,S3,54.0,S3,77.5,77.5,0.0,22.5,77.5,0.0,58.36,2.14,52.22,64.9,38.46,Moderate Sensitivity
+tomato,208,0.92,S3,54.0,S3,77.5,77.5,0.0,22.5,77.5,0.0,58.36,2.14,52.22,64.9,38.46,Moderate Sensitivity
+tomato,209,0.29,S3,54.0,S3,77.5,77.5,0.0,22.5,77.5,0.0,58.36,2.14,52.22,64.9,38.46,Moderate Sensitivity
+tomato,210,0.46,S3,53.12,S3,88.2,88.2,0.0,11.8,88.2,0.0,57.46,2.09,51.41,64.12,26.18,Moderate Sensitivity
+tomato,211,0.48,S3,53.12,S3,88.2,88.2,0.0,11.8,88.2,0.0,57.46,2.09,51.41,64.12,26.18,Moderate Sensitivity
+tomato,212,0.47,S3,53.12,S3,88.2,88.2,0.0,11.8,88.2,0.0,57.46,2.09,51.41,64.12,26.18,Moderate Sensitivity
+tomato,213,0.11,S3,54.0,S3,77.5,77.5,0.0,22.5,77.5,0.0,58.36,2.14,52.22,64.9,38.46,Moderate Sensitivity
+tomato,214,3.41,S3,54.0,S3,77.5,77.5,0.0,22.5,77.5,0.0,58.36,2.14,52.22,64.9,38.46,Moderate Sensitivity
+tomato,215,2.31,S3,53.12,S3,88.2,88.2,0.0,11.8,88.2,0.0,57.46,2.09,51.41,64.12,26.18,Moderate Sensitivity
+tomato,217,4.06,S3,49.44,S3,99.8,99.8,0.0,0.2,99.8,0.0,53.78,2.21,47.47,61.15,1.04,Low Sensitivity (Robust)
+tomato,218,0.3,S3,53.24,S3,89.2,89.2,0.0,10.8,89.2,0.0,57.59,1.99,51.82,63.87,24.69,Moderate Sensitivity
+tomato,219,4.15,S3,58.51,S2,91.5,8.5,0.0,91.5,8.5,0.0,62.86,2.11,55.84,69.02,20.98,High Sensitivity (Vulnerable)
+tomato,220,0.29,S3,54.0,S3,77.5,77.5,0.0,22.5,77.5,0.0,58.36,2.14,52.22,64.9,38.46,Moderate Sensitivity
+tomato,221,1.77,S3,54.0,S3,77.5,77.5,0.0,22.5,77.5,0.0,58.36,2.14,52.22,64.9,38.46,Moderate Sensitivity
+tomato,222,1.67,S3,52.12,S3,96.4,96.4,0.0,3.6,96.4,0.0,56.47,2.02,50.53,62.52,11.18,Low Sensitivity (Robust)
+onion,1,3.92,S3,50.06,S3,99.8,99.8,0.0,0.2,99.8,0.0,53.89,2.01,47.87,60.51,1.04,Low Sensitivity (Robust)
+onion,2,21.48,S3,47.75,S3,100.0,100.0,0.0,0.0,100.0,0.0,51.58,1.96,46.19,58.01,-0.0,Low Sensitivity (Robust)
+onion,4,0.11,S3,47.79,S3,100.0,100.0,0.0,0.0,100.0,0.0,51.6,2.01,45.52,58.8,-0.0,Low Sensitivity (Robust)
+onion,5,0.24,S3,46.81,S3,100.0,100.0,0.0,0.0,100.0,0.0,50.61,2.04,44.43,57.92,-0.0,Low Sensitivity (Robust)
+onion,6,0.91,S3,48.61,S3,100.0,100.0,0.0,0.0,100.0,0.0,52.43,2.03,46.43,59.53,-0.0,Low Sensitivity (Robust)
+onion,7,0.64,S3,48.61,S3,100.0,100.0,0.0,0.0,100.0,0.0,52.43,2.03,46.43,59.53,-0.0,Low Sensitivity (Robust)
+onion,8,1.53,S3,48.79,S3,100.0,100.0,0.0,0.0,100.0,0.0,52.61,1.94,46.96,59.02,-0.0,Low Sensitivity (Robust)
+onion,9,0.14,S3,47.75,S3,100.0,100.0,0.0,0.0,100.0,0.0,51.58,1.96,46.19,58.01,-0.0,Low Sensitivity (Robust)
+onion,10,0.66,S3,44.46,S3,100.0,100.0,0.0,0.0,100.0,0.0,48.27,2.08,42.05,54.27,-0.0,Low Sensitivity (Robust)
+onion,11,5.52,S3,45.32,S3,100.0,100.0,0.0,0.0,100.0,0.0,49.13,2.12,42.42,55.96,-0.0,Low Sensitivity (Robust)
+onion,13,1.71,S3,44.46,S3,100.0,100.0,0.0,0.0,100.0,0.0,48.27,2.08,42.05,54.27,-0.0,Low Sensitivity (Robust)
+onion,14,2.47,S3,44.46,S3,100.0,100.0,0.0,0.0,100.0,0.0,48.27,2.08,42.05,54.27,-0.0,Low Sensitivity (Robust)
+onion,15,0.72,S3,47.06,S3,100.0,100.0,0.0,0.0,100.0,0.0,50.86,1.83,45.35,56.61,-0.0,Low Sensitivity (Robust)
+onion,16,0.41,S3,44.29,S3,100.0,100.0,0.0,0.0,100.0,0.0,48.09,1.92,42.08,53.67,-0.0,Low Sensitivity (Robust)
+onion,17,13.52,S3,42.43,S3,100.0,100.0,0.0,0.0,100.0,0.0,46.23,1.9,40.87,51.97,-0.0,Low Sensitivity (Robust)
+onion,18,3.06,S3,42.43,S3,100.0,100.0,0.0,0.0,100.0,0.0,46.23,1.9,40.87,51.97,-0.0,Low Sensitivity (Robust)
+onion,19,2.77,S3,46.93,S3,100.0,100.0,0.0,0.0,100.0,0.0,50.75,1.9,45.28,57.28,-0.0,Low Sensitivity (Robust)
+onion,20,3.2,S3,47.75,S3,100.0,100.0,0.0,0.0,100.0,0.0,51.58,1.96,46.19,58.01,-0.0,Low Sensitivity (Robust)
+onion,21,0.68,S3,47.75,S3,100.0,100.0,0.0,0.0,100.0,0.0,51.58,1.96,46.19,58.01,-0.0,Low Sensitivity (Robust)
+onion,22,5.95,S3,47.75,S3,100.0,100.0,0.0,0.0,100.0,0.0,51.58,1.96,46.19,58.01,-0.0,Low Sensitivity (Robust)
+onion,23,12.41,S3,53.67,S3,88.1,88.1,0.0,11.9,88.1,0.0,57.5,2.05,51.63,64.47,26.32,Moderate Sensitivity
+onion,24,13.78,S3,47.75,S3,100.0,100.0,0.0,0.0,100.0,0.0,51.58,1.96,46.19,58.01,-0.0,Low Sensitivity (Robust)
+onion,25,1.91,S3,53.67,S3,88.1,88.1,0.0,11.9,88.1,0.0,57.5,2.05,51.63,64.47,26.32,Moderate Sensitivity
+onion,26,1.06,S3,53.67,S3,88.1,88.1,0.0,11.9,88.1,0.0,57.5,2.05,51.63,64.47,26.32,Moderate Sensitivity
+onion,28,3.86,S3,53.67,S3,88.1,88.1,0.0,11.9,88.1,0.0,57.5,2.05,51.63,64.47,26.32,Moderate Sensitivity
+onion,29,17.22,S3,50.06,S3,99.8,99.8,0.0,0.2,99.8,0.0,53.89,2.01,47.87,60.51,1.04,Low Sensitivity (Robust)
+onion,30,20.21,S3,53.67,S3,88.1,88.1,0.0,11.9,88.1,0.0,57.5,2.05,51.63,64.47,26.32,Moderate Sensitivity
+onion,31,12.55,S3,53.32,S3,91.5,91.5,0.0,8.5,91.5,0.0,57.1,2.15,49.91,65.05,20.98,Low Sensitivity (Robust)
+onion,32,15.89,S3,56.97,S2,64.0,36.0,0.0,64.0,36.0,0.0,60.78,2.12,53.81,67.52,47.13,High Sensitivity (Vulnerable)
+onion,33,3.88,S3,54.71,S3,77.5,77.5,0.0,22.5,77.5,0.0,58.53,2.02,52.53,65.47,38.46,Moderate Sensitivity
+onion,34,5.1,S3,54.71,S3,77.5,77.5,0.0,22.5,77.5,0.0,58.53,2.02,52.53,65.47,38.46,Moderate Sensitivity
+onion,35,84.05,S3,53.67,S3,88.1,88.1,0.0,11.9,88.1,0.0,57.5,2.05,51.63,64.47,26.32,Moderate Sensitivity
+onion,37,0.54,S3,47.75,S3,100.0,100.0,0.0,0.0,100.0,0.0,51.58,1.96,46.19,58.01,-0.0,Low Sensitivity (Robust)
+onion,38,6.15,S3,47.75,S3,100.0,100.0,0.0,0.0,100.0,0.0,51.58,1.96,46.19,58.01,-0.0,Low Sensitivity (Robust)
+onion,39,27.43,S3,53.89,S3,87.8,87.8,0.0,12.2,87.8,0.0,57.7,1.98,51.89,64.74,26.75,Moderate Sensitivity
+onion,39/A,12.59,S3,50.06,S3,99.8,99.8,0.0,0.2,99.8,0.0,53.89,2.01,47.87,60.51,1.04,Low Sensitivity (Robust)
+onion,39/B,14.84,S3,50.06,S3,99.8,99.8,0.0,0.2,99.8,0.0,53.89,2.01,47.87,60.51,1.04,Low Sensitivity (Robust)
+onion,40,1.57,S3,47.97,S3,100.0,100.0,0.0,0.0,100.0,0.0,51.78,1.89,46.44,58.28,-0.0,Low Sensitivity (Robust)
+onion,41,6.71,S3,48.79,S3,100.0,100.0,0.0,0.0,100.0,0.0,52.61,1.94,46.96,59.02,-0.0,Low Sensitivity (Robust)
+onion,42,1.33,S3,45.2,S3,100.0,100.0,0.0,0.0,100.0,0.0,49.01,1.98,43.16,55.28,-0.0,Low Sensitivity (Robust)
+onion,43,16.41,S3,51.36,S3,99.1,99.1,0.0,0.9,99.1,0.0,55.19,2.02,49.57,61.97,3.7,Low Sensitivity (Robust)
+onion,44,1.56,S3,52.4,S3,96.8,96.8,0.0,3.2,96.8,0.0,56.22,2.0,50.73,62.97,10.22,Low Sensitivity (Robust)
+onion,45,1.73,S3,52.4,S3,96.8,96.8,0.0,3.2,96.8,0.0,56.22,2.0,50.73,62.97,10.22,Low Sensitivity (Robust)
+onion,46,5.86,S3,55.58,S3,61.6,61.6,0.0,38.4,61.6,0.0,59.39,2.04,53.27,66.31,48.04,High Sensitivity (Vulnerable)
+onion,47,5.1,S3,54.13,S3,84.5,84.5,0.0,15.5,84.5,0.0,57.94,2.09,51.78,64.64,31.11,Moderate Sensitivity
+onion,48,10.14,S3,55.58,S3,61.6,61.6,0.0,38.4,61.6,0.0,59.39,2.04,53.27,66.31,48.04,High Sensitivity (Vulnerable)
+onion,49,4.01,S3,54.71,S3,77.5,77.5,0.0,22.5,77.5,0.0,58.53,2.02,52.53,65.47,38.46,Moderate Sensitivity
+onion,50,20.9,S3,52.67,S3,96.0,96.0,0.0,4.0,96.0,0.0,56.49,1.99,50.78,63.92,12.11,Low Sensitivity (Robust)
+onion,51,6.5,S3,53.67,S3,88.1,88.1,0.0,11.9,88.1,0.0,57.5,2.05,51.63,64.47,26.32,Moderate Sensitivity
+onion,52,14.71,S3,47.75,S3,100.0,100.0,0.0,0.0,100.0,0.0,51.58,1.96,46.19,58.01,-0.0,Low Sensitivity (Robust)
+onion,53,6.79,S3,47.75,S3,100.0,100.0,0.0,0.0,100.0,0.0,51.58,1.96,46.19,58.01,-0.0,Low Sensitivity (Robust)
+onion,54,7.43,S3,47.75,S3,100.0,100.0,0.0,0.0,100.0,0.0,51.58,1.96,46.19,58.01,-0.0,Low Sensitivity (Robust)
+onion,55,3.33,S3,55.35,S3,65.0,65.0,0.0,35.0,65.0,0.0,59.18,2.15,53.38,66.71,46.7,Moderate Sensitivity
+onion,56,3.06,S3,53.67,S3,88.1,88.1,0.0,11.9,88.1,0.0,57.5,2.05,51.63,64.47,26.32,Moderate Sensitivity
+onion,57,12.61,S3,55.35,S3,65.0,65.0,0.0,35.0,65.0,0.0,59.18,2.15,53.38,66.71,46.7,Moderate Sensitivity
+onion,58,9.92,S3,53.04,S3,92.4,92.4,0.0,7.6,92.4,0.0,56.87,2.13,51.11,64.21,19.4,Low Sensitivity (Robust)
+onion,59,13.8,S3,55.35,S3,65.0,65.0,0.0,35.0,65.0,0.0,59.18,2.15,53.38,66.71,46.7,Moderate Sensitivity
+onion,60,17.0,S3,47.75,S3,100.0,100.0,0.0,0.0,100.0,0.0,51.58,1.96,46.19,58.01,-0.0,Low Sensitivity (Robust)
+onion,61,6.11,S3,53.67,S3,88.1,88.1,0.0,11.9,88.1,0.0,57.5,2.05,51.63,64.47,26.32,Moderate Sensitivity
+onion,62,9.49,S3,55.35,S3,65.0,65.0,0.0,35.0,65.0,0.0,59.18,2.15,53.38,66.71,46.7,Moderate Sensitivity
+onion,63,2.97,S3,51.36,S3,99.1,99.1,0.0,0.9,99.1,0.0,55.19,2.02,49.57,61.97,3.7,Low Sensitivity (Robust)
+onion,64,2.79,S3,51.36,S3,99.1,99.1,0.0,0.9,99.1,0.0,55.19,2.02,49.57,61.97,3.7,Low Sensitivity (Robust)
+onion,65,2.48,S3,55.35,S3,65.0,65.0,0.0,35.0,65.0,0.0,59.18,2.15,53.38,66.71,46.7,Moderate Sensitivity
+onion,66,7.29,S3,55.35,S3,65.0,65.0,0.0,35.0,65.0,0.0,59.18,2.15,53.38,66.71,46.7,Moderate Sensitivity
+onion,67,32.06,S3,54.71,S3,77.5,77.5,0.0,22.5,77.5,0.0,58.53,2.02,52.53,65.47,38.46,Moderate Sensitivity
+onion,67/A,13.79,S3,50.06,S3,99.8,99.8,0.0,0.2,99.8,0.0,53.89,2.01,47.87,60.51,1.04,Low Sensitivity (Robust)
+onion,67/B,18.27,S3,50.06,S3,99.8,99.8,0.0,0.2,99.8,0.0,53.89,2.01,47.87,60.51,1.04,Low Sensitivity (Robust)
+onion,68,7.66,S3,52.4,S3,96.8,96.8,0.0,3.2,96.8,0.0,56.22,2.0,50.73,62.97,10.22,Low Sensitivity (Robust)
+onion,69,12.05,S3,47.75,S3,100.0,100.0,0.0,0.0,100.0,0.0,51.58,1.96,46.19,58.01,-0.0,Low Sensitivity (Robust)
+onion,70,6.17,S3,47.75,S3,100.0,100.0,0.0,0.0,100.0,0.0,51.58,1.96,46.19,58.01,-0.0,Low Sensitivity (Robust)
+onion,71,7.77,S3,52.26,S3,97.7,97.7,0.0,2.3,97.7,0.0,56.07,1.96,50.46,63.26,7.9,Low Sensitivity (Robust)
+onion,72,7.44,S3,49.66,S3,100.0,100.0,0.0,0.0,100.0,0.0,53.47,1.98,47.33,59.85,-0.0,Low Sensitivity (Robust)
+onion,73,20.15,S3,55.35,S3,65.0,65.0,0.0,35.0,65.0,0.0,59.18,2.15,53.38,66.71,46.7,Moderate Sensitivity
+onion,74,5.8,S3,49.66,S3,100.0,100.0,0.0,0.0,100.0,0.0,53.47,1.98,47.33,59.85,-0.0,Low Sensitivity (Robust)
+onion,75,12.24,S3,53.67,S3,88.1,88.1,0.0,11.9,88.1,0.0,57.5,2.05,51.63,64.47,26.32,Moderate Sensitivity
+onion,76,9.43,S3,53.67,S3,88.1,88.1,0.0,11.9,88.1,0.0,57.5,2.05,51.63,64.47,26.32,Moderate Sensitivity
+onion,77,7.97,S3,53.04,S3,92.4,92.4,0.0,7.6,92.4,0.0,56.87,2.13,51.11,64.21,19.4,Low Sensitivity (Robust)
+onion,78,5.7,S3,47.75,S3,100.0,100.0,0.0,0.0,100.0,0.0,51.58,1.96,46.19,58.01,-0.0,Low Sensitivity (Robust)
+onion,79,10.38,S3,48.79,S3,100.0,100.0,0.0,0.0,100.0,0.0,52.61,1.94,46.96,59.02,-0.0,Low Sensitivity (Robust)
+onion,80,3.64,S3,49.43,S3,99.9,99.9,0.0,0.1,99.9,0.0,53.26,2.08,47.32,60.26,0.57,Low Sensitivity (Robust)
+onion,81,3.12,S3,49.43,S3,99.9,99.9,0.0,0.1,99.9,0.0,53.26,2.08,47.32,60.26,0.57,Low Sensitivity (Robust)
+onion,82,43.78,S3,55.35,S3,65.0,65.0,0.0,35.0,65.0,0.0,59.18,2.15,53.38,66.71,46.7,Moderate Sensitivity
+onion,83,12.25,S3,49.43,S3,99.9,99.9,0.0,0.1,99.9,0.0,53.26,2.08,47.32,60.26,0.57,Low Sensitivity (Robust)
+onion,84,10.66,S3,49.43,S3,99.9,99.9,0.0,0.1,99.9,0.0,53.26,2.08,47.32,60.26,0.57,Low Sensitivity (Robust)
+onion,85,6.6,S3,50.06,S3,99.8,99.8,0.0,0.2,99.8,0.0,53.89,2.01,47.87,60.51,1.04,Low Sensitivity (Robust)
+onion,86,3.58,S3,50.06,S3,99.8,99.8,0.0,0.2,99.8,0.0,53.89,2.01,47.87,60.51,1.04,Low Sensitivity (Robust)
+onion,87,4.71,S3,50.06,S3,99.8,99.8,0.0,0.2,99.8,0.0,53.89,2.01,47.87,60.51,1.04,Low Sensitivity (Robust)
+onion,88,2.52,S3,50.06,S3,99.8,99.8,0.0,0.2,99.8,0.0,53.89,2.01,47.87,60.51,1.04,Low Sensitivity (Robust)
+onion,89,1.87,S3,50.06,S3,99.8,99.8,0.0,0.2,99.8,0.0,53.89,2.01,47.87,60.51,1.04,Low Sensitivity (Robust)
+onion,90,10.51,S3,50.06,S3,99.8,99.8,0.0,0.2,99.8,0.0,53.89,2.01,47.87,60.51,1.04,Low Sensitivity (Robust)
+onion,91,2.54,S3,50.06,S3,99.8,99.8,0.0,0.2,99.8,0.0,53.89,2.01,47.87,60.51,1.04,Low Sensitivity (Robust)
+onion,92,1.8,S3,50.06,S3,99.8,99.8,0.0,0.2,99.8,0.0,53.89,2.01,47.87,60.51,1.04,Low Sensitivity (Robust)
+onion,93,2.65,S3,50.06,S3,99.8,99.8,0.0,0.2,99.8,0.0,53.89,2.01,47.87,60.51,1.04,Low Sensitivity (Robust)
+onion,94,8.77,S3,49.78,S3,100.0,100.0,0.0,0.0,100.0,0.0,53.59,2.08,45.83,59.27,-0.0,Low Sensitivity (Robust)
+onion,95,5.41,S3,50.06,S3,99.8,99.8,0.0,0.2,99.8,0.0,53.89,2.01,47.87,60.51,1.04,Low Sensitivity (Robust)
+onion,96,8.87,S3,49.06,S3,100.0,100.0,0.0,0.0,100.0,0.0,52.87,1.94,47.41,59.97,-0.0,Low Sensitivity (Robust)
+onion,97,4.68,S3,50.69,S3,99.6,99.6,0.0,0.4,99.6,0.0,54.51,2.13,46.73,60.77,1.88,Low Sensitivity (Robust)
+onion,98,6.41,S3,51.99,S3,98.3,98.3,0.0,1.7,98.3,0.0,55.82,2.03,49.05,62.25,6.21,Low Sensitivity (Robust)
+onion,99,8.02,S3,49.69,S3,99.9,99.9,0.0,0.1,99.9,0.0,53.5,2.07,46.26,60.23,0.57,Low Sensitivity (Robust)
+onion,100,5.18,S3,53.3,S3,91.4,91.4,0.0,8.6,91.4,0.0,57.12,2.12,50.02,64.18,21.15,Low Sensitivity (Robust)
+onion,101,1.23,S3,47.75,S3,100.0,100.0,0.0,0.0,100.0,0.0,51.58,1.96,46.19,58.01,-0.0,Low Sensitivity (Robust)
+onion,102,9.79,S3,47.75,S3,100.0,100.0,0.0,0.0,100.0,0.0,51.58,1.96,46.19,58.01,-0.0,Low Sensitivity (Robust)
+onion,104,4.51,S3,47.75,S3,100.0,100.0,0.0,0.0,100.0,0.0,51.58,1.96,46.19,58.01,-0.0,Low Sensitivity (Robust)
+onion,105,1.51,S3,47.75,S3,100.0,100.0,0.0,0.0,100.0,0.0,51.58,1.96,46.19,58.01,-0.0,Low Sensitivity (Robust)
+onion,106,11.01,S3,53.3,S3,91.4,91.4,0.0,8.6,91.4,0.0,57.12,2.12,50.02,64.18,21.15,Low Sensitivity (Robust)
+onion,107,4.43,S3,47.75,S3,100.0,100.0,0.0,0.0,100.0,0.0,51.58,1.96,46.19,58.01,-0.0,Low Sensitivity (Robust)
+onion,108,3.38,S3,50.23,S3,100.0,100.0,0.0,0.0,100.0,0.0,54.03,1.9,48.28,60.0,-0.0,Low Sensitivity (Robust)
+onion,109,6.33,S3,49.43,S3,99.9,99.9,0.0,0.1,99.9,0.0,53.26,2.08,47.32,60.26,0.57,Low Sensitivity (Robust)
+onion,110,4.75,S3,50.46,S3,99.3,99.3,0.0,0.7,99.3,0.0,54.27,2.2,45.6,60.63,3.01,Low Sensitivity (Robust)
+onion,111,10.7,S3,54.3,S3,80.2,80.2,0.0,19.8,80.2,0.0,58.13,2.17,50.48,64.8,35.9,Moderate Sensitivity
+onion,112,9.18,S3,51.47,S3,98.0,98.0,0.0,2.0,98.0,0.0,55.29,2.21,47.05,61.5,7.07,Low Sensitivity (Robust)
+onion,113,11.81,S3,48.38,S3,100.0,100.0,0.0,0.0,100.0,0.0,52.2,1.97,45.29,58.38,-0.0,Low Sensitivity (Robust)
+onion,114,2.31,S3,47.75,S3,100.0,100.0,0.0,0.0,100.0,0.0,51.58,1.96,46.19,58.01,-0.0,Low Sensitivity (Robust)
+onion,115,3.81,S3,50.69,S3,99.6,99.6,0.0,0.4,99.6,0.0,54.51,2.13,46.73,60.77,1.88,Low Sensitivity (Robust)
+onion,116,4.59,S3,48.38,S3,100.0,100.0,0.0,0.0,100.0,0.0,52.2,1.97,45.29,58.38,-0.0,Low Sensitivity (Robust)
+onion,117,2.4,S3,49.43,S3,99.9,99.9,0.0,0.1,99.9,0.0,53.26,2.08,47.32,60.26,0.57,Low Sensitivity (Robust)
+onion,118,1.48,S3,49.43,S3,99.9,99.9,0.0,0.1,99.9,0.0,53.26,2.08,47.32,60.26,0.57,Low Sensitivity (Robust)
+onion,119,6.86,S3,49.43,S3,99.9,99.9,0.0,0.1,99.9,0.0,53.26,2.08,47.32,60.26,0.57,Low Sensitivity (Robust)
+onion,120,4.97,S3,53.3,S3,91.4,91.4,0.0,8.6,91.4,0.0,57.12,2.12,50.02,64.18,21.15,Low Sensitivity (Robust)
+onion,121,3.27,S3,50.69,S3,99.6,99.6,0.0,0.4,99.6,0.0,54.51,2.13,46.73,60.77,1.88,Low Sensitivity (Robust)
+onion,122,7.45,S3,49.43,S3,99.9,99.9,0.0,0.1,99.9,0.0,53.26,2.08,47.32,60.26,0.57,Low Sensitivity (Robust)
+onion,123,8.91,S3,50.06,S3,99.8,99.8,0.0,0.2,99.8,0.0,53.89,2.01,47.87,60.51,1.04,Low Sensitivity (Robust)
+onion,124,13.95,S3,49.43,S3,99.9,99.9,0.0,0.1,99.9,0.0,53.26,2.08,47.32,60.26,0.57,Low Sensitivity (Robust)
+onion,125,6.28,S3,49.43,S3,99.9,99.9,0.0,0.1,99.9,0.0,53.26,2.08,47.32,60.26,0.57,Low Sensitivity (Robust)
+onion,126,6.82,S3,48.59,S3,100.0,100.0,0.0,0.0,100.0,0.0,52.42,2.12,46.2,59.05,-0.0,Low Sensitivity (Robust)
+onion,127,2.49,S3,49.43,S3,99.9,99.9,0.0,0.1,99.9,0.0,53.26,2.08,47.32,60.26,0.57,Low Sensitivity (Robust)
+onion,128,8.91,S3,49.43,S3,99.9,99.9,0.0,0.1,99.9,0.0,53.26,2.08,47.32,60.26,0.57,Low Sensitivity (Robust)
+onion,129,10.63,S3,47.75,S3,100.0,100.0,0.0,0.0,100.0,0.0,51.58,1.96,46.19,58.01,-0.0,Low Sensitivity (Robust)
+onion,130,0.6,S3,48.59,S3,100.0,100.0,0.0,0.0,100.0,0.0,52.42,2.12,46.2,59.05,-0.0,Low Sensitivity (Robust)
+onion,131,1.8,S3,47.75,S3,100.0,100.0,0.0,0.0,100.0,0.0,51.58,1.96,46.19,58.01,-0.0,Low Sensitivity (Robust)
+onion,132,2.74,S3,48.79,S3,100.0,100.0,0.0,0.0,100.0,0.0,52.61,1.94,46.96,59.02,-0.0,Low Sensitivity (Robust)
+onion,133,2.2,S3,49.43,S3,99.9,99.9,0.0,0.1,99.9,0.0,53.26,2.08,47.32,60.26,0.57,Low Sensitivity (Robust)
+onion,134,0.81,S3,49.66,S3,100.0,100.0,0.0,0.0,100.0,0.0,53.47,1.98,47.33,59.85,-0.0,Low Sensitivity (Robust)
+onion,135,0.95,S3,49.66,S3,100.0,100.0,0.0,0.0,100.0,0.0,53.47,1.98,47.33,59.85,-0.0,Low Sensitivity (Robust)
+onion,136,3.02,S3,49.66,S3,100.0,100.0,0.0,0.0,100.0,0.0,53.47,1.98,47.33,59.85,-0.0,Low Sensitivity (Robust)
+onion,137,1.31,S3,49.43,S3,99.9,99.9,0.0,0.1,99.9,0.0,53.26,2.08,47.32,60.26,0.57,Low Sensitivity (Robust)
+onion,138,1.17,S3,48.79,S3,100.0,100.0,0.0,0.0,100.0,0.0,52.61,1.94,46.96,59.02,-0.0,Low Sensitivity (Robust)
+onion,139,0.72,S3,48.79,S3,100.0,100.0,0.0,0.0,100.0,0.0,52.61,1.94,46.96,59.02,-0.0,Low Sensitivity (Robust)
+onion,140,0.75,S3,48.79,S3,100.0,100.0,0.0,0.0,100.0,0.0,52.61,1.94,46.96,59.02,-0.0,Low Sensitivity (Robust)
+onion,141,2.86,S3,48.79,S3,100.0,100.0,0.0,0.0,100.0,0.0,52.61,1.94,46.96,59.02,-0.0,Low Sensitivity (Robust)
+onion,142,3.01,S3,48.79,S3,100.0,100.0,0.0,0.0,100.0,0.0,52.61,1.94,46.96,59.02,-0.0,Low Sensitivity (Robust)
+onion,143,1.99,S3,44.98,S3,100.0,100.0,0.0,0.0,100.0,0.0,48.8,2.04,43.15,55.23,-0.0,Low Sensitivity (Robust)
+onion,144,2.16,S3,46.02,S3,100.0,100.0,0.0,0.0,100.0,0.0,49.84,2.04,43.68,56.01,-0.0,Low Sensitivity (Robust)
+onion,145,0.78,S3,48.79,S3,100.0,100.0,0.0,0.0,100.0,0.0,52.61,1.94,46.96,59.02,-0.0,Low Sensitivity (Robust)
+onion,146,0.5,S3,48.79,S3,100.0,100.0,0.0,0.0,100.0,0.0,52.61,1.94,46.96,59.02,-0.0,Low Sensitivity (Robust)
+onion,147,0.19,S3,48.79,S3,100.0,100.0,0.0,0.0,100.0,0.0,52.61,1.94,46.96,59.02,-0.0,Low Sensitivity (Robust)
+onion,148,1.07,S3,48.79,S3,100.0,100.0,0.0,0.0,100.0,0.0,52.61,1.94,46.96,59.02,-0.0,Low Sensitivity (Robust)
+onion,149,1.51,S3,48.79,S3,100.0,100.0,0.0,0.0,100.0,0.0,52.61,1.94,46.96,59.02,-0.0,Low Sensitivity (Robust)
+onion,150,1.13,S3,48.79,S3,100.0,100.0,0.0,0.0,100.0,0.0,52.61,1.94,46.96,59.02,-0.0,Low Sensitivity (Robust)
+onion,151,0.58,S3,48.79,S3,100.0,100.0,0.0,0.0,100.0,0.0,52.61,1.94,46.96,59.02,-0.0,Low Sensitivity (Robust)
+onion,152,11.85,S3,47.98,S3,100.0,100.0,0.0,0.0,100.0,0.0,51.79,1.93,45.51,57.61,-0.0,Low Sensitivity (Robust)
+onion,153,0.95,S3,44.34,S3,100.0,100.0,0.0,0.0,100.0,0.0,48.15,1.79,42.63,53.89,-0.0,Low Sensitivity (Robust)
+onion,154,0.19,S3,49.66,S3,100.0,100.0,0.0,0.0,100.0,0.0,53.47,1.98,47.33,59.85,-0.0,Low Sensitivity (Robust)
+onion,155,2.72,S3,47.75,S3,100.0,100.0,0.0,0.0,100.0,0.0,51.58,1.96,46.19,58.01,-0.0,Low Sensitivity (Robust)
+onion,156,0.61,S3,50.06,S3,99.8,99.8,0.0,0.2,99.8,0.0,53.89,2.01,47.87,60.51,1.04,Low Sensitivity (Robust)
+onion,157,0.88,S3,50.06,S3,99.8,99.8,0.0,0.2,99.8,0.0,53.89,2.01,47.87,60.51,1.04,Low Sensitivity (Robust)
+onion,159,0.84,S3,51.1,S3,99.6,99.6,0.0,0.4,99.6,0.0,54.92,1.99,48.77,61.52,1.88,Low Sensitivity (Robust)
+onion,160,2.23,S3,53.67,S3,88.1,88.1,0.0,11.9,88.1,0.0,57.5,2.05,51.63,64.47,26.32,Moderate Sensitivity
+onion,161,0.12,S3,48.79,S3,100.0,100.0,0.0,0.0,100.0,0.0,52.61,1.94,46.96,59.02,-0.0,Low Sensitivity (Robust)
+onion,162,1.18,S3,49.66,S3,100.0,100.0,0.0,0.0,100.0,0.0,53.47,1.98,47.33,59.85,-0.0,Low Sensitivity (Robust)
+onion,163,0.99,S3,48.79,S3,100.0,100.0,0.0,0.0,100.0,0.0,52.61,1.94,46.96,59.02,-0.0,Low Sensitivity (Robust)
+onion,164,1.3,S3,47.75,S3,100.0,100.0,0.0,0.0,100.0,0.0,51.58,1.96,46.19,58.01,-0.0,Low Sensitivity (Robust)
+onion,165,1.69,S3,47.75,S3,100.0,100.0,0.0,0.0,100.0,0.0,51.58,1.96,46.19,58.01,-0.0,Low Sensitivity (Robust)
+onion,166,1.97,S3,48.79,S3,100.0,100.0,0.0,0.0,100.0,0.0,52.61,1.94,46.96,59.02,-0.0,Low Sensitivity (Robust)
+onion,167,0.21,S3,48.79,S3,100.0,100.0,0.0,0.0,100.0,0.0,52.61,1.94,46.96,59.02,-0.0,Low Sensitivity (Robust)
+onion,168,0.48,S3,47.75,S3,100.0,100.0,0.0,0.0,100.0,0.0,51.58,1.96,46.19,58.01,-0.0,Low Sensitivity (Robust)
+onion,169,0.72,S3,50.47,S3,99.8,99.8,0.0,0.2,99.8,0.0,54.29,2.07,47.77,61.26,1.04,Low Sensitivity (Robust)
+onion,170,0.44,S3,50.47,S3,99.8,99.8,0.0,0.2,99.8,0.0,54.29,2.07,47.77,61.26,1.04,Low Sensitivity (Robust)
+onion,171,0.8,S3,50.47,S3,99.8,99.8,0.0,0.2,99.8,0.0,54.29,2.07,47.77,61.26,1.04,Low Sensitivity (Robust)
+onion,172,0.99,S3,49.43,S3,99.9,99.9,0.0,0.1,99.9,0.0,53.26,2.08,47.32,60.26,0.57,Low Sensitivity (Robust)
+onion,173,0.15,S3,49.43,S3,99.9,99.9,0.0,0.1,99.9,0.0,53.26,2.08,47.32,60.26,0.57,Low Sensitivity (Robust)
+onion,174,0.4,S3,49.43,S3,99.9,99.9,0.0,0.1,99.9,0.0,53.26,2.08,47.32,60.26,0.57,Low Sensitivity (Robust)
+onion,175,0.59,S3,49.43,S3,99.9,99.9,0.0,0.1,99.9,0.0,53.26,2.08,47.32,60.26,0.57,Low Sensitivity (Robust)
+onion,176,0.71,S3,49.43,S3,99.9,99.9,0.0,0.1,99.9,0.0,53.26,2.08,47.32,60.26,0.57,Low Sensitivity (Robust)
+onion,177,0.83,S3,49.43,S3,99.9,99.9,0.0,0.1,99.9,0.0,53.26,2.08,47.32,60.26,0.57,Low Sensitivity (Robust)
+onion,179,3.01,S3,50.06,S3,99.8,99.8,0.0,0.2,99.8,0.0,53.89,2.01,47.87,60.51,1.04,Low Sensitivity (Robust)
+onion,180,4.57,S3,50.06,S3,99.8,99.8,0.0,0.2,99.8,0.0,53.89,2.01,47.87,60.51,1.04,Low Sensitivity (Robust)
+onion,181,0.57,S3,49.43,S3,99.9,99.9,0.0,0.1,99.9,0.0,53.26,2.08,47.32,60.26,0.57,Low Sensitivity (Robust)
+onion,182,0.3,S3,49.43,S3,99.9,99.9,0.0,0.1,99.9,0.0,53.26,2.08,47.32,60.26,0.57,Low Sensitivity (Robust)
+onion,183,0.25,S3,47.75,S3,100.0,100.0,0.0,0.0,100.0,0.0,51.58,1.96,46.19,58.01,-0.0,Low Sensitivity (Robust)
+onion,184,0.25,S3,47.75,S3,100.0,100.0,0.0,0.0,100.0,0.0,51.58,1.96,46.19,58.01,-0.0,Low Sensitivity (Robust)
+onion,185,0.05,S3,49.43,S3,99.9,99.9,0.0,0.1,99.9,0.0,53.26,2.08,47.32,60.26,0.57,Low Sensitivity (Robust)
+onion,186,0.03,S3,49.43,S3,99.9,99.9,0.0,0.1,99.9,0.0,53.26,2.08,47.32,60.26,0.57,Low Sensitivity (Robust)
+onion,187,0.28,S3,49.43,S3,99.9,99.9,0.0,0.1,99.9,0.0,53.26,2.08,47.32,60.26,0.57,Low Sensitivity (Robust)
+onion,188,0.39,S3,47.75,S3,100.0,100.0,0.0,0.0,100.0,0.0,51.58,1.96,46.19,58.01,-0.0,Low Sensitivity (Robust)
+onion,189,0.21,S3,49.43,S3,99.9,99.9,0.0,0.1,99.9,0.0,53.26,2.08,47.32,60.26,0.57,Low Sensitivity (Robust)
+onion,190,0.46,S3,47.75,S3,100.0,100.0,0.0,0.0,100.0,0.0,51.58,1.96,46.19,58.01,-0.0,Low Sensitivity (Robust)
+onion,191,0.34,S3,47.75,S3,100.0,100.0,0.0,0.0,100.0,0.0,51.58,1.96,46.19,58.01,-0.0,Low Sensitivity (Robust)
+onion,192,0.27,S3,47.75,S3,100.0,100.0,0.0,0.0,100.0,0.0,51.58,1.96,46.19,58.01,-0.0,Low Sensitivity (Robust)
+onion,193,0.05,S3,49.43,S3,99.9,99.9,0.0,0.1,99.9,0.0,53.26,2.08,47.32,60.26,0.57,Low Sensitivity (Robust)
+onion,194,0.03,S3,49.43,S3,99.9,99.9,0.0,0.1,99.9,0.0,53.26,2.08,47.32,60.26,0.57,Low Sensitivity (Robust)
+onion,195,0.3,S3,49.43,S3,99.9,99.9,0.0,0.1,99.9,0.0,53.26,2.08,47.32,60.26,0.57,Low Sensitivity (Robust)
+onion,196,0.04,S3,49.43,S3,99.9,99.9,0.0,0.1,99.9,0.0,53.26,2.08,47.32,60.26,0.57,Low Sensitivity (Robust)
+onion,197,2.49,S3,47.75,S3,100.0,100.0,0.0,0.0,100.0,0.0,51.58,1.96,46.19,58.01,-0.0,Low Sensitivity (Robust)
+onion,198,0.13,S3,49.43,S3,99.9,99.9,0.0,0.1,99.9,0.0,53.26,2.08,47.32,60.26,0.57,Low Sensitivity (Robust)
+onion,200,0.09,S3,49.43,S3,99.9,99.9,0.0,0.1,99.9,0.0,53.26,2.08,47.32,60.26,0.57,Low Sensitivity (Robust)
+onion,201,0.18,S3,47.75,S3,100.0,100.0,0.0,0.0,100.0,0.0,51.58,1.96,46.19,58.01,-0.0,Low Sensitivity (Robust)
+onion,202,0.44,S3,49.43,S3,99.9,99.9,0.0,0.1,99.9,0.0,53.26,2.08,47.32,60.26,0.57,Low Sensitivity (Robust)
+onion,203,0.36,S3,48.61,S3,100.0,100.0,0.0,0.0,100.0,0.0,52.43,2.03,46.43,59.53,-0.0,Low Sensitivity (Robust)
+onion,204,0.36,S3,49.43,S3,99.9,99.9,0.0,0.1,99.9,0.0,53.26,2.08,47.32,60.26,0.57,Low Sensitivity (Robust)
+onion,205,0.18,S3,49.43,S3,99.9,99.9,0.0,0.1,99.9,0.0,53.26,2.08,47.32,60.26,0.57,Low Sensitivity (Robust)
+onion,206,0.33,S3,48.61,S3,100.0,100.0,0.0,0.0,100.0,0.0,52.43,2.03,46.43,59.53,-0.0,Low Sensitivity (Robust)
+onion,207,0.11,S3,49.43,S3,99.9,99.9,0.0,0.1,99.9,0.0,53.26,2.08,47.32,60.26,0.57,Low Sensitivity (Robust)
+onion,208,0.92,S3,49.43,S3,99.9,99.9,0.0,0.1,99.9,0.0,53.26,2.08,47.32,60.26,0.57,Low Sensitivity (Robust)
+onion,209,0.29,S3,49.43,S3,99.9,99.9,0.0,0.1,99.9,0.0,53.26,2.08,47.32,60.26,0.57,Low Sensitivity (Robust)
+onion,210,0.46,S3,48.61,S3,100.0,100.0,0.0,0.0,100.0,0.0,52.43,2.03,46.43,59.53,-0.0,Low Sensitivity (Robust)
+onion,211,0.48,S3,48.61,S3,100.0,100.0,0.0,0.0,100.0,0.0,52.43,2.03,46.43,59.53,-0.0,Low Sensitivity (Robust)
+onion,212,0.47,S3,48.61,S3,100.0,100.0,0.0,0.0,100.0,0.0,52.43,2.03,46.43,59.53,-0.0,Low Sensitivity (Robust)
+onion,213,0.11,S3,49.43,S3,99.9,99.9,0.0,0.1,99.9,0.0,53.26,2.08,47.32,60.26,0.57,Low Sensitivity (Robust)
+onion,214,3.41,S3,49.43,S3,99.9,99.9,0.0,0.1,99.9,0.0,53.26,2.08,47.32,60.26,0.57,Low Sensitivity (Robust)
+onion,215,2.31,S3,48.61,S3,100.0,100.0,0.0,0.0,100.0,0.0,52.43,2.03,46.43,59.53,-0.0,Low Sensitivity (Robust)
+onion,217,4.06,S3,45.32,S3,100.0,100.0,0.0,0.0,100.0,0.0,49.13,2.12,42.42,55.96,-0.0,Low Sensitivity (Robust)
+onion,218,0.3,S3,48.79,S3,100.0,100.0,0.0,0.0,100.0,0.0,52.61,1.94,46.96,59.02,-0.0,Low Sensitivity (Robust)
+onion,219,4.15,S3,53.48,S3,89.1,89.1,0.0,10.9,89.1,0.0,57.3,2.14,50.14,64.0,24.84,Moderate Sensitivity
+onion,220,0.29,S3,49.43,S3,99.9,99.9,0.0,0.1,99.9,0.0,53.26,2.08,47.32,60.26,0.57,Low Sensitivity (Robust)
+onion,221,1.77,S3,49.43,S3,99.9,99.9,0.0,0.1,99.9,0.0,53.26,2.08,47.32,60.26,0.57,Low Sensitivity (Robust)
+onion,222,1.67,S3,47.75,S3,100.0,100.0,0.0,0.0,100.0,0.0,51.58,1.96,46.19,58.01,-0.0,Low Sensitivity (Robust)
+banana,1,3.92,S3,52.7,S3,100.0,100.0,0.0,0.0,100.0,0.0,52.75,1.95,47.08,59.63,-0.0,Low Sensitivity (Robust)
+banana,2,21.48,S3,48.85,S3,100.0,100.0,0.0,0.0,100.0,0.0,48.88,2.03,42.46,55.94,-0.0,Low Sensitivity (Robust)
+banana,4,0.11,S3,49.85,S3,100.0,100.0,0.0,0.0,100.0,0.0,49.87,2.13,43.57,57.06,-0.0,Low Sensitivity (Robust)
+banana,5,0.24,S3,49.25,S3,100.0,100.0,0.0,0.0,100.0,0.0,49.26,2.14,43.16,56.41,-0.0,Low Sensitivity (Robust)
+banana,6,0.91,S3,50.35,S3,100.0,100.0,0.0,0.0,100.0,0.0,50.37,2.15,43.9,57.6,-0.0,Low Sensitivity (Robust)
+banana,7,0.64,S3,50.35,S3,100.0,100.0,0.0,0.0,100.0,0.0,50.37,2.15,43.9,57.6,-0.0,Low Sensitivity (Robust)
+banana,8,1.53,S3,48.6,S3,100.0,100.0,0.0,0.0,100.0,0.0,48.62,2.02,42.21,55.39,-0.0,Low Sensitivity (Robust)
+banana,9,0.14,S3,48.85,S3,100.0,100.0,0.0,0.0,100.0,0.0,48.88,2.03,42.46,55.94,-0.0,Low Sensitivity (Robust)
+banana,10,0.66,S3,43.8,S3,96.7,96.7,0.0,0.0,96.7,3.3,43.82,2.13,38.1,51.4,10.46,Low Sensitivity (Robust)
+banana,11,5.52,S3,43.5,S3,95.5,95.5,0.0,0.0,95.5,4.5,43.51,2.12,37.98,51.16,13.24,Low Sensitivity (Robust)
+banana,13,1.71,S3,43.8,S3,96.7,96.7,0.0,0.0,96.7,3.3,43.82,2.13,38.1,51.4,10.46,Low Sensitivity (Robust)
+banana,14,2.47,S3,43.8,S3,96.7,96.7,0.0,0.0,96.7,3.3,43.82,2.13,38.1,51.4,10.46,Low Sensitivity (Robust)
+banana,15,0.72,S3,47.35,S3,100.0,100.0,0.0,0.0,100.0,0.0,47.37,1.91,41.47,54.25,-0.0,Low Sensitivity (Robust)
+banana,16,0.41,S3,47.35,S3,100.0,100.0,0.0,0.0,100.0,0.0,47.37,1.91,41.47,54.25,-0.0,Low Sensitivity (Robust)
+banana,17,13.52,S3,47.1,S3,100.0,100.0,0.0,0.0,100.0,0.0,47.11,1.9,41.39,54.26,-0.0,Low Sensitivity (Robust)
+banana,18,3.06,S3,47.1,S3,100.0,100.0,0.0,0.0,100.0,0.0,47.11,1.9,41.39,54.26,-0.0,Low Sensitivity (Robust)
+banana,19,2.77,S3,48.35,S3,100.0,100.0,0.0,0.0,100.0,0.0,48.37,1.99,42.13,55.4,-0.0,Low Sensitivity (Robust)
+banana,20,3.2,S3,48.85,S3,100.0,100.0,0.0,0.0,100.0,0.0,48.88,2.03,42.46,55.94,-0.0,Low Sensitivity (Robust)
+banana,21,0.68,S3,48.85,S3,100.0,100.0,0.0,0.0,100.0,0.0,48.88,2.03,42.46,55.94,-0.0,Low Sensitivity (Robust)
+banana,22,5.95,S3,48.85,S3,100.0,100.0,0.0,0.0,100.0,0.0,48.88,2.03,42.46,55.94,-0.0,Low Sensitivity (Robust)
+banana,23,12.41,S3,56.7,S3,95.4,95.4,0.0,4.6,95.4,0.0,56.75,2.0,49.61,63.42,13.46,Low Sensitivity (Robust)
+banana,24,13.78,S3,49.1,S3,100.0,100.0,0.0,0.0,100.0,0.0,49.13,2.05,42.7,56.5,-0.0,Low Sensitivity (Robust)
+banana,25,1.91,S3,56.7,S3,95.4,95.4,0.0,4.6,95.4,0.0,56.75,2.0,49.61,63.42,13.46,Low Sensitivity (Robust)
+banana,26,1.06,S3,56.7,S3,95.4,95.4,0.0,4.6,95.4,0.0,56.75,2.0,49.61,63.42,13.46,Low Sensitivity (Robust)
+banana,28,3.86,S3,56.7,S3,95.4,95.4,0.0,4.6,95.4,0.0,56.75,2.0,49.61,63.42,13.46,Low Sensitivity (Robust)
+banana,29,17.22,S3,52.7,S3,100.0,100.0,0.0,0.0,100.0,0.0,52.75,1.95,47.08,59.63,-0.0,Low Sensitivity (Robust)
+banana,30,20.21,S3,56.7,S3,95.4,95.4,0.0,4.6,95.4,0.0,56.75,2.0,49.61,63.42,13.46,Low Sensitivity (Robust)
+banana,31,12.55,S3,53.4,S3,100.0,100.0,0.0,0.0,100.0,0.0,53.46,1.91,47.05,59.45,-0.0,Low Sensitivity (Robust)
+banana,32,15.89,S3,58.15,S3,81.9,81.9,0.0,18.1,81.9,0.0,58.21,1.98,52.05,63.73,34.11,Moderate Sensitivity
+banana,33,3.88,S3,56.2,S3,97.2,97.2,0.0,2.8,97.2,0.0,56.25,1.98,49.12,62.43,9.21,Low Sensitivity (Robust)
+banana,34,5.1,S3,56.2,S3,97.2,97.2,0.0,2.8,97.2,0.0,56.25,1.98,49.12,62.43,9.21,Low Sensitivity (Robust)
+banana,35,84.05,S3,56.7,S3,95.4,95.4,0.0,4.6,95.4,0.0,56.75,2.0,49.61,63.42,13.46,Low Sensitivity (Robust)
+banana,37,0.54,S3,48.85,S3,100.0,100.0,0.0,0.0,100.0,0.0,48.88,2.03,42.46,55.94,-0.0,Low Sensitivity (Robust)
+banana,38,6.15,S3,48.85,S3,100.0,100.0,0.0,0.0,100.0,0.0,48.88,2.03,42.46,55.94,-0.0,Low Sensitivity (Robust)
+banana,39,27.43,S3,55.7,S3,98.7,98.7,0.0,1.3,98.7,0.0,55.74,1.95,48.79,62.04,5.0,Low Sensitivity (Robust)
+banana,39/A,12.59,S3,52.45,S3,100.0,100.0,0.0,0.0,100.0,0.0,52.5,1.92,46.83,59.08,-0.0,Low Sensitivity (Robust)
+banana,39/B,14.84,S3,52.45,S3,100.0,100.0,0.0,0.0,100.0,0.0,52.5,1.92,46.83,59.08,-0.0,Low Sensitivity (Robust)
+banana,40,1.57,S3,48.1,S3,100.0,100.0,0.0,0.0,100.0,0.0,48.12,1.98,41.88,55.0,-0.0,Low Sensitivity (Robust)
+banana,41,6.71,S3,48.6,S3,100.0,100.0,0.0,0.0,100.0,0.0,48.62,2.02,42.21,55.39,-0.0,Low Sensitivity (Robust)
+banana,42,1.33,S3,48.1,S3,100.0,100.0,0.0,0.0,100.0,0.0,48.12,1.98,41.88,55.0,-0.0,Low Sensitivity (Robust)
+banana,43,16.41,S3,52.85,S3,100.0,100.0,0.0,0.0,100.0,0.0,52.88,2.12,44.99,59.86,-0.0,Low Sensitivity (Robust)
+banana,44,1.56,S3,52.6,S3,100.0,100.0,0.0,0.0,100.0,0.0,52.63,2.11,44.75,59.72,-0.0,Low Sensitivity (Robust)
+banana,45,1.73,S3,52.6,S3,100.0,100.0,0.0,0.0,100.0,0.0,52.63,2.11,44.75,59.72,-0.0,Low Sensitivity (Robust)
+banana,46,5.86,S3,55.9,S3,97.9,97.9,0.0,2.1,97.9,0.0,55.94,1.99,48.82,62.26,7.35,Low Sensitivity (Robust)
+banana,47,5.1,S3,52.3,S3,100.0,100.0,0.0,0.0,100.0,0.0,52.32,2.13,44.45,59.55,-0.0,Low Sensitivity (Robust)
+banana,48,10.14,S3,55.9,S3,97.9,97.9,0.0,2.1,97.9,0.0,55.94,1.99,48.82,62.26,7.35,Low Sensitivity (Robust)
+banana,49,4.01,S3,56.2,S3,97.2,97.2,0.0,2.8,97.2,0.0,56.25,1.98,49.12,62.43,9.21,Low Sensitivity (Robust)
+banana,50,20.9,S3,55.95,S3,98.3,98.3,0.0,1.7,98.3,0.0,56.0,1.95,49.06,62.57,6.21,Low Sensitivity (Robust)
+banana,51,6.5,S3,56.7,S3,95.4,95.4,0.0,4.6,95.4,0.0,56.75,2.0,49.61,63.42,13.46,Low Sensitivity (Robust)
+banana,52,14.71,S3,49.1,S3,100.0,100.0,0.0,0.0,100.0,0.0,49.13,2.05,42.7,56.5,-0.0,Low Sensitivity (Robust)
+banana,53,6.79,S3,49.1,S3,100.0,100.0,0.0,0.0,100.0,0.0,49.13,2.05,42.7,56.5,-0.0,Low Sensitivity (Robust)
+banana,54,7.43,S3,49.1,S3,100.0,100.0,0.0,0.0,100.0,0.0,49.13,2.05,42.7,56.5,-0.0,Low Sensitivity (Robust)
+banana,55,3.33,S3,58.7,S3,71.8,71.8,0.0,28.2,71.8,0.0,58.76,2.14,51.38,65.97,42.91,Moderate Sensitivity
+banana,56,3.06,S3,56.7,S3,95.4,95.4,0.0,4.6,95.4,0.0,56.75,2.0,49.61,63.42,13.46,Low Sensitivity (Robust)
+banana,57,12.61,S3,58.7,S3,71.8,71.8,0.0,28.2,71.8,0.0,58.76,2.14,51.38,65.97,42.91,Moderate Sensitivity
+banana,58,9.92,S3,55.1,S3,98.2,98.2,0.0,1.8,98.2,0.0,55.14,2.27,47.01,62.7,6.5,Low Sensitivity (Robust)
+banana,59,13.8,S3,58.7,S3,71.8,71.8,0.0,28.2,71.8,0.0,58.76,2.14,51.38,65.97,42.91,Moderate Sensitivity
+banana,60,17.0,S3,49.1,S3,100.0,100.0,0.0,0.0,100.0,0.0,49.13,2.05,42.7,56.5,-0.0,Low Sensitivity (Robust)
+banana,61,6.11,S3,56.7,S3,95.4,95.4,0.0,4.6,95.4,0.0,56.75,2.0,49.61,63.42,13.46,Low Sensitivity (Robust)
+banana,62,9.49,S3,58.45,S3,76.6,76.6,0.0,23.4,76.6,0.0,58.5,2.12,51.13,65.42,39.25,Moderate Sensitivity
+banana,63,2.97,S3,52.85,S3,100.0,100.0,0.0,0.0,100.0,0.0,52.88,2.12,44.99,59.86,-0.0,Low Sensitivity (Robust)
+banana,64,2.79,S3,52.85,S3,100.0,100.0,0.0,0.0,100.0,0.0,52.88,2.12,44.99,59.86,-0.0,Low Sensitivity (Robust)
+banana,65,2.48,S3,58.45,S3,76.6,76.6,0.0,23.4,76.6,0.0,58.5,2.12,51.13,65.42,39.25,Moderate Sensitivity
+banana,66,7.29,S3,58.7,S3,71.8,71.8,0.0,28.2,71.8,0.0,58.76,2.14,51.38,65.97,42.91,Moderate Sensitivity
+banana,67,32.06,S3,56.2,S3,97.2,97.2,0.0,2.8,97.2,0.0,56.25,1.98,49.12,62.43,9.21,Low Sensitivity (Robust)
+banana,67/A,13.79,S3,52.45,S3,100.0,100.0,0.0,0.0,100.0,0.0,52.5,1.92,46.83,59.08,-0.0,Low Sensitivity (Robust)
+banana,67/B,18.27,S3,52.45,S3,100.0,100.0,0.0,0.0,100.0,0.0,52.5,1.92,46.83,59.08,-0.0,Low Sensitivity (Robust)
+banana,68,7.66,S3,52.6,S3,100.0,100.0,0.0,0.0,100.0,0.0,52.63,2.11,44.75,59.72,-0.0,Low Sensitivity (Robust)
+banana,69,12.05,S3,49.1,S3,100.0,100.0,0.0,0.0,100.0,0.0,49.13,2.05,42.7,56.5,-0.0,Low Sensitivity (Robust)
+banana,70,6.17,S3,48.85,S3,100.0,100.0,0.0,0.0,100.0,0.0,48.88,2.03,42.46,55.94,-0.0,Low Sensitivity (Robust)
+banana,71,7.77,S3,51.55,S3,100.0,100.0,0.0,0.0,100.0,0.0,51.57,2.07,43.89,58.19,-0.0,Low Sensitivity (Robust)
+banana,72,7.44,S3,48.3,S3,100.0,100.0,0.0,0.0,100.0,0.0,48.32,2.03,41.67,55.22,-0.0,Low Sensitivity (Robust)
+banana,73,20.15,S3,58.45,S3,76.6,76.6,0.0,23.4,76.6,0.0,58.5,2.12,51.13,65.42,39.25,Moderate Sensitivity
+banana,74,5.8,S3,48.3,S3,100.0,100.0,0.0,0.0,100.0,0.0,48.32,2.03,41.67,55.22,-0.0,Low Sensitivity (Robust)
+banana,75,12.24,S3,56.45,S3,96.4,96.4,0.0,3.6,96.4,0.0,56.5,1.98,49.36,62.86,11.18,Low Sensitivity (Robust)
+banana,76,9.43,S3,56.45,S3,96.4,96.4,0.0,3.6,96.4,0.0,56.5,1.98,49.36,62.86,11.18,Low Sensitivity (Robust)
+banana,77,7.97,S3,54.85,S3,98.3,98.3,0.0,1.7,98.3,0.0,54.88,2.26,46.76,62.15,6.21,Low Sensitivity (Robust)
+banana,78,5.7,S3,48.85,S3,100.0,100.0,0.0,0.0,100.0,0.0,48.88,2.03,42.46,55.94,-0.0,Low Sensitivity (Robust)
+banana,79,10.38,S3,48.6,S3,100.0,100.0,0.0,0.0,100.0,0.0,48.62,2.02,42.21,55.39,-0.0,Low Sensitivity (Robust)
+banana,80,3.64,S3,50.85,S3,100.0,100.0,0.0,0.0,100.0,0.0,50.88,2.19,44.22,58.15,-0.0,Low Sensitivity (Robust)
+banana,81,3.12,S3,50.85,S3,100.0,100.0,0.0,0.0,100.0,0.0,50.88,2.19,44.22,58.15,-0.0,Low Sensitivity (Robust)
+banana,82,43.78,S3,58.7,S3,71.8,71.8,0.0,28.2,71.8,0.0,58.76,2.14,51.38,65.97,42.91,Moderate Sensitivity
+banana,83,12.25,S3,51.1,S3,100.0,100.0,0.0,0.0,100.0,0.0,51.14,2.21,44.47,58.7,-0.0,Low Sensitivity (Robust)
+banana,84,10.66,S3,51.1,S3,100.0,100.0,0.0,0.0,100.0,0.0,51.14,2.21,44.47,58.7,-0.0,Low Sensitivity (Robust)
+banana,85,6.6,S3,52.7,S3,100.0,100.0,0.0,0.0,100.0,0.0,52.75,1.95,47.08,59.63,-0.0,Low Sensitivity (Robust)
+banana,86,3.58,S3,52.7,S3,100.0,100.0,0.0,0.0,100.0,0.0,52.75,1.95,47.08,59.63,-0.0,Low Sensitivity (Robust)
+banana,87,4.71,S3,52.7,S3,100.0,100.0,0.0,0.0,100.0,0.0,52.75,1.95,47.08,59.63,-0.0,Low Sensitivity (Robust)
+banana,88,2.52,S3,52.7,S3,100.0,100.0,0.0,0.0,100.0,0.0,52.75,1.95,47.08,59.63,-0.0,Low Sensitivity (Robust)
+banana,89,1.87,S3,52.7,S3,100.0,100.0,0.0,0.0,100.0,0.0,52.75,1.95,47.08,59.63,-0.0,Low Sensitivity (Robust)
+banana,90,10.51,S3,52.7,S3,100.0,100.0,0.0,0.0,100.0,0.0,52.75,1.95,47.08,59.63,-0.0,Low Sensitivity (Robust)
+banana,91,2.54,S3,52.7,S3,100.0,100.0,0.0,0.0,100.0,0.0,52.75,1.95,47.08,59.63,-0.0,Low Sensitivity (Robust)
+banana,92,1.8,S3,52.7,S3,100.0,100.0,0.0,0.0,100.0,0.0,52.75,1.95,47.08,59.63,-0.0,Low Sensitivity (Robust)
+banana,93,2.65,S3,52.7,S3,100.0,100.0,0.0,0.0,100.0,0.0,52.75,1.95,47.08,59.63,-0.0,Low Sensitivity (Robust)
+banana,94,8.77,S3,52.95,S3,100.0,100.0,0.0,0.0,100.0,0.0,53.02,1.9,46.5,59.45,-0.0,Low Sensitivity (Robust)
+banana,95,5.41,S3,52.7,S3,100.0,100.0,0.0,0.0,100.0,0.0,52.75,1.95,47.08,59.63,-0.0,Low Sensitivity (Robust)
+banana,96,8.87,S3,51.95,S3,100.0,100.0,0.0,0.0,100.0,0.0,52.0,1.89,46.52,58.79,-0.0,Low Sensitivity (Robust)
+banana,97,4.68,S3,53.7,S3,99.9,99.9,0.0,0.1,99.9,0.0,53.76,1.95,46.96,60.04,0.57,Low Sensitivity (Robust)
+banana,98,6.41,S3,54.7,S3,99.6,99.6,0.0,0.4,99.6,0.0,54.75,1.95,47.84,61.21,1.88,Low Sensitivity (Robust)
+banana,99,8.02,S3,52.95,S3,100.0,100.0,0.0,0.0,100.0,0.0,53.01,1.9,46.38,59.2,-0.0,Low Sensitivity (Robust)
+banana,100,5.18,S3,56.95,S3,93.6,93.6,0.0,6.4,93.6,0.0,57.02,1.95,50.51,62.98,17.16,Low Sensitivity (Robust)
+banana,101,1.23,S3,49.1,S3,100.0,100.0,0.0,0.0,100.0,0.0,49.13,2.05,42.7,56.5,-0.0,Low Sensitivity (Robust)
+banana,102,9.79,S3,48.85,S3,100.0,100.0,0.0,0.0,100.0,0.0,48.88,2.03,42.46,55.94,-0.0,Low Sensitivity (Robust)
+banana,104,4.51,S3,49.1,S3,100.0,100.0,0.0,0.0,100.0,0.0,49.13,2.05,42.7,56.5,-0.0,Low Sensitivity (Robust)
+banana,105,1.51,S3,49.1,S3,100.0,100.0,0.0,0.0,100.0,0.0,49.13,2.05,42.7,56.5,-0.0,Low Sensitivity (Robust)
+banana,106,11.01,S3,56.95,S3,93.6,93.6,0.0,6.4,93.6,0.0,57.02,1.95,50.51,62.98,17.16,Low Sensitivity (Robust)
+banana,107,4.43,S3,49.1,S3,100.0,100.0,0.0,0.0,100.0,0.0,49.13,2.05,42.7,56.5,-0.0,Low Sensitivity (Robust)
+banana,108,3.38,S3,50.65,S3,100.0,100.0,0.0,0.0,100.0,0.0,50.68,1.82,45.4,56.72,-0.0,Low Sensitivity (Robust)
+banana,109,6.33,S3,51.1,S3,100.0,100.0,0.0,0.0,100.0,0.0,51.14,2.21,44.47,58.7,-0.0,Low Sensitivity (Robust)
+banana,110,4.75,S3,53.8,S3,100.0,100.0,0.0,0.0,100.0,0.0,53.87,2.0,47.47,59.99,-0.0,Low Sensitivity (Robust)
+banana,111,10.7,S3,57.7,S3,86.8,86.8,0.0,13.2,86.8,0.0,57.77,1.99,51.09,63.82,28.14,Moderate Sensitivity
+banana,112,9.18,S3,54.8,S3,99.5,99.5,0.0,0.5,99.5,0.0,54.86,2.04,48.02,60.86,2.27,Low Sensitivity (Robust)
+banana,113,11.81,S3,50.7,S3,100.0,100.0,0.0,0.0,100.0,0.0,50.75,1.89,45.17,57.43,-0.0,Low Sensitivity (Robust)
+banana,114,2.31,S3,49.1,S3,100.0,100.0,0.0,0.0,100.0,0.0,49.13,2.05,42.7,56.5,-0.0,Low Sensitivity (Robust)
+banana,115,3.81,S3,53.7,S3,99.9,99.9,0.0,0.1,99.9,0.0,53.76,1.95,46.96,60.04,0.57,Low Sensitivity (Robust)
+banana,116,4.59,S3,50.7,S3,100.0,100.0,0.0,0.0,100.0,0.0,50.75,1.89,45.17,57.43,-0.0,Low Sensitivity (Robust)
+banana,117,2.4,S3,51.1,S3,100.0,100.0,0.0,0.0,100.0,0.0,51.14,2.21,44.47,58.7,-0.0,Low Sensitivity (Robust)
+banana,118,1.48,S3,51.1,S3,100.0,100.0,0.0,0.0,100.0,0.0,51.14,2.21,44.47,58.7,-0.0,Low Sensitivity (Robust)
+banana,119,6.86,S3,51.1,S3,100.0,100.0,0.0,0.0,100.0,0.0,51.14,2.21,44.47,58.7,-0.0,Low Sensitivity (Robust)
+banana,120,4.97,S3,56.95,S3,93.6,93.6,0.0,6.4,93.6,0.0,57.02,1.95,50.51,62.98,17.16,Low Sensitivity (Robust)
+banana,121,3.27,S3,53.7,S3,99.9,99.9,0.0,0.1,99.9,0.0,53.76,1.95,46.96,60.04,0.57,Low Sensitivity (Robust)
+banana,122,7.45,S3,51.1,S3,100.0,100.0,0.0,0.0,100.0,0.0,51.14,2.21,44.47,58.7,-0.0,Low Sensitivity (Robust)
+banana,123,8.91,S3,52.7,S3,100.0,100.0,0.0,0.0,100.0,0.0,52.75,1.95,47.08,59.63,-0.0,Low Sensitivity (Robust)
+banana,124,13.95,S3,51.1,S3,100.0,100.0,0.0,0.0,100.0,0.0,51.14,2.21,44.47,58.7,-0.0,Low Sensitivity (Robust)
+banana,125,6.28,S3,51.1,S3,100.0,100.0,0.0,0.0,100.0,0.0,51.14,2.21,44.47,58.7,-0.0,Low Sensitivity (Robust)
+banana,126,6.82,S3,52.85,S3,100.0,100.0,0.0,0.0,100.0,0.0,52.88,2.12,44.99,59.86,-0.0,Low Sensitivity (Robust)
+banana,127,2.49,S3,51.1,S3,100.0,100.0,0.0,0.0,100.0,0.0,51.14,2.21,44.47,58.7,-0.0,Low Sensitivity (Robust)
+banana,128,8.91,S3,51.1,S3,100.0,100.0,0.0,0.0,100.0,0.0,51.14,2.21,44.47,58.7,-0.0,Low Sensitivity (Robust)
+banana,129,10.63,S3,48.85,S3,100.0,100.0,0.0,0.0,100.0,0.0,48.88,2.03,42.46,55.94,-0.0,Low Sensitivity (Robust)
+banana,130,0.6,S3,52.85,S3,100.0,100.0,0.0,0.0,100.0,0.0,52.88,2.12,44.99,59.86,-0.0,Low Sensitivity (Robust)
+banana,131,1.8,S3,48.85,S3,100.0,100.0,0.0,0.0,100.0,0.0,48.88,2.03,42.46,55.94,-0.0,Low Sensitivity (Robust)
+banana,132,2.74,S3,48.6,S3,100.0,100.0,0.0,0.0,100.0,0.0,48.62,2.02,42.21,55.39,-0.0,Low Sensitivity (Robust)
+banana,133,2.2,S3,51.1,S3,100.0,100.0,0.0,0.0,100.0,0.0,51.14,2.21,44.47,58.7,-0.0,Low Sensitivity (Robust)
+banana,134,0.81,S3,48.3,S3,100.0,100.0,0.0,0.0,100.0,0.0,48.32,2.03,41.67,55.22,-0.0,Low Sensitivity (Robust)
+banana,135,0.95,S3,48.3,S3,100.0,100.0,0.0,0.0,100.0,0.0,48.32,2.03,41.67,55.22,-0.0,Low Sensitivity (Robust)
+banana,136,3.02,S3,48.3,S3,100.0,100.0,0.0,0.0,100.0,0.0,48.32,2.03,41.67,55.22,-0.0,Low Sensitivity (Robust)
+banana,137,1.31,S3,51.1,S3,100.0,100.0,0.0,0.0,100.0,0.0,51.14,2.21,44.47,58.7,-0.0,Low Sensitivity (Robust)
+banana,138,1.17,S3,48.6,S3,100.0,100.0,0.0,0.0,100.0,0.0,48.62,2.02,42.21,55.39,-0.0,Low Sensitivity (Robust)
+banana,139,0.72,S3,48.6,S3,100.0,100.0,0.0,0.0,100.0,0.0,48.62,2.02,42.21,55.39,-0.0,Low Sensitivity (Robust)
+banana,140,0.75,S3,48.6,S3,100.0,100.0,0.0,0.0,100.0,0.0,48.62,2.02,42.21,55.39,-0.0,Low Sensitivity (Robust)
+banana,141,2.86,S3,48.6,S3,100.0,100.0,0.0,0.0,100.0,0.0,48.62,2.02,42.21,55.39,-0.0,Low Sensitivity (Robust)
+banana,142,3.01,S3,48.6,S3,100.0,100.0,0.0,0.0,100.0,0.0,48.62,2.02,42.21,55.39,-0.0,Low Sensitivity (Robust)
+banana,143,1.99,S3,48.85,S3,100.0,100.0,0.0,0.0,100.0,0.0,48.88,2.03,42.46,55.94,-0.0,Low Sensitivity (Robust)
+banana,144,2.16,S3,48.6,S3,100.0,100.0,0.0,0.0,100.0,0.0,48.62,2.02,42.21,55.39,-0.0,Low Sensitivity (Robust)
+banana,145,0.78,S3,48.6,S3,100.0,100.0,0.0,0.0,100.0,0.0,48.62,2.02,42.21,55.39,-0.0,Low Sensitivity (Robust)
+banana,146,0.5,S3,48.6,S3,100.0,100.0,0.0,0.0,100.0,0.0,48.62,2.02,42.21,55.39,-0.0,Low Sensitivity (Robust)
+banana,147,0.19,S3,48.6,S3,100.0,100.0,0.0,0.0,100.0,0.0,48.62,2.02,42.21,55.39,-0.0,Low Sensitivity (Robust)
+banana,148,1.07,S3,48.6,S3,100.0,100.0,0.0,0.0,100.0,0.0,48.62,2.02,42.21,55.39,-0.0,Low Sensitivity (Robust)
+banana,149,1.51,S3,48.6,S3,100.0,100.0,0.0,0.0,100.0,0.0,48.62,2.02,42.21,55.39,-0.0,Low Sensitivity (Robust)
+banana,150,1.13,S3,48.6,S3,100.0,100.0,0.0,0.0,100.0,0.0,48.62,2.02,42.21,55.39,-0.0,Low Sensitivity (Robust)
+banana,151,0.58,S3,48.6,S3,100.0,100.0,0.0,0.0,100.0,0.0,48.62,2.02,42.21,55.39,-0.0,Low Sensitivity (Robust)
+banana,152,11.85,S3,46.3,S3,99.9,99.9,0.0,0.0,99.9,0.1,46.32,1.96,39.89,53.52,0.57,Low Sensitivity (Robust)
+banana,153,0.95,S3,45.05,S3,99.7,99.7,0.0,0.0,99.7,0.3,45.06,1.84,39.15,51.38,1.47,Low Sensitivity (Robust)
+banana,154,0.19,S3,48.3,S3,100.0,100.0,0.0,0.0,100.0,0.0,48.32,2.03,41.67,55.22,-0.0,Low Sensitivity (Robust)
+banana,155,2.72,S3,49.1,S3,100.0,100.0,0.0,0.0,100.0,0.0,49.13,2.05,42.7,56.5,-0.0,Low Sensitivity (Robust)
+banana,156,0.61,S3,52.45,S3,100.0,100.0,0.0,0.0,100.0,0.0,52.5,1.92,46.83,59.08,-0.0,Low Sensitivity (Robust)
+banana,157,0.88,S3,52.45,S3,100.0,100.0,0.0,0.0,100.0,0.0,52.5,1.92,46.83,59.08,-0.0,Low Sensitivity (Robust)
+banana,159,0.84,S3,52.2,S3,100.0,100.0,0.0,0.0,100.0,0.0,52.24,1.92,46.58,58.52,-0.0,Low Sensitivity (Robust)
+banana,160,2.23,S3,56.45,S3,96.4,96.4,0.0,3.6,96.4,0.0,56.5,1.98,49.36,62.86,11.18,Low Sensitivity (Robust)
+banana,161,0.12,S3,48.6,S3,100.0,100.0,0.0,0.0,100.0,0.0,48.62,2.02,42.21,55.39,-0.0,Low Sensitivity (Robust)
+banana,162,1.18,S3,48.3,S3,100.0,100.0,0.0,0.0,100.0,0.0,48.32,2.03,41.67,55.22,-0.0,Low Sensitivity (Robust)
+banana,163,0.99,S3,48.6,S3,100.0,100.0,0.0,0.0,100.0,0.0,48.62,2.02,42.21,55.39,-0.0,Low Sensitivity (Robust)
+banana,164,1.3,S3,48.85,S3,100.0,100.0,0.0,0.0,100.0,0.0,48.88,2.03,42.46,55.94,-0.0,Low Sensitivity (Robust)
+banana,165,1.69,S3,48.85,S3,100.0,100.0,0.0,0.0,100.0,0.0,48.88,2.03,42.46,55.94,-0.0,Low Sensitivity (Robust)
+banana,166,1.97,S3,48.6,S3,100.0,100.0,0.0,0.0,100.0,0.0,48.62,2.02,42.21,55.39,-0.0,Low Sensitivity (Robust)
+banana,167,0.21,S3,48.6,S3,100.0,100.0,0.0,0.0,100.0,0.0,48.62,2.02,42.21,55.39,-0.0,Low Sensitivity (Robust)
+banana,168,0.48,S3,48.85,S3,100.0,100.0,0.0,0.0,100.0,0.0,48.88,2.03,42.46,55.94,-0.0,Low Sensitivity (Robust)
+banana,169,0.72,S3,50.6,S3,100.0,100.0,0.0,0.0,100.0,0.0,50.63,2.18,43.98,57.59,-0.0,Low Sensitivity (Robust)
+banana,170,0.44,S3,50.6,S3,100.0,100.0,0.0,0.0,100.0,0.0,50.63,2.18,43.98,57.59,-0.0,Low Sensitivity (Robust)
+banana,171,0.8,S3,50.6,S3,100.0,100.0,0.0,0.0,100.0,0.0,50.63,2.18,43.98,57.59,-0.0,Low Sensitivity (Robust)
+banana,172,0.99,S3,50.85,S3,100.0,100.0,0.0,0.0,100.0,0.0,50.88,2.19,44.22,58.15,-0.0,Low Sensitivity (Robust)
+banana,173,0.15,S3,50.85,S3,100.0,100.0,0.0,0.0,100.0,0.0,50.88,2.19,44.22,58.15,-0.0,Low Sensitivity (Robust)
+banana,174,0.4,S3,50.85,S3,100.0,100.0,0.0,0.0,100.0,0.0,50.88,2.19,44.22,58.15,-0.0,Low Sensitivity (Robust)
+banana,175,0.59,S3,50.85,S3,100.0,100.0,0.0,0.0,100.0,0.0,50.88,2.19,44.22,58.15,-0.0,Low Sensitivity (Robust)
+banana,176,0.71,S3,51.1,S3,100.0,100.0,0.0,0.0,100.0,0.0,51.14,2.21,44.47,58.7,-0.0,Low Sensitivity (Robust)
+banana,177,0.83,S3,51.1,S3,100.0,100.0,0.0,0.0,100.0,0.0,51.14,2.21,44.47,58.7,-0.0,Low Sensitivity (Robust)
+banana,179,3.01,S3,52.45,S3,100.0,100.0,0.0,0.0,100.0,0.0,52.5,1.92,46.83,59.08,-0.0,Low Sensitivity (Robust)
+banana,180,4.57,S3,52.7,S3,100.0,100.0,0.0,0.0,100.0,0.0,52.75,1.95,47.08,59.63,-0.0,Low Sensitivity (Robust)
+banana,181,0.57,S3,51.1,S3,100.0,100.0,0.0,0.0,100.0,0.0,51.14,2.21,44.47,58.7,-0.0,Low Sensitivity (Robust)
+banana,182,0.3,S3,51.1,S3,100.0,100.0,0.0,0.0,100.0,0.0,51.14,2.21,44.47,58.7,-0.0,Low Sensitivity (Robust)
+banana,183,0.25,S3,49.1,S3,100.0,100.0,0.0,0.0,100.0,0.0,49.13,2.05,42.7,56.5,-0.0,Low Sensitivity (Robust)
+banana,184,0.25,S3,49.1,S3,100.0,100.0,0.0,0.0,100.0,0.0,49.13,2.05,42.7,56.5,-0.0,Low Sensitivity (Robust)
+banana,185,0.05,S3,51.1,S3,100.0,100.0,0.0,0.0,100.0,0.0,51.14,2.21,44.47,58.7,-0.0,Low Sensitivity (Robust)
+banana,186,0.03,S3,51.1,S3,100.0,100.0,0.0,0.0,100.0,0.0,51.14,2.21,44.47,58.7,-0.0,Low Sensitivity (Robust)
+banana,187,0.28,S3,51.1,S3,100.0,100.0,0.0,0.0,100.0,0.0,51.14,2.21,44.47,58.7,-0.0,Low Sensitivity (Robust)
+banana,188,0.39,S3,49.1,S3,100.0,100.0,0.0,0.0,100.0,0.0,49.13,2.05,42.7,56.5,-0.0,Low Sensitivity (Robust)
+banana,189,0.21,S3,51.1,S3,100.0,100.0,0.0,0.0,100.0,0.0,51.14,2.21,44.47,58.7,-0.0,Low Sensitivity (Robust)
+banana,190,0.46,S3,49.1,S3,100.0,100.0,0.0,0.0,100.0,0.0,49.13,2.05,42.7,56.5,-0.0,Low Sensitivity (Robust)
+banana,191,0.34,S3,49.1,S3,100.0,100.0,0.0,0.0,100.0,0.0,49.13,2.05,42.7,56.5,-0.0,Low Sensitivity (Robust)
+banana,192,0.27,S3,49.1,S3,100.0,100.0,0.0,0.0,100.0,0.0,49.13,2.05,42.7,56.5,-0.0,Low Sensitivity (Robust)
+banana,193,0.05,S3,51.1,S3,100.0,100.0,0.0,0.0,100.0,0.0,51.14,2.21,44.47,58.7,-0.0,Low Sensitivity (Robust)
+banana,194,0.03,S3,51.1,S3,100.0,100.0,0.0,0.0,100.0,0.0,51.14,2.21,44.47,58.7,-0.0,Low Sensitivity (Robust)
+banana,195,0.3,S3,51.1,S3,100.0,100.0,0.0,0.0,100.0,0.0,51.14,2.21,44.47,58.7,-0.0,Low Sensitivity (Robust)
+banana,196,0.04,S3,51.1,S3,100.0,100.0,0.0,0.0,100.0,0.0,51.14,2.21,44.47,58.7,-0.0,Low Sensitivity (Robust)
+banana,197,2.49,S3,49.1,S3,100.0,100.0,0.0,0.0,100.0,0.0,49.13,2.05,42.7,56.5,-0.0,Low Sensitivity (Robust)
+banana,198,0.13,S3,51.1,S3,100.0,100.0,0.0,0.0,100.0,0.0,51.14,2.21,44.47,58.7,-0.0,Low Sensitivity (Robust)
+banana,200,0.09,S3,51.1,S3,100.0,100.0,0.0,0.0,100.0,0.0,51.14,2.21,44.47,58.7,-0.0,Low Sensitivity (Robust)
+banana,201,0.18,S3,49.1,S3,100.0,100.0,0.0,0.0,100.0,0.0,49.13,2.05,42.7,56.5,-0.0,Low Sensitivity (Robust)
+banana,202,0.44,S3,51.1,S3,100.0,100.0,0.0,0.0,100.0,0.0,51.14,2.21,44.47,58.7,-0.0,Low Sensitivity (Robust)
+banana,203,0.36,S3,50.6,S3,100.0,100.0,0.0,0.0,100.0,0.0,50.63,2.17,44.15,58.16,-0.0,Low Sensitivity (Robust)
+banana,204,0.36,S3,51.1,S3,100.0,100.0,0.0,0.0,100.0,0.0,51.14,2.21,44.47,58.7,-0.0,Low Sensitivity (Robust)
+banana,205,0.18,S3,51.1,S3,100.0,100.0,0.0,0.0,100.0,0.0,51.14,2.21,44.47,58.7,-0.0,Low Sensitivity (Robust)
+banana,206,0.33,S3,50.6,S3,100.0,100.0,0.0,0.0,100.0,0.0,50.63,2.17,44.15,58.16,-0.0,Low Sensitivity (Robust)
+banana,207,0.11,S3,51.1,S3,100.0,100.0,0.0,0.0,100.0,0.0,51.14,2.21,44.47,58.7,-0.0,Low Sensitivity (Robust)
+banana,208,0.92,S3,51.1,S3,100.0,100.0,0.0,0.0,100.0,0.0,51.14,2.21,44.47,58.7,-0.0,Low Sensitivity (Robust)
+banana,209,0.29,S3,51.1,S3,100.0,100.0,0.0,0.0,100.0,0.0,51.14,2.21,44.47,58.7,-0.0,Low Sensitivity (Robust)
+banana,210,0.46,S3,50.6,S3,100.0,100.0,0.0,0.0,100.0,0.0,50.63,2.17,44.15,58.16,-0.0,Low Sensitivity (Robust)
+banana,211,0.48,S3,50.6,S3,100.0,100.0,0.0,0.0,100.0,0.0,50.63,2.17,44.15,58.16,-0.0,Low Sensitivity (Robust)
+banana,212,0.47,S3,50.6,S3,100.0,100.0,0.0,0.0,100.0,0.0,50.63,2.17,44.15,58.16,-0.0,Low Sensitivity (Robust)
+banana,213,0.11,S3,51.1,S3,100.0,100.0,0.0,0.0,100.0,0.0,51.14,2.21,44.47,58.7,-0.0,Low Sensitivity (Robust)
+banana,214,3.41,S3,51.1,S3,100.0,100.0,0.0,0.0,100.0,0.0,51.14,2.21,44.47,58.7,-0.0,Low Sensitivity (Robust)
+banana,215,2.31,S3,50.6,S3,100.0,100.0,0.0,0.0,100.0,0.0,50.63,2.17,44.15,58.16,-0.0,Low Sensitivity (Robust)
+banana,217,4.06,S3,43.5,S3,95.5,95.5,0.0,0.0,95.5,4.5,43.51,2.12,37.98,51.16,13.24,Low Sensitivity (Robust)
+banana,218,0.3,S3,48.6,S3,100.0,100.0,0.0,0.0,100.0,0.0,48.62,2.02,42.21,55.39,-0.0,Low Sensitivity (Robust)
+banana,219,4.15,S3,57.2,S3,91.6,91.6,0.0,8.4,91.6,0.0,57.26,1.96,50.71,63.28,20.81,Low Sensitivity (Robust)
+banana,220,0.29,S3,51.1,S3,100.0,100.0,0.0,0.0,100.0,0.0,51.14,2.21,44.47,58.7,-0.0,Low Sensitivity (Robust)
+banana,221,1.77,S3,51.1,S3,100.0,100.0,0.0,0.0,100.0,0.0,51.14,2.21,44.47,58.7,-0.0,Low Sensitivity (Robust)
+banana,222,1.67,S3,48.85,S3,100.0,100.0,0.0,0.0,100.0,0.0,48.88,2.03,42.46,55.94,-0.0,Low Sensitivity (Robust)

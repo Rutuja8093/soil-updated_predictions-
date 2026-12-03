@@ -1,0 +1,13 @@
+crop,rule_stress_test,baseline_mean_score,tested_mean_score,score_gain,baseline_s2_gats,tested_s2_gats,gats_promoted_to_s2,baseline_n_gats,tested_n_gats
+sugarcane,Clay Rule Softening (Clay N -> S3 / 50 pts),58.3,67.2,8.9,67,206,139,0,0
+sugarcane,pH S1 Boundary Relaxation (7.0 - 8.2 -> S1),58.3,59.9,1.6,67,80,13,0,0
+sugarcane,CaCO3 S2 Threshold Expansion (Up to 15% -> S2),58.3,58.6,0.3,67,68,1,0,0
+pomegranate,Clay Rule Softening (Clay N -> S3 / 50 pts),55.6,65.5,9.9,43,203,160,0,0
+pomegranate,pH S1 Boundary Relaxation (7.0 - 8.2 -> S1),55.6,57.3,1.6,43,68,25,0,0
+pomegranate,CaCO3 S2 Threshold Expansion (Up to 15% -> S2),55.6,55.9,0.3,43,46,3,0,0
+soybean,Clay Rule Softening (Clay N -> S3 / 50 pts),53.3,64.2,10.9,19,197,178,0,0
+soybean,pH S1 Boundary Relaxation (7.0 - 8.2 -> S1),53.3,55.0,1.7,19,63,44,0,0
+soybean,CaCO3 S2 Threshold Expansion (Up to 15% -> S2),53.3,53.5,0.2,19,20,1,0,0
+onion,Clay Rule Softening (Clay N -> S3 / 50 pts),47.7,60.8,13.1,1,128,127,7,0
+onion,pH S1 Boundary Relaxation (7.0 - 8.2 -> S1),47.7,49.0,1.4,1,1,0,7,7
+onion,CaCO3 S2 Threshold Expansion (Up to 15% -> S2),47.7,47.8,0.2,1,1,0,7,3

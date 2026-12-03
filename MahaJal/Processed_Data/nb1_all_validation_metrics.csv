@@ -1,0 +1,23 @@
+Validation_Scheme,Model,N_Eval,MAE_m,RMSE_m,R2,Empirical_PI80_HW_m,Empirical_PI95_HW_m
+"Spatial CV: Core Baramati Dug Wells (25 stns, Hydro+Terrain)",Ridge Regression,646,1.519,2.217,0.593,2.15,4.04
+"Spatial CV: Core Baramati Dug Wells (25 stns, Hydro+Terrain)",Random Forest,646,2.212,2.67,0.41,3.3,4.74
+"Spatial CV: Core Baramati Dug Wells (25 stns, Hydro+Terrain)",XGBoost,646,1.8,2.213,0.595,2.59,3.92
+"Spatial CV: Core Baramati Dug Wells (25 stns, Hydro+Terrain)",LightGBM,646,2.035,2.468,0.496,2.87,4.48
+"Spatial CV: Core Baramati Dug Wells (25 stns, Hydro+Terrain)",Blend (Ridge+XGBoost),646,1.507,2.038,0.656,2.11,3.71
+Spatial CV: Expanded <=30km Dug Wells (33 stns),Ridge Regression,674,1.727,2.406,0.531,2.58,4.91
+Spatial CV: Expanded <=30km Dug Wells (33 stns),XGBoost,674,1.788,2.189,0.612,2.71,3.98
+Spatial CV: Expanded <=30km Dug Wells (33 stns),Blend (Ridge+XGBoost),674,1.656,2.149,0.625,2.36,3.92
+Unseen Malegaon Khurd (Trained on 32 External Dug Wells),Ridge Regression,43,1.719,2.018,-0.017,,
+Unseen Malegaon Khurd (Trained on 32 External Dug Wells),XGBoost,43,1.051,1.171,0.657,,
+Unseen Malegaon Khurd (Trained on 32 External Dug Wells),LightGBM,43,0.856,0.988,0.756,,
+Unseen Malegaon Khurd (Trained on 32 External Dug Wells),Blend (Ridge+XGBoost),43,1.375,1.535,0.412,,
+Spatial CV: Screened Shallow 2014-26 (65 stns),Ridge Regression,930,2.134,2.622,0.408,3.42,4.82
+Spatial CV: Screened Shallow 2014-26 (65 stns),XGBoost,930,2.161,2.711,0.367,3.32,5.69
+Spatial CV: Screened Shallow 2014-26 (65 stns),Blend (Ridge+XGBoost),930,2.054,2.518,0.454,3.22,4.87
+Spatial CV: All 94 Mixed Stations (Regime Check),Ridge Regression,1148,2.56,3.272,0.245,4.1,6.28
+Spatial CV: All 94 Mixed Stations (Regime Check),XGBoost,1148,2.908,3.776,-0.005,4.83,7.81
+Spatial CV: All 94 Mixed Stations (Regime Check),Blend (Ridge+XGBoost),1148,2.68,3.415,0.178,4.39,6.59
+Temporal Dug Wells (2014-21 -> 2022-24),Ridge Regression,168,0.864,1.049,0.901,,
+Temporal Dug Wells (2014-21 -> 2022-24),XGBoost,168,0.67,0.795,0.943,,
+Temporal Dug Wells (2014-21 -> 2022-24),LightGBM,168,0.703,0.871,0.932,,
+Temporal Dug Wells (2014-21 -> 2022-24),Blend (Ridge+XGBoost),168,0.714,0.862,0.933,,

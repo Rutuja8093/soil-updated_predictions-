@@ -1,0 +1,12 @@
+Sensitivity Rank,Parameter Key,Parameter Name,"Variation of Function (Vj, ha)",Relative Impact (% of Total Area),Max Swing (ha),Sensitivity Tier,Primary Agronomic Bottleneck in Malegaon Khurd
+1,texture,Textural Class,1135.37,100.0,1135.37,Tier 1: Dominant Driver (High Instability),Vertic heavy clay texture restricts drainage & aeration
+2,humidity,Humidity,147.26,12.97,147.26,Tier 2: Moderate Sensitivity,Atmospheric VPD modifier with minor direct soil impact
+3,oc,OC,134.0,11.8,134.0,Tier 2: Moderate Sensitivity,Low active organic carbon pool due to high tropical oxidation
+4,ph,pH,129.64,11.42,129.64,Tier 2: Moderate Sensitivity,Sodic hyper-alkalinity (pH > 8.2) limits root permeability
+5,potassium,Available K,70.57,6.22,70.57,Tier 3: Secondary Influencing,Abundant basaltic mineral reserves (non-limiting)
+6,caco3,CaCO3,26.73,2.35,26.73,Tier 4: Robust Baseline Factor,Calcareous nodular hardpans immobilizing micro-nutrients
+7,nitrogen,Available N,17.3,1.52,17.3,Tier 4: Robust Baseline Factor,Low organic nitrogen reserves requiring synthetic topdressing
+8,phosphorus,Available P,16.93,1.49,16.93,Tier 4: Robust Baseline Factor,Chemical fixation in alkaline calcareous rhizosphere
+9,rainfall,Rainfall,0.0,0.0,0.0,Tier 4: Robust Baseline Factor,Semi-arid erratic precipitation requiring full irrigation support
+10,temperature,Temp,0.0,0.0,0.0,Tier 4: Robust Baseline Factor,Summer thermal stress affecting cane tillering & sucrose
+11,ec,EC,0.0,0.0,0.0,Tier 4: Robust Baseline Factor,Subsurface salinity accumulation in low-lying drainage depressions

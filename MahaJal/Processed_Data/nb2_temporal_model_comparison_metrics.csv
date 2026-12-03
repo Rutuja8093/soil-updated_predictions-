@@ -1,0 +1,5 @@
+Validation,Model,Train_MAE_m,Train_R2,Test_MAE_m,Test_RMSE_m,Test_R2
+Temporal (Train 2015-21 / Test 2022-24),Ridge Regression,0.495,0.966,0.623,0.792,0.949
+Temporal (Train 2015-21 / Test 2022-24),XGBoost,0.35,0.984,0.836,1.019,0.916
+Temporal (Train 2015-21 / Test 2022-24),LightGBM,0.334,0.986,0.839,1.015,0.917
+Temporal (Train 2015-21 / Test 2022-24),Random Forest,0.488,0.969,0.875,1.111,0.901

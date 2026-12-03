@@ -1,0 +1,9 @@
+Feature,Tree_Splits,Gain,Gain_Pct
+latitude,722,58644.5,32.4
+longitude,971,52753.5,29.1
+surface_elev_m,725,26241.5,14.5
+Rainfall_mm,401,16816.6,9.3
+cos_month,322,14296.2,7.9
+sin_month,258,7879.5,4.4
+is_telemetry,71,4365.3,2.4
+is_gsda25,0,0.0,0.0

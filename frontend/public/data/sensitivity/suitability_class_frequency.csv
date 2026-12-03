@@ -1,0 +1,8 @@
+crop_code,crop_name,s1_mean_area_ha,s1_std_area_ha,s1_mean_pct,s2_mean_area_ha,s2_std_area_ha,s2_mean_pct,s3_mean_area_ha,s3_std_area_ha,s3_mean_pct,n_mean_area_ha,n_std_area_ha,n_mean_pct,mean_baseline_retention_pct,pct_gats_above_90pct_stable,pct_gats_high_sensitivity
+sugarcane,Sugarcane,0.0,0.0,0.0,660.55,171.39,58.18,474.82,171.39,41.82,0.0,0.0,0.0,82.02,54.38,31.8
+pomegranate,Pomegranate,0.0,0.0,0.0,728.24,188.38,64.14,407.13,188.38,35.86,0.0,0.0,0.0,70.34,23.96,43.32
+soybean,Soybean,0.0,0.0,0.0,797.57,204.68,70.25,337.8,204.68,29.75,0.0,0.0,0.0,59.43,21.2,47.47
+maize,Maize,0.0,0.0,0.0,731.27,217.8,64.41,404.1,217.8,35.59,0.0,0.0,0.0,64.58,23.04,47.47
+tomato,Tomato,0.0,0.0,0.0,588.58,201.95,51.84,546.79,201.95,48.16,0.0,0.0,0.0,72.75,30.88,20.74
+onion,Onion,0.0,0.0,0.0,98.67,145.98,8.69,1036.7,145.98,91.31,0.0,0.0,0.0,96.34,85.71,1.38
+banana,Banana,0.0,0.0,0.0,46.26,89.96,4.08,1088.5,89.69,95.87,0.61,2.86,0.05,98.32,95.39,0.0

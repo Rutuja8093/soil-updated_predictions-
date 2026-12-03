@@ -1,0 +1,32 @@
+{
+  "project": "Digital Soil & Natural Resource Mapping / Analytics \u2013 Malegaon Khurd, Baramati, Pune",
+  "timestamp": "2026-11-24T16:34:18.102604",
+  "total_cadastral_gats": 217,
+  "supported_crops_evaluated": [
+    "sugarcane",
+    "pomegranate",
+    "soybean",
+    "maize",
+    "tomato",
+    "onion",
+    "banana"
+  ],
+  "monte_carlo_simulations": 1000,
+  "uncertainty_distribution": "Dirichlet Distribution (Centered on AHP Baseline, CV=0.20)",
+  "random_seed": 42,
+  "fao_suitability_thresholds": {
+    "S1": 80.0,
+    "S2": 60.0,
+    "S3": 40.0,
+    "N": 0.0
+  },
+  "environmental_scenarios": [
+    "Normal Rainfall Baseline (654mm, Assured Irrigation)",
+    "Deficit Rainfall Scenario (-25% = 490mm)",
+    "Excess Rainfall Scenario (+30% = 850mm)",
+    "Water-Stress Scenario (Rainfed Only, No Irrigation)",
+    "Universal Precision Drip Scenario (Enhanced Efficiency)"
+  ],
+  "spatial_crs": "EPSG:4326 (WGS 84)",
+  "spatial_resolution": "10m DSM / 217 Cadastral Parcels"
+}

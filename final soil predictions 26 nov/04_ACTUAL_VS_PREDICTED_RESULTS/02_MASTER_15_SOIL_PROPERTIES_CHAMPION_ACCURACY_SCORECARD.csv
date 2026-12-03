@@ -1,0 +1,16 @@
+Soil Property,Champion Architecture,Final Holdout R2,RMSE,Real Error (MAE),RPD,"Scientific Performance Tier (Chang et al., 2001)"
+Sand (%),XGBoost + RK,0.895,6.67 %,± 5.15 %,1.48,Category A: Quantitative Excellence
+Silt (%),Random Forest + RK,0.969,0.84 %,± 0.63 %,5.72,Category A: Quantitative Excellence
+Free Lime CaCO3 (%),XGBoost + RK,0.958,2.04 %,± 1.76 %,4.85,Category A: Quantitative Excellence
+Clay (%),ExtraTrees + RK,0.895,4.48 %,± 3.51 %,1.48,Category A: Quantitative Excellence
+Available Zinc (mg/kg),Extra Trees + RK,0.749,0.28,± 0.22 mg/kg,2.0,Category A: Quantitative Excellence
+Available Potassium (kg/ha),CatBoost + RK,0.744,191.4,± 159.8 kg/ha,1.98,Category A: Quantitative Excellence
+Organic Carbon (%),Random Forest + RK,0.715,0.18 %,± 0.13 %,1.87,Category A: Quantitative Excellence
+Available Copper (mg/kg),Random Forest + RK,0.654,0.64,± 0.46 mg/kg,1.7,Category B: Agronomically Actionable
+Available Iron (mg/kg),Extra Trees + RK,0.673,2.28,± 1.28 mg/kg,1.75,Category B: Agronomically Actionable
+Available Manganese (mg/kg),Ridge + RK,0.624,2.88,± 1.72 mg/kg,1.63,Category B: Agronomically Actionable
+Available Nitrogen (kg/ha),Stochastic GBM + RK,0.237,43.3,± 33.0 kg/ha,1.14,Category B: Agronomically Actionable
+Available Phosphorus (kg/ha),Extra Trees + RK,0.435,10.9,± 7.9 kg/ha,1.33,Category B: Agronomically Actionable
+Salinity EC (dS/m),Random Forest + RK,0.38,0.31,± 0.24 dS/m,1.27,Category B: Agronomically Actionable
+Soil pH,XGBoost + RK,0.314,0.23,± 0.165 pH,1.21,Category B: Agronomically Actionable
+Moist Bulk Density (g/cm³),CatBoost + RK,0.334,0.12,± 0.091 g/cm³,1.23,Category B: Agronomically Actionable

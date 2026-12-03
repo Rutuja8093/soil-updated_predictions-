@@ -1,0 +1,121 @@
+point_id,sample_id,gat_name,latitude,longitude,pixel_row,pixel_col,lulc_code,lulc_class,lulc_class_mr,broad_category,color_hex,ndvi,bsi,ph,ec,oc,caco3,nitrogen_kg_ha,phosphorus_kg_ha,potassium_kg_ha,texture
+1,MAL 1,Gat 126,18.1348467,74.5266933,372,361,6,Built Area / Farmsteads,वस्ती / खळे / शेतबंधारे,Built / Farm Infrastructure,#3B82F6,0.321,0.071,8.1,0.41,0.45,6.9,244.6,5.5,300.7,Clay
+2,MAL 2,Gat 136,18.1356317,74.51951,364,281,6,Built Area / Farmsteads,वस्ती / खळे / शेतबंधारे,Built / Farm Infrastructure,#3B82F6,0.322,0.07,8.24,0.4,0.33,2.8,250.9,57.9,458.1,Clay
+3,MAL 3,Gat 126,18.13686,74.52688,350,363,6,Built Area / Farmsteads,वस्ती / खळे / शेतबंधारे,Built / Farm Infrastructure,#3B82F6,0.335,0.06,8.1,0.71,0.3,7.1,263.4,58.3,438.5,Clay
+4,MAL 4,Gat 136,18.13561,74.520615,364,293,6,Built Area / Farmsteads,वस्ती / खळे / शेतबंधारे,Built / Farm Infrastructure,#3B82F6,0.322,0.07,8.47,0.36,0.47,7.1,213.2,57.4,199.4,Clay
+5,MAL 5,Gat Null,18.1375583,74.5133522,342,212,6,Built Area / Farmsteads,वस्ती / खळे / शेतबंधारे,Built / Farm Infrastructure,#3B82F6,0.334,0.06,8.21,0.4,0.54,4.0,263.4,45.6,705.6,Clay
+6,MAL 6,Gat 169,18.1366617,74.5180667,352,265,4,Crops (Active Agriculture),पिके / बागायती शेतजमीन,Agricultural Land,#D946EF,0.328,0.065,8.41,0.4,0.57,5.0,238.3,26.1,372.4,Clay
+7,MAL 7,Gat 189,18.1375731,74.5135759,342,215,6,Built Area / Farmsteads,वस्ती / खळे / शेतबंधारे,Built / Farm Infrastructure,#3B82F6,0.334,0.06,8.49,0.31,0.63,3.8,200.7,9.6,335.4,Clay
+8,MAL 8,Gat 144,18.1401485,74.5211683,313,299,4,Crops (Active Agriculture),पिके / बागायती शेतजमीन,Agricultural Land,#D946EF,0.36,0.04,8.4,0.33,0.3,8.8,213.2,10.6,318.1,Clay
+9,MAL 9,Gat 142,18.1387327,74.5222396,329,311,1,Trees / Agro-Forestry,झाडे / फळबाग / बांधावरील वृक्ष,Vegetation,#15803D,0.347,0.05,8.31,0.35,0.27,8.0,207.0,39.3,466.5,Clay
+10,MAL 10,Gat 128,18.1390117,74.5289933,326,386,6,Built Area / Farmsteads,वस्ती / खळे / शेतबंधारे,Built / Farm Infrastructure,#3B82F6,0.355,0.045,8.5,0.4,0.36,7.6,269.7,15.8,502.9,Clay
+11,MAL 11,Gat 156,18.1428133,74.5160517,284,242,1,Trees / Agro-Forestry,झाडे / फळबाग / बांधावरील वृक्ष,Vegetation,#15803D,0.356,0.041,8.37,0.24,0.69,7.1,263.4,26.5,431.2,Clay
+12,MAL 12,Gat 217,18.1431433,74.510475,280,180,4,Crops (Active Agriculture),पिके / बागायती शेतजमीन,Agricultural Land,#D946EF,0.354,0.043,8.27,0.37,0.54,2.4,244.6,20.2,364.0,Clay
+13,MAL 13,Gat 6,18.1418317,74.5103983,295,179,4,Crops (Active Agriculture),पिके / बागायती शेतजमीन,Agricultural Land,#D946EF,0.355,0.042,8.43,0.3,0.39,3.8,219.5,6.7,408.8,Clay
+14,MAL 16,Gat 102,18.1444383,74.5161067,266,243,4,Crops (Active Agriculture),पिके / बागायती शेतजमीन,Agricultural Land,#D946EF,0.354,0.041,8.4,0.61,0.33,5.3,210.3,20.5,361.8,Clay
+15,MAL 17,Gat 217,18.1422783,74.5118917,290,196,6,Built Area / Farmsteads,वस्ती / खळे / शेतबंधारे,Built / Farm Infrastructure,#3B82F6,0.355,0.042,8.31,0.4,0.6,5.9,238.3,13.8,588.6,Clay
+16,MAL 20,Gat 2,18.145895,74.5070467,249,142,1,Trees / Agro-Forestry,झाडे / फळबाग / बांधावरील वृक्ष,Vegetation,#15803D,0.353,0.041,9.1,0.4,0.42,4.5,163.1,54.9,273.8,Clay
+17,MAL 21,Gat 2,18.1456517,74.5084733,252,158,4,Crops (Active Agriculture),पिके / बागायती शेतजमीन,Agricultural Land,#D946EF,0.353,0.042,8.4,0.63,0.9,7.1,213.2,16.2,371.3,Clay
+18,MAL 22,Gat 2,18.1491617,74.510215,213,177,4,Crops (Active Agriculture),पिके / बागायती शेतजमीन,Agricultural Land,#D946EF,0.362,0.034,8.39,0.35,0.3,9.5,219.5,3.9,486.1,Clay
+19,MAL 23,Gat 100,18.1475833,74.52327,231,323,4,Crops (Active Agriculture),पिके / बागायती शेतजमीन,Agricultural Land,#D946EF,0.362,0.035,8.65,0.72,0.75,7.6,301.1,33.7,428.4,Clay
+20,MAL 24,Gat 105,18.14554,74.5200033,253,286,4,Crops (Active Agriculture),पिके / बागायती शेतजमीन,Agricultural Land,#D946EF,0.357,0.039,8.45,0.62,0.27,7.6,150.5,23.9,333.8,Clay
+21,MAL 25,Gat 152,18.1409791,74.5196925,304,283,4,Crops (Active Agriculture),पिके / बागायती शेतजमीन,Agricultural Land,#D946EF,0.36,0.039,8.32,0.28,0.72,10.4,257.1,53.1,406.0,Clay
+22,MAL 26,Gat 60,18.1478667,74.5109267,227,185,6,Built Area / Farmsteads,वस्ती / खळे / शेतबंधारे,Built / Farm Infrastructure,#3B82F6,0.358,0.037,8.12,0.49,0.81,9.4,263.4,58.1,424.5,Clay
+23,MAL 27,Gat 24,18.1524833,74.5084683,176,158,4,Crops (Active Agriculture),पिके / बागायती शेतजमीन,Agricultural Land,#D946EF,0.378,0.022,8.36,0.34,0.39,6.1,200.7,29.1,551.6,Clay
+24,MAL 28,Gat 68,18.1479567,74.5153467,226,235,6,Built Area / Farmsteads,वस्ती / खळे / शेतबंधारे,Built / Farm Infrastructure,#3B82F6,0.36,0.036,8.14,0.86,0.33,9.8,156.8,29.7,404.3,Clay
+25,MAL 29,Gat 82,18.1505767,74.5219283,197,308,4,Crops (Active Agriculture),पिके / बागायती शेतजमीन,Agricultural Land,#D946EF,0.373,0.026,8.04,1.35,0.36,8.0,294.8,39.2,576.8,Clay
+26,MAL 30,Gat 82,18.1501933,74.5213567,201,301,4,Crops (Active Agriculture),पिके / बागायती शेतजमीन,Agricultural Land,#D946EF,0.371,0.028,8.02,1.4,0.39,4.6,207.0,22.2,581.3,Clay
+27,MAL 31,Gat 19,18.1503867,74.502515,199,92,4,Crops (Active Agriculture),पिके / बागायती शेतजमीन,Agricultural Land,#D946EF,0.367,0.03,8.11,0.65,0.69,3.1,194.4,22.4,506.2,Clay
+28,MAL 32,Gat 24,18.1521224,74.5064886,180,136,4,Crops (Active Agriculture),पिके / बागायती शेतजमीन,Agricultural Land,#D946EF,0.376,0.024,8.14,0.52,0.72,3.1,194.4,29.3,452.5,Clay
+29,MAL 33,Gat 68,18.1516533,74.5160133,185,242,4,Crops (Active Agriculture),पिके / बागायती शेतजमीन,Agricultural Land,#D946EF,0.376,0.024,8.06,0.47,0.54,8.5,232.1,61.5,476.6,Clay
+30,MAL 34,Gat 23,18.1517058,74.5049882,185,119,4,Crops (Active Agriculture),पिके / बागायती शेतजमीन,Agricultural Land,#D946EF,0.374,0.026,8.1,0.94,0.66,5.5,250.9,13.7,432.3,Clay
+31,MAL 35,Gat 71,18.149665,74.51624,207,244,4,Crops (Active Agriculture),पिके / बागायती शेतजमीन,Agricultural Land,#D946EF,0.366,0.031,7.94,0.99,0.39,10.5,225.8,27.2,286.7,Clay
+32,MAL 36,Gat 73,18.1558617,74.5171967,138,255,4,Crops (Active Agriculture),पिके / बागायती शेतजमीन,Agricultural Land,#D946EF,0.39,0.014,7.98,1.04,0.84,10.4,238.3,41.7,385.8,Clay
+33,MAL 37,Gat 52,18.1536966,74.5090132,162,164,4,Crops (Active Agriculture),पिके / बागायती शेतजमीन,Agricultural Land,#D946EF,0.385,0.018,8.59,1.3,0.51,6.1,276.0,40.8,390.9,Clay
+34,MAL 38,Gat 84,18.1546517,74.5227917,152,317,4,Crops (Active Agriculture),पिके / बागायती शेतजमीन,Agricultural Land,#D946EF,0.394,0.011,8.1,0.57,0.54,2.6,276.0,29.5,772.8,Clay
+35,MAL 39,Gat 54,18.1537067,74.5103067,162,178,4,Crops (Active Agriculture),पिके / बागायती शेतजमीन,Agricultural Land,#D946EF,0.385,0.018,8.28,0.38,0.66,5.6,213.2,29.0,706.7,Clay
+36,MAL 40,Gat 73,18.1571267,74.5168933,124,252,4,Crops (Active Agriculture),पिके / बागायती शेतजमीन,Agricultural Land,#D946EF,0.381,0.021,8.17,0.41,0.3,3.8,238.3,51.5,397.0,Clay
+37,MAL 41_A,Gat 79,18.1502933,74.5206952,200,294,4,Crops (Active Agriculture),पिके / बागायती शेतजमीन,Agricultural Land,#D946EF,0.371,0.028,8.87,0.41,0.57,8.0,156.8,9.6,261.0,Clay
+38,MAL 41_B,Gat 79,18.1502933,74.5206952,200,294,4,Crops (Active Agriculture),पिके / बागायती शेतजमीन,Agricultural Land,#D946EF,0.371,0.028,9.1,0.45,0.52,6.6,207.0,22.2,285.6,Clay
+39,MAL 42,Gat 69,18.1428384,74.5123221,283,201,6,Built Area / Farmsteads,वस्ती / खळे / शेतबंधारे,Built / Farm Infrastructure,#3B82F6,0.354,0.042,8.36,0.28,0.5,5.4,185.4,22.9,654.6,Clay
+40,MAL 43,Gat 24,18.1550417,74.5070933,148,143,4,Crops (Active Agriculture),पिके / बागायती शेतजमीन,Agricultural Land,#D946EF,0.391,0.013,8.34,0.28,0.57,6.0,175.6,21.9,534.8,Clay
+41,MAL 44,Gat 67/B,18.1562962,74.516576,134,248,4,Crops (Active Agriculture),पिके / बागायती शेतजमीन,Agricultural Land,#D946EF,0.387,0.017,8.1,0.4,0.53,3.5,207.0,34.5,444.6,Clay
+42,MAL 45,Gat 67/B,18.1569201,74.5161934,127,244,4,Crops (Active Agriculture),पिके / बागायती शेतजमीन,Agricultural Land,#D946EF,0.382,0.02,8.0,0.54,0.66,3.0,257.1,44.9,368.5,Clay
+43,MAL 47,Gat 73,18.1565,74.5168133,131,251,1,Trees / Agro-Forestry,झाडे / फळबाग / बांधावरील वृक्ष,Vegetation,#15803D,0.385,0.018,8.17,0.93,0.87,5.8,250.9,54.9,381.4,Clay
+44,MAL 48,Gat 29,18.157855,74.5038883,116,107,4,Crops (Active Agriculture),पिके / बागायती शेतजमीन,Agricultural Land,#D946EF,0.373,0.027,7.9,1.2,0.84,8.6,207.0,13.2,537.6,Clay
+45,MAL 49,Gat 67/B,18.1558717,74.5165717,138,248,4,Crops (Active Agriculture),पिके / बागायती शेतजमीन,Agricultural Land,#D946EF,0.39,0.015,8.02,0.51,0.75,3.6,200.7,23.9,561.7,Clay
+46,MAL 50,Gat 82,18.1550667,74.521935,147,308,6,Built Area / Farmsteads,वस्ती / खळे / शेतबंधारे,Built / Farm Infrastructure,#3B82F6,0.396,0.01,8.75,0.3,0.18,5.6,156.8,9.2,215.6,Clay
+47,MAL 52,Gat 67/B,18.1551219,74.5165748,147,248,4,Crops (Active Agriculture),पिके / बागायती शेतजमीन,Agricultural Land,#D946EF,0.394,0.012,8.14,0.48,0.63,6.4,200.7,50.5,625.5,Clay
+48,MAL 54,Gat 67/B,18.1541833,74.5165833,157,248,4,Crops (Active Agriculture),पिके / बागायती शेतजमीन,Agricultural Land,#D946EF,0.389,0.015,8.28,0.59,0.78,7.5,200.7,33.9,207.2,Clay
+49,MAL 57,Gat 73,18.1695217,74.5206783,-14,294,-1,Marginal / Boundary,सीमावर्ती भाग,Boundary,#94A3B8,0.338,0.059,8.18,0.78,0.66,2.6,288.5,21.0,402.6,Clay
+50,MAL 58,Gat 68,18.1536174,74.516463,163,247,4,Crops (Active Agriculture),पिके / बागायती शेतजमीन,Agricultural Land,#D946EF,0.386,0.017,8.3,0.58,0.6,4.8,238.3,38.0,318.6,Clay
+51,MAL 59,Gat 30,18.1611683,74.5070167,79,142,6,Built Area / Farmsteads,वस्ती / खळे / शेतबंधारे,Built / Farm Infrastructure,#3B82F6,0.351,0.044,8.19,0.74,0.45,4.1,225.8,58.0,700.0,Clay
+52,MAL 60,Gat 57,18.167086,74.5137948,13,217,0,Water Bodies / Canal,पाणी / कालवा,Water,#2563EB,0.334,0.06,8.22,0.36,0.69,4.0,188.2,26.8,651.3,Clay
+53,MAL 61,Gat 50,18.1627992,74.5086915,61,160,4,Crops (Active Agriculture),पिके / बागायती शेतजमीन,Agricultural Land,#D946EF,0.343,0.051,7.85,1.2,0.42,4.0,175.6,21.3,498.4,Clay
+54,MAL 62,Gat 43,18.1665633,74.49477,19,5,0,Water Bodies / Canal,पाणी / कालवा,Water,#2563EB,0.333,0.06,8.37,0.32,0.21,6.0,175.6,10.3,311.9,Clay
+55,MAL 63,Gat 50,18.1663212,74.5089556,22,163,4,Crops (Active Agriculture),पिके / बागायती शेतजमीन,Agricultural Land,#D946EF,0.333,0.06,8.07,0.73,0.72,4.3,168.2,33.9,556.6,Clay
+56,MAL 64,Gat 47,18.1674833,74.500285,9,67,6,Built Area / Farmsteads,वस्ती / खळे / शेतबंधारे,Built / Farm Infrastructure,#3B82F6,0.332,0.061,7.95,1.18,0.45,9.1,194.4,36.4,199.4,Clay
+57,MAL 65,Gat 50,18.166225,74.5069183,23,141,4,Crops (Active Agriculture),पिके / बागायती शेतजमीन,Agricultural Land,#D946EF,0.333,0.06,7.9,0.76,0.75,10.0,213.2,35.4,322.6,Clay
+58,MAL 66,Gat 43,18.1686851,74.4972354,-4,33,-1,Marginal / Boundary,सीमावर्ती भाग,Boundary,#94A3B8,0.333,0.062,8.05,1.13,0.51,4.3,207.0,22.4,645.1,Clay
+59,MAL 67,Gat 43,18.166645,74.5000067,18,64,4,Crops (Active Agriculture),पिके / बागायती शेतजमीन,Agricultural Land,#D946EF,0.333,0.061,8.28,0.27,0.63,10.0,175.6,14.8,318.1,Clay
+60,MAL 68,Gat 125,18.1343749,74.5305046,378,403,4,Crops (Active Agriculture),पिके / बागायती शेतजमीन,Agricultural Land,#D946EF,0.321,0.071,7.85,0.75,0.9,7.5,238.3,51.6,475.4,Clay
+61,MAL 69,Gat 120,18.141175,74.52991,302,397,6,Built Area / Farmsteads,वस्ती / खळे / शेतबंधारे,Built / Farm Infrastructure,#3B82F6,0.366,0.035,8.9,0.34,0.48,3.6,213.2,33.7,656.9,Clay
+62,MAL 70,Gat 119,18.141715,74.5323383,296,424,6,Built Area / Farmsteads,वस्ती / खळे / शेतबंधारे,Built / Farm Infrastructure,#3B82F6,0.367,0.034,8.1,1.6,0.93,4.3,200.7,44.1,803.0,Clay
+63,MAL 71,Gat 105,18.1453217,74.5198317,256,284,4,Crops (Active Agriculture),पिके / बागायती शेतजमीन,Agricultural Land,#D946EF,0.357,0.039,8.54,0.4,0.45,7.0,219.5,38.8,732.5,Clay
+64,MAL 74,Gat 98,18.14898,74.53261,215,427,4,Crops (Active Agriculture),पिके / बागायती शेतजमीन,Agricultural Land,#D946EF,0.373,0.026,8.1,0.99,0.78,3.5,274.8,47.4,617.7,Clay
+65,MAL 75,Gat 94,18.1537433,74.5256217,162,349,4,Crops (Active Agriculture),पिके / बागायती शेतजमीन,Agricultural Land,#D946EF,0.391,0.013,8.04,0.78,0.81,1.8,225.8,39.7,699.4,Clay
+66,KVK1_1,Gat 110,18.14525,74.531083,257,410,4,Crops (Active Agriculture),पिके / बागायती शेतजमीन,Agricultural Land,#D946EF,0.363,0.035,8.17,1.26,0.79,25.57,214.0,13.3,214.0,Clay
+67,KVK1_2,Gat 112,18.144367,74.531167,266,411,6,Built Area / Farmsteads,वस्ती / खळे / शेतबंधारे,Built / Farm Infrastructure,#3B82F6,0.363,0.035,8.08,1.4,1.0,22.53,241.0,10.4,259.0,Clay
+68,KVK1_3,Gat 112,18.144317,74.531133,267,410,6,Built Area / Farmsteads,वस्ती / खळे / शेतबंधारे,Built / Farm Infrastructure,#3B82F6,0.363,0.035,8.14,1.14,0.8,23.75,192.0,13.3,341.0,Clay
+69,KVK1_4,Gat 112,18.14425,74.531067,268,410,6,Built Area / Farmsteads,वस्ती / खळे / शेतबंधारे,Built / Farm Infrastructure,#3B82F6,0.363,0.035,8.22,1.08,1.12,24.36,269.0,19.5,326.0,Clay
+70,KVK1_5,Gat 112,18.144333,74.530967,267,408,6,Built Area / Farmsteads,वस्ती / खळे / शेतबंधारे,Built / Farm Infrastructure,#3B82F6,0.363,0.035,8.11,1.77,1.15,23.75,277.0,15.8,292.0,Clay
+71,KVK1_6,Gat 112,18.1443,74.530917,267,408,6,Built Area / Farmsteads,वस्ती / खळे / शेतबंधारे,Built / Farm Infrastructure,#3B82F6,0.363,0.035,8.56,0.27,0.59,25.48,142.0,17.5,741.0,Clay
+72,KVK1_7,Gat 112,18.144283,74.531033,267,409,6,Built Area / Farmsteads,वस्ती / खळे / शेतबंधारे,Built / Farm Infrastructure,#3B82F6,0.363,0.035,8.22,0.96,1.15,25.57,277.0,16.8,324.0,Clay
+73,KVK1_Gunwant Kashinath kate,Gat 152,18.142645,74.518684,285,272,4,Crops (Active Agriculture),पिके / बागायती शेतजमीन,Agricultural Land,#D946EF,0.357,0.041,8.08,0.24,0.6,13.5,113.0,11.4,110.0,
+74,KVK1_Murlidhar Bhiwa Sontake,Gat 78,18.150657,74.51992,196,285,4,Crops (Active Agriculture),पिके / बागायती शेतजमीन,Agricultural Land,#D946EF,0.372,0.027,8.42,0.17,0.6,7.7,138.0,25.3,114.0,
+75,KVK1_Vikram Sunil pawar,Gat 106,18.14643,74.525075,243,343,4,Crops (Active Agriculture),पिके / बागायती शेतजमीन,Agricultural Land,#D946EF,0.361,0.036,7.85,1.13,1.23,18.48,296.0,26.7,1680.0,
+76,KVK1_Chandrakant Eknath kale,Gat 82,18.150935,74.521309,193,301,4,Crops (Active Agriculture),पिके / बागायती शेतजमीन,Agricultural Land,#D946EF,0.374,0.025,,,,,,,,
+77,KVK1_Rohan Dipak Taware,Gat 109,18.145651,74.528235,252,378,1,Trees / Agro-Forestry,झाडे / फळबाग / बांधावरील वृक्ष,Vegetation,#15803D,0.362,0.035,8.31,0.62,0.69,5.04,125.0,15.8,15.8,
+78,KVK1_Gajanan Shankarrao Kate,Gat 82,18.152472,74.529734,176,395,4,Crops (Active Agriculture),पिके / बागायती शेतजमीन,Agricultural Land,#D946EF,0.388,0.016,8.49,0.27,0.93,14.31,62.7,32.2,403.0,
+79,KVK1_Ramchandra Kashinath Kate,Gat 31,18.163707,74.504397,51,113,4,Crops (Active Agriculture),पिके / बागायती शेतजमीन,Agricultural Land,#D946EF,0.339,0.054,8.43,0.18,1.17,7.95,87.8,23.5,176.0,
+80,KVK1_Shobha Vijaysinh Kate,Gat 17,18.147867,74.502263,227,89,4,Crops (Active Agriculture),पिके / बागायती शेतजमीन,Agricultural Land,#D946EF,0.357,0.038,8.5,0.13,0.16,12.72,100.0,5.5,378.0,
+81,KVK5_col_1,Gat 112,18.14398,74.531272,271,412,6,Built Area / Farmsteads,वस्ती / खळे / शेतबंधारे,Built / Farm Infrastructure,#3B82F6,0.364,0.035,7.86,0.61,0.94,31.68,125.0,15.8,781.0,
+82,KVK5_col_2,Gat 112,18.143882,74.531273,272,412,6,Built Area / Farmsteads,वस्ती / खळे / शेतबंधारे,Built / Farm Infrastructure,#3B82F6,0.363,0.035,8.12,0.36,1.74,26.68,137.0,15.1,985.0,
+83,KVK5_col_3,Gat 112,18.143577,74.531211,275,411,6,Built Area / Farmsteads,वस्ती / खळे / शेतबंधारे,Built / Farm Infrastructure,#3B82F6,0.364,0.035,7.89,0.54,1.68,28.56,150.0,14.6,1680.0,
+84,KVK5_col_4,Gat 112,18.14358,74.531296,275,412,6,Built Area / Farmsteads,वस्ती / खळे / शेतबंधारे,Built / Farm Infrastructure,#3B82F6,0.364,0.035,8.0,0.36,1.26,34.17,125.0,10.5,1006.0,
+85,KVK5_col_5,Gat 112,18.14358,74.531029,275,409,6,Built Area / Farmsteads,वस्ती / खळे / शेतबंधारे,Built / Farm Infrastructure,#3B82F6,0.363,0.035,7.85,1.05,1.07,25.92,125.0,11.6,374.0,
+86,KVK5_col_6,Gat 112,18.143574,74.531106,275,410,4,Crops (Active Agriculture),पिके / बागायती शेतजमीन,Agricultural Land,#D946EF,0.363,0.035,8.06,0.28,0.57,29.07,137.0,13.3,1355.0,
+87,KVK5_col_7,Gat 112,18.143571,74.530874,275,407,6,Built Area / Farmsteads,वस्ती / खळे / शेतबंधारे,Built / Farm Infrastructure,#3B82F6,0.363,0.035,7.81,0.73,1.38,23.46,137.0,15.1,1004.0,
+88,KVK5_col_8,Gat 112,18.143573,74.530946,275,408,6,Built Area / Farmsteads,वस्ती / खळे / शेतबंधारे,Built / Farm Infrastructure,#3B82F6,0.363,0.035,8.08,0.32,1.65,23.97,125.0,13.6,1310.0,
+89,KVK5_col_9,Gat 112,18.143573,74.530715,275,406,6,Built Area / Farmsteads,वस्ती / खळे / शेतबंधारे,Built / Farm Infrastructure,#3B82F6,0.363,0.035,7.88,0.66,1.2,22.95,148.0,17.8,1035.0,
+90,KVK5_col_10,Gat 112,18.143562,74.530787,275,406,6,Built Area / Farmsteads,वस्ती / खळे / शेतबंधारे,Built / Farm Infrastructure,#3B82F6,0.363,0.035,8.07,0.36,1.41,26.52,188.0,21.1,1044.0,
+91,KVK5_col_11,Gat 112,18.14386,74.530697,272,405,6,Built Area / Farmsteads,वस्ती / खळे / शेतबंधारे,Built / Farm Infrastructure,#3B82F6,0.363,0.035,8.28,0.44,0.63,27.56,100.0,13.2,925.0,
+92,KVK5_col_12,Gat 112,18.143972,74.530694,271,405,6,Built Area / Farmsteads,वस्ती / खळे / शेतबंधारे,Built / Farm Infrastructure,#3B82F6,0.363,0.035,8.32,0.3,0.78,27.03,113.0,9.1,457.0,
+93,KVK5_col_13,Gat 112,18.143711,74.531019,274,409,6,Built Area / Farmsteads,वस्ती / खळे / शेतबंधारे,Built / Farm Infrastructure,#3B82F6,0.363,0.035,7.92,0.91,0.62,25.74,163.0,20.2,980.0,
+94,KVK5_col_14,Gat 110,18.144585,74.531149,264,410,6,Built Area / Farmsteads,वस्ती / खळे / शेतबंधारे,Built / Farm Infrastructure,#3B82F6,0.363,0.035,7.73,0.61,1.35,29.67,150.0,41.2,1297.0,
+95,KVK5_col_15,Gat 112,18.143709,74.531097,274,410,6,Built Area / Farmsteads,वस्ती / खळे / शेतबंधारे,Built / Farm Infrastructure,#3B82F6,0.363,0.035,8.0,0.6,0.91,25.08,150.0,19.9,1116.0,
+96,KVK5_col_16,Gat 110,18.144581,74.531241,264,411,4,Crops (Active Agriculture),पिके / बागायती शेतजमीन,Agricultural Land,#D946EF,0.363,0.035,7.87,0.95,1.05,33.44,125.0,27.9,1003.0,
+97,KVK5_col_17,Gat 112,18.143693,74.53086,274,407,6,Built Area / Farmsteads,वस्ती / खळे / शेतबंधारे,Built / Farm Infrastructure,#3B82F6,0.363,0.035,7.76,1.35,0.93,23.1,188.0,16.2,1409.0,
+98,KVK5_col_18,Gat 110,18.144562,74.530798,264,407,6,Built Area / Farmsteads,वस्ती / खळे / शेतबंधारे,Built / Farm Infrastructure,#3B82F6,0.363,0.035,7.75,1.43,1.29,27.26,163.0,37.5,1198.0,
+99,KVK5_col_19,Gat 112,18.143704,74.53094,274,408,6,Built Area / Farmsteads,वस्ती / खळे / शेतबंधारे,Built / Farm Infrastructure,#3B82F6,0.363,0.035,8.04,0.5,0.21,23.1,150.0,24.2,1286.0,
+100,KVK5_col_20,Gat 110,18.14456,74.530691,264,405,6,Built Area / Farmsteads,वस्ती / खळे / शेतबंधारे,Built / Farm Infrastructure,#3B82F6,0.363,0.035,8.04,0.91,1.11,28.67,138.0,22.5,756.0,
+101,KVK5_col_21,Gat 112,18.14398,74.531173,271,411,6,Built Area / Farmsteads,वस्ती / खळे / शेतबंधारे,Built / Farm Infrastructure,#3B82F6,0.363,0.035,8.16,0.39,0.72,29.68,113.0,13.2,1231.0,
+102,KVK5_col_22,Gat 110,18.144582,74.531015,264,409,6,Built Area / Farmsteads,वस्ती / खळे / शेतबंधारे,Built / Farm Infrastructure,#3B82F6,0.363,0.035,7.85,0.89,1.02,32.43,188.0,40.0,1341.0,
+103,KVK5_col_23,Gat 112,18.143878,74.531178,272,411,6,Built Area / Farmsteads,वस्ती / खळे / शेतबंधारे,Built / Farm Infrastructure,#3B82F6,0.363,0.035,8.2,0.71,0.57,29.15,138.0,14.6,576.0,
+104,KVK5_col_24,Gat 110,18.144578,74.53091,264,408,6,Built Area / Farmsteads,वस्ती / खळे / शेतबंधारे,Built / Farm Infrastructure,#3B82F6,0.363,0.035,7.88,0.88,1.32,31.96,138.0,75.9,1149.0,
+105,KVK5_col_25,Gat 112,18.143709,74.530703,274,405,6,Built Area / Farmsteads,वस्ती / खळे / शेतबंधारे,Built / Farm Infrastructure,#3B82F6,0.363,0.035,7.86,0.88,0.84,23.76,201.0,18.9,1378.0,
+106,KVK5_col_26,Gat 112,18.143704,74.530786,274,406,6,Built Area / Farmsteads,वस्ती / खळे / शेतबंधारे,Built / Farm Infrastructure,#3B82F6,0.363,0.035,8.03,0.75,0.84,21.78,150.0,24.9,633.0,
+107,KVK5_col_27,Gat 112,18.143735,74.53119,273,411,6,Built Area / Farmsteads,वस्ती / खळे / शेतबंधारे,Built / Farm Infrastructure,#3B82F6,0.363,0.035,8.36,0.52,0.48,28.62,87.8,19.6,1272.0,
+108,KVK5_col_28,Gat 112,18.143743,74.531287,273,412,6,Built Area / Farmsteads,वस्ती / खळे / शेतबंधारे,Built / Farm Infrastructure,#3B82F6,0.363,0.035,8.06,0.48,0.27,29.15,113.0,13.2,704.0,
+109,KVK5_col_29,Gat 112,18.143868,74.530795,272,407,6,Built Area / Farmsteads,वस्ती / खळे / शेतबंधारे,Built / Farm Infrastructure,#3B82F6,0.363,0.035,8.28,0.44,0.63,27.56,100.0,13.2,925.0,
+110,KVK5_col_30,Gat 112,18.143972,74.530792,271,406,6,Built Area / Farmsteads,वस्ती / खळे / शेतबंधारे,Built / Farm Infrastructure,#3B82F6,0.363,0.035,8.32,0.3,0.78,27.03,113.0,9.1,457.0,
+111,KVK5_col_31,Gat 110,18.144718,74.531135,262,410,4,Crops (Active Agriculture),पिके / बागायती शेतजमीन,Agricultural Land,#D946EF,0.363,0.035,7.9,0.63,0.83,22.05,87.8,20.3,1050.0,
+112,KVK5_col_32,Gat 110,18.144703,74.531239,263,411,4,Crops (Active Agriculture),पिके / बागायती शेतजमीन,Agricultural Land,#D946EF,0.363,0.035,8.13,0.35,0.89,26.46,113.0,13.4,810.0,
+113,KVK5_col_33,Gat 112,18.144392,74.530809,266,407,6,Built Area / Farmsteads,वस्ती / खळे / शेतबंधारे,Built / Farm Infrastructure,#3B82F6,0.363,0.035,7.88,0.99,0.57,19.6,113.0,14.8,1669.0,
+114,KVK5_col_34,Gat 112,18.144381,74.530695,266,405,6,Built Area / Farmsteads,वस्ती / खळे / शेतबंधारे,Built / Farm Infrastructure,#3B82F6,0.363,0.035,8.4,0.33,0.69,23.52,113.0,21.3,1019.0,
+115,KVK5_col_35,Gat 112,18.144401,74.531141,266,410,6,Built Area / Farmsteads,वस्ती / खळे / शेतबंधारे,Built / Farm Infrastructure,#3B82F6,0.363,0.035,7.95,0.72,0.83,22.54,125.0,18.2,1083.0,
+116,KVK5_col_36,Gat 112,18.144412,74.531246,266,412,4,Crops (Active Agriculture),पिके / बागायती शेतजमीन,Agricultural Land,#D946EF,0.363,0.035,8.38,0.29,0.58,24.99,113.0,12.4,725.0,
+117,KVK5_col_37,Gat 110,18.144698,74.531016,263,409,4,Crops (Active Agriculture),पिके / बागायती शेतजमीन,Agricultural Land,#D946EF,0.363,0.035,8.03,0.63,0.55,22.54,125.0,18.2,1238.0,
+118,KVK5_col_38,Gat 110,18.14468,74.530901,263,408,6,Built Area / Farmsteads,वस्ती / खळे / शेतबंधारे,Built / Farm Infrastructure,#3B82F6,0.363,0.035,8.37,0.27,0.6,25.48,100.0,13.2,1198.0,
+119,KVK5_col_39,Gat 110,18.144669,74.530795,263,407,6,Built Area / Farmsteads,वस्ती / खळे / शेतबंधारे,Built / Farm Infrastructure,#3B82F6,0.363,0.035,7.91,0.71,0.75,28.42,100.0,16.0,1619.0,
+120,KVK5_col_40,Gat 110,18.144655,74.530686,263,405,6,Built Area / Farmsteads,वस्ती / खळे / शेतबंधारे,Built / Farm Infrastructure,#3B82F6,0.363,0.035,8.24,0.32,0.83,21.56,87.8,10.2,973.0,

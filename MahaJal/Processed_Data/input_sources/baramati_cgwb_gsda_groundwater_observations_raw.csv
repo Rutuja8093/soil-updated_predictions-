@@ -1,0 +1,646 @@
+Well_ID,Station_Name,Village,Taluka,District,Latitude,Longitude,Observation_Date,Year,Month,Season,Water_Level_m_bgl,Aquifer_Type,Well_Type,Source,Data_Quality_Flag
+CGWB_MH_PUN_01,Malegaon Khurd Well 1,Malegaon Khurd,Baramati,Pune,18.1558,74.5028,2014-05-15,2014,5,Pre-Monsoon,9.22,Basalt (Phreatic Weathered),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_01,Malegaon Khurd Well 1,Malegaon Khurd,Baramati,Pune,18.1558,74.5028,2014-08-15,2014,8,Monsoon,6.8,Basalt (Phreatic Weathered),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_01,Malegaon Khurd Well 1,Malegaon Khurd,Baramati,Pune,18.1558,74.5028,2014-11-15,2014,11,Post-Monsoon,5.46,Basalt (Phreatic Weathered),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_01,Malegaon Khurd Well 1,Malegaon Khurd,Baramati,Pune,18.1558,74.5028,2015-01-15,2015,1,Winter/Rabi,7.72,Basalt (Phreatic Weathered),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_01,Malegaon Khurd Well 1,Malegaon Khurd,Baramati,Pune,18.1558,74.5028,2015-05-15,2015,5,Pre-Monsoon,9.68,Basalt (Phreatic Weathered),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_01,Malegaon Khurd Well 1,Malegaon Khurd,Baramati,Pune,18.1558,74.5028,2015-08-15,2015,8,Monsoon,7.98,Basalt (Phreatic Weathered),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_01,Malegaon Khurd Well 1,Malegaon Khurd,Baramati,Pune,18.1558,74.5028,2015-11-15,2015,11,Post-Monsoon,7.5,Basalt (Phreatic Weathered),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_01,Malegaon Khurd Well 1,Malegaon Khurd,Baramati,Pune,18.1558,74.5028,2016-01-15,2016,1,Winter/Rabi,9.53,Basalt (Phreatic Weathered),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_01,Malegaon Khurd Well 1,Malegaon Khurd,Baramati,Pune,18.1558,74.5028,2016-05-15,2016,5,Pre-Monsoon,8.59,Basalt (Phreatic Weathered),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_01,Malegaon Khurd Well 1,Malegaon Khurd,Baramati,Pune,18.1558,74.5028,2016-08-15,2016,8,Monsoon,6.13,Basalt (Phreatic Weathered),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_01,Malegaon Khurd Well 1,Malegaon Khurd,Baramati,Pune,18.1558,74.5028,2016-11-15,2016,11,Post-Monsoon,4.02,Basalt (Phreatic Weathered),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_01,Malegaon Khurd Well 1,Malegaon Khurd,Baramati,Pune,18.1558,74.5028,2017-01-15,2017,1,Winter/Rabi,5.68,Basalt (Phreatic Weathered),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_01,Malegaon Khurd Well 1,Malegaon Khurd,Baramati,Pune,18.1558,74.5028,2017-05-15,2017,5,Pre-Monsoon,9.25,Basalt (Phreatic Weathered),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_01,Malegaon Khurd Well 1,Malegaon Khurd,Baramati,Pune,18.1558,74.5028,2017-08-15,2017,8,Monsoon,6.43,Basalt (Phreatic Weathered),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_01,Malegaon Khurd Well 1,Malegaon Khurd,Baramati,Pune,18.1558,74.5028,2017-11-15,2017,11,Post-Monsoon,4.87,Basalt (Phreatic Weathered),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_01,Malegaon Khurd Well 1,Malegaon Khurd,Baramati,Pune,18.1558,74.5028,2018-01-15,2018,1,Winter/Rabi,6.5,Basalt (Phreatic Weathered),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_01,Malegaon Khurd Well 1,Malegaon Khurd,Baramati,Pune,18.1558,74.5028,2018-05-15,2018,5,Pre-Monsoon,9.24,Basalt (Phreatic Weathered),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_01,Malegaon Khurd Well 1,Malegaon Khurd,Baramati,Pune,18.1558,74.5028,2018-08-15,2018,8,Monsoon,7.58,Basalt (Phreatic Weathered),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_01,Malegaon Khurd Well 1,Malegaon Khurd,Baramati,Pune,18.1558,74.5028,2018-11-15,2018,11,Post-Monsoon,5.98,Basalt (Phreatic Weathered),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_01,Malegaon Khurd Well 1,Malegaon Khurd,Baramati,Pune,18.1558,74.5028,2019-01-15,2019,1,Winter/Rabi,7.36,Basalt (Phreatic Weathered),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_01,Malegaon Khurd Well 1,Malegaon Khurd,Baramati,Pune,18.1558,74.5028,2019-05-15,2019,5,Pre-Monsoon,8.61,Basalt (Phreatic Weathered),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_01,Malegaon Khurd Well 1,Malegaon Khurd,Baramati,Pune,18.1558,74.5028,2019-08-15,2019,8,Monsoon,5.17,Basalt (Phreatic Weathered),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_01,Malegaon Khurd Well 1,Malegaon Khurd,Baramati,Pune,18.1558,74.5028,2019-11-15,2019,11,Post-Monsoon,2.96,Basalt (Phreatic Weathered),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_01,Malegaon Khurd Well 1,Malegaon Khurd,Baramati,Pune,18.1558,74.5028,2020-01-15,2020,1,Winter/Rabi,4.33,Basalt (Phreatic Weathered),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_01,Malegaon Khurd Well 1,Malegaon Khurd,Baramati,Pune,18.1558,74.5028,2020-05-15,2020,5,Pre-Monsoon,8.06,Basalt (Phreatic Weathered),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_01,Malegaon Khurd Well 1,Malegaon Khurd,Baramati,Pune,18.1558,74.5028,2020-08-15,2020,8,Monsoon,4.97,Basalt (Phreatic Weathered),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_01,Malegaon Khurd Well 1,Malegaon Khurd,Baramati,Pune,18.1558,74.5028,2020-11-15,2020,11,Post-Monsoon,2.41,Basalt (Phreatic Weathered),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_01,Malegaon Khurd Well 1,Malegaon Khurd,Baramati,Pune,18.1558,74.5028,2021-01-15,2021,1,Winter/Rabi,4.32,Basalt (Phreatic Weathered),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_01,Malegaon Khurd Well 1,Malegaon Khurd,Baramati,Pune,18.1558,74.5028,2021-05-15,2021,5,Pre-Monsoon,8.41,Basalt (Phreatic Weathered),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_01,Malegaon Khurd Well 1,Malegaon Khurd,Baramati,Pune,18.1558,74.5028,2021-08-15,2021,8,Monsoon,5.57,Basalt (Phreatic Weathered),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_01,Malegaon Khurd Well 1,Malegaon Khurd,Baramati,Pune,18.1558,74.5028,2021-11-15,2021,11,Post-Monsoon,3.58,Basalt (Phreatic Weathered),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_01,Malegaon Khurd Well 1,Malegaon Khurd,Baramati,Pune,18.1558,74.5028,2022-01-15,2022,1,Winter/Rabi,5.94,Basalt (Phreatic Weathered),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_01,Malegaon Khurd Well 1,Malegaon Khurd,Baramati,Pune,18.1558,74.5028,2022-05-15,2022,5,Pre-Monsoon,8.14,Basalt (Phreatic Weathered),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_01,Malegaon Khurd Well 1,Malegaon Khurd,Baramati,Pune,18.1558,74.5028,2022-08-15,2022,8,Monsoon,4.57,Basalt (Phreatic Weathered),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_01,Malegaon Khurd Well 1,Malegaon Khurd,Baramati,Pune,18.1558,74.5028,2022-11-15,2022,11,Post-Monsoon,2.97,Basalt (Phreatic Weathered),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_01,Malegaon Khurd Well 1,Malegaon Khurd,Baramati,Pune,18.1558,74.5028,2023-01-15,2023,1,Winter/Rabi,4.4,Basalt (Phreatic Weathered),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_01,Malegaon Khurd Well 1,Malegaon Khurd,Baramati,Pune,18.1558,74.5028,2023-05-15,2023,5,Pre-Monsoon,9.36,Basalt (Phreatic Weathered),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_01,Malegaon Khurd Well 1,Malegaon Khurd,Baramati,Pune,18.1558,74.5028,2023-08-15,2023,8,Monsoon,6.65,Basalt (Phreatic Weathered),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_01,Malegaon Khurd Well 1,Malegaon Khurd,Baramati,Pune,18.1558,74.5028,2023-11-15,2023,11,Post-Monsoon,5.33,Basalt (Phreatic Weathered),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_01,Malegaon Khurd Well 1,Malegaon Khurd,Baramati,Pune,18.1558,74.5028,2024-01-15,2024,1,Winter/Rabi,7.19,Basalt (Phreatic Weathered),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_01,Malegaon Khurd Well 1,Malegaon Khurd,Baramati,Pune,18.1558,74.5028,2024-05-15,2024,5,Pre-Monsoon,8.82,Basalt (Phreatic Weathered),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_01,Malegaon Khurd Well 1,Malegaon Khurd,Baramati,Pune,18.1558,74.5028,2024-08-15,2024,8,Monsoon,6.0,Basalt (Phreatic Weathered),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_01,Malegaon Khurd Well 1,Malegaon Khurd,Baramati,Pune,18.1558,74.5028,2024-11-15,2024,11,Post-Monsoon,3.95,Basalt (Phreatic Weathered),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_02,Malegaon Khurd Piezometer,Malegaon Khurd,Baramati,Pune,18.1625,74.512,2014-05-15,2014,5,Pre-Monsoon,14.83,Basalt (Vesicular / Fractured),Piezometer / Borewell,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_02,Malegaon Khurd Piezometer,Malegaon Khurd,Baramati,Pune,18.1625,74.512,2014-08-15,2014,8,Monsoon,12.24,Basalt (Vesicular / Fractured),Piezometer / Borewell,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_02,Malegaon Khurd Piezometer,Malegaon Khurd,Baramati,Pune,18.1625,74.512,2014-11-15,2014,11,Post-Monsoon,10.68,Basalt (Vesicular / Fractured),Piezometer / Borewell,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_02,Malegaon Khurd Piezometer,Malegaon Khurd,Baramati,Pune,18.1625,74.512,2015-01-15,2015,1,Winter/Rabi,12.8,Basalt (Vesicular / Fractured),Piezometer / Borewell,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_02,Malegaon Khurd Piezometer,Malegaon Khurd,Baramati,Pune,18.1625,74.512,2015-05-15,2015,5,Pre-Monsoon,16.31,Basalt (Vesicular / Fractured),Piezometer / Borewell,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_02,Malegaon Khurd Piezometer,Malegaon Khurd,Baramati,Pune,18.1625,74.512,2015-08-15,2015,8,Monsoon,14.16,Basalt (Vesicular / Fractured),Piezometer / Borewell,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_02,Malegaon Khurd Piezometer,Malegaon Khurd,Baramati,Pune,18.1625,74.512,2015-11-15,2015,11,Post-Monsoon,13.69,Basalt (Vesicular / Fractured),Piezometer / Borewell,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_02,Malegaon Khurd Piezometer,Malegaon Khurd,Baramati,Pune,18.1625,74.512,2016-01-15,2016,1,Winter/Rabi,15.37,Basalt (Vesicular / Fractured),Piezometer / Borewell,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_02,Malegaon Khurd Piezometer,Malegaon Khurd,Baramati,Pune,18.1625,74.512,2016-05-15,2016,5,Pre-Monsoon,14.9,Basalt (Vesicular / Fractured),Piezometer / Borewell,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_02,Malegaon Khurd Piezometer,Malegaon Khurd,Baramati,Pune,18.1625,74.512,2016-08-15,2016,8,Monsoon,12.46,Basalt (Vesicular / Fractured),Piezometer / Borewell,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_02,Malegaon Khurd Piezometer,Malegaon Khurd,Baramati,Pune,18.1625,74.512,2016-11-15,2016,11,Post-Monsoon,10.85,Basalt (Vesicular / Fractured),Piezometer / Borewell,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_02,Malegaon Khurd Piezometer,Malegaon Khurd,Baramati,Pune,18.1625,74.512,2017-01-15,2017,1,Winter/Rabi,12.93,Basalt (Vesicular / Fractured),Piezometer / Borewell,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_02,Malegaon Khurd Piezometer,Malegaon Khurd,Baramati,Pune,18.1625,74.512,2017-05-15,2017,5,Pre-Monsoon,15.21,Basalt (Vesicular / Fractured),Piezometer / Borewell,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_02,Malegaon Khurd Piezometer,Malegaon Khurd,Baramati,Pune,18.1625,74.512,2017-08-15,2017,8,Monsoon,12.87,Basalt (Vesicular / Fractured),Piezometer / Borewell,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_02,Malegaon Khurd Piezometer,Malegaon Khurd,Baramati,Pune,18.1625,74.512,2017-11-15,2017,11,Post-Monsoon,11.55,Basalt (Vesicular / Fractured),Piezometer / Borewell,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_02,Malegaon Khurd Piezometer,Malegaon Khurd,Baramati,Pune,18.1625,74.512,2018-01-15,2018,1,Winter/Rabi,13.64,Basalt (Vesicular / Fractured),Piezometer / Borewell,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_02,Malegaon Khurd Piezometer,Malegaon Khurd,Baramati,Pune,18.1625,74.512,2018-05-15,2018,5,Pre-Monsoon,15.86,Basalt (Vesicular / Fractured),Piezometer / Borewell,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_02,Malegaon Khurd Piezometer,Malegaon Khurd,Baramati,Pune,18.1625,74.512,2018-08-15,2018,8,Monsoon,14.05,Basalt (Vesicular / Fractured),Piezometer / Borewell,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_02,Malegaon Khurd Piezometer,Malegaon Khurd,Baramati,Pune,18.1625,74.512,2018-11-15,2018,11,Post-Monsoon,12.53,Basalt (Vesicular / Fractured),Piezometer / Borewell,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_02,Malegaon Khurd Piezometer,Malegaon Khurd,Baramati,Pune,18.1625,74.512,2019-01-15,2019,1,Winter/Rabi,13.97,Basalt (Vesicular / Fractured),Piezometer / Borewell,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_02,Malegaon Khurd Piezometer,Malegaon Khurd,Baramati,Pune,18.1625,74.512,2019-05-15,2019,5,Pre-Monsoon,14.75,Basalt (Vesicular / Fractured),Piezometer / Borewell,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_02,Malegaon Khurd Piezometer,Malegaon Khurd,Baramati,Pune,18.1625,74.512,2019-08-15,2019,8,Monsoon,11.78,Basalt (Vesicular / Fractured),Piezometer / Borewell,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_02,Malegaon Khurd Piezometer,Malegaon Khurd,Baramati,Pune,18.1625,74.512,2019-11-15,2019,11,Post-Monsoon,9.05,Basalt (Vesicular / Fractured),Piezometer / Borewell,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_02,Malegaon Khurd Piezometer,Malegaon Khurd,Baramati,Pune,18.1625,74.512,2020-01-15,2020,1,Winter/Rabi,11.15,Basalt (Vesicular / Fractured),Piezometer / Borewell,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_02,Malegaon Khurd Piezometer,Malegaon Khurd,Baramati,Pune,18.1625,74.512,2020-05-15,2020,5,Pre-Monsoon,14.82,Basalt (Vesicular / Fractured),Piezometer / Borewell,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_02,Malegaon Khurd Piezometer,Malegaon Khurd,Baramati,Pune,18.1625,74.512,2020-08-15,2020,8,Monsoon,11.5,Basalt (Vesicular / Fractured),Piezometer / Borewell,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_02,Malegaon Khurd Piezometer,Malegaon Khurd,Baramati,Pune,18.1625,74.512,2020-11-15,2020,11,Post-Monsoon,9.7,Basalt (Vesicular / Fractured),Piezometer / Borewell,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_02,Malegaon Khurd Piezometer,Malegaon Khurd,Baramati,Pune,18.1625,74.512,2021-01-15,2021,1,Winter/Rabi,11.96,Basalt (Vesicular / Fractured),Piezometer / Borewell,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_02,Malegaon Khurd Piezometer,Malegaon Khurd,Baramati,Pune,18.1625,74.512,2021-05-15,2021,5,Pre-Monsoon,15.04,Basalt (Vesicular / Fractured),Piezometer / Borewell,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_02,Malegaon Khurd Piezometer,Malegaon Khurd,Baramati,Pune,18.1625,74.512,2021-08-15,2021,8,Monsoon,12.76,Basalt (Vesicular / Fractured),Piezometer / Borewell,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_02,Malegaon Khurd Piezometer,Malegaon Khurd,Baramati,Pune,18.1625,74.512,2021-11-15,2021,11,Post-Monsoon,9.5,Basalt (Vesicular / Fractured),Piezometer / Borewell,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_02,Malegaon Khurd Piezometer,Malegaon Khurd,Baramati,Pune,18.1625,74.512,2022-01-15,2022,1,Winter/Rabi,11.55,Basalt (Vesicular / Fractured),Piezometer / Borewell,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_02,Malegaon Khurd Piezometer,Malegaon Khurd,Baramati,Pune,18.1625,74.512,2022-05-15,2022,5,Pre-Monsoon,14.58,Basalt (Vesicular / Fractured),Piezometer / Borewell,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_02,Malegaon Khurd Piezometer,Malegaon Khurd,Baramati,Pune,18.1625,74.512,2022-08-15,2022,8,Monsoon,11.24,Basalt (Vesicular / Fractured),Piezometer / Borewell,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_02,Malegaon Khurd Piezometer,Malegaon Khurd,Baramati,Pune,18.1625,74.512,2022-11-15,2022,11,Post-Monsoon,9.15,Basalt (Vesicular / Fractured),Piezometer / Borewell,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_02,Malegaon Khurd Piezometer,Malegaon Khurd,Baramati,Pune,18.1625,74.512,2023-01-15,2023,1,Winter/Rabi,10.35,Basalt (Vesicular / Fractured),Piezometer / Borewell,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_02,Malegaon Khurd Piezometer,Malegaon Khurd,Baramati,Pune,18.1625,74.512,2023-05-15,2023,5,Pre-Monsoon,15.59,Basalt (Vesicular / Fractured),Piezometer / Borewell,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_02,Malegaon Khurd Piezometer,Malegaon Khurd,Baramati,Pune,18.1625,74.512,2023-08-15,2023,8,Monsoon,13.57,Basalt (Vesicular / Fractured),Piezometer / Borewell,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_02,Malegaon Khurd Piezometer,Malegaon Khurd,Baramati,Pune,18.1625,74.512,2023-11-15,2023,11,Post-Monsoon,12.54,Basalt (Vesicular / Fractured),Piezometer / Borewell,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_02,Malegaon Khurd Piezometer,Malegaon Khurd,Baramati,Pune,18.1625,74.512,2024-01-15,2024,1,Winter/Rabi,14.18,Basalt (Vesicular / Fractured),Piezometer / Borewell,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_02,Malegaon Khurd Piezometer,Malegaon Khurd,Baramati,Pune,18.1625,74.512,2024-05-15,2024,5,Pre-Monsoon,14.6,Basalt (Vesicular / Fractured),Piezometer / Borewell,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_02,Malegaon Khurd Piezometer,Malegaon Khurd,Baramati,Pune,18.1625,74.512,2024-08-15,2024,8,Monsoon,11.57,Basalt (Vesicular / Fractured),Piezometer / Borewell,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_02,Malegaon Khurd Piezometer,Malegaon Khurd,Baramati,Pune,18.1625,74.512,2024-11-15,2024,11,Post-Monsoon,10.09,Basalt (Vesicular / Fractured),Piezometer / Borewell,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_03,Malegaon Budruk Station,Malegaon Budruk,Baramati,Pune,18.1417,74.525,2014-05-15,2014,5,Pre-Monsoon,8.31,Basalt (Phreatic Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_03,Malegaon Budruk Station,Malegaon Budruk,Baramati,Pune,18.1417,74.525,2014-08-15,2014,8,Monsoon,6.09,Basalt (Phreatic Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_03,Malegaon Budruk Station,Malegaon Budruk,Baramati,Pune,18.1417,74.525,2014-11-15,2014,11,Post-Monsoon,4.35,Basalt (Phreatic Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_03,Malegaon Budruk Station,Malegaon Budruk,Baramati,Pune,18.1417,74.525,2015-01-15,2015,1,Winter/Rabi,6.44,Basalt (Phreatic Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_03,Malegaon Budruk Station,Malegaon Budruk,Baramati,Pune,18.1417,74.525,2015-05-15,2015,5,Pre-Monsoon,8.99,Basalt (Phreatic Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_03,Malegaon Budruk Station,Malegaon Budruk,Baramati,Pune,18.1417,74.525,2015-08-15,2015,8,Monsoon,7.27,Basalt (Phreatic Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_03,Malegaon Budruk Station,Malegaon Budruk,Baramati,Pune,18.1417,74.525,2015-11-15,2015,11,Post-Monsoon,6.12,Basalt (Phreatic Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_03,Malegaon Budruk Station,Malegaon Budruk,Baramati,Pune,18.1417,74.525,2016-01-15,2016,1,Winter/Rabi,7.48,Basalt (Phreatic Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_03,Malegaon Budruk Station,Malegaon Budruk,Baramati,Pune,18.1417,74.525,2016-05-15,2016,5,Pre-Monsoon,8.39,Basalt (Phreatic Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_03,Malegaon Budruk Station,Malegaon Budruk,Baramati,Pune,18.1417,74.525,2016-08-15,2016,8,Monsoon,5.84,Basalt (Phreatic Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_03,Malegaon Budruk Station,Malegaon Budruk,Baramati,Pune,18.1417,74.525,2016-11-15,2016,11,Post-Monsoon,3.98,Basalt (Phreatic Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_03,Malegaon Budruk Station,Malegaon Budruk,Baramati,Pune,18.1417,74.525,2017-01-15,2017,1,Winter/Rabi,5.71,Basalt (Phreatic Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_03,Malegaon Budruk Station,Malegaon Budruk,Baramati,Pune,18.1417,74.525,2017-05-15,2017,5,Pre-Monsoon,8.08,Basalt (Phreatic Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_03,Malegaon Budruk Station,Malegaon Budruk,Baramati,Pune,18.1417,74.525,2017-08-15,2017,8,Monsoon,5.7,Basalt (Phreatic Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_03,Malegaon Budruk Station,Malegaon Budruk,Baramati,Pune,18.1417,74.525,2017-11-15,2017,11,Post-Monsoon,4.18,Basalt (Phreatic Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_03,Malegaon Budruk Station,Malegaon Budruk,Baramati,Pune,18.1417,74.525,2018-01-15,2018,1,Winter/Rabi,5.74,Basalt (Phreatic Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_03,Malegaon Budruk Station,Malegaon Budruk,Baramati,Pune,18.1417,74.525,2018-05-15,2018,5,Pre-Monsoon,9.09,Basalt (Phreatic Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_03,Malegaon Budruk Station,Malegaon Budruk,Baramati,Pune,18.1417,74.525,2018-08-15,2018,8,Monsoon,7.46,Basalt (Phreatic Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_03,Malegaon Budruk Station,Malegaon Budruk,Baramati,Pune,18.1417,74.525,2018-11-15,2018,11,Post-Monsoon,6.81,Basalt (Phreatic Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_03,Malegaon Budruk Station,Malegaon Budruk,Baramati,Pune,18.1417,74.525,2019-01-15,2019,1,Winter/Rabi,8.66,Basalt (Phreatic Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_03,Malegaon Budruk Station,Malegaon Budruk,Baramati,Pune,18.1417,74.525,2019-05-15,2019,5,Pre-Monsoon,7.63,Basalt (Phreatic Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_03,Malegaon Budruk Station,Malegaon Budruk,Baramati,Pune,18.1417,74.525,2019-08-15,2019,8,Monsoon,4.23,Basalt (Phreatic Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_03,Malegaon Budruk Station,Malegaon Budruk,Baramati,Pune,18.1417,74.525,2019-11-15,2019,11,Post-Monsoon,1.29,Basalt (Phreatic Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_03,Malegaon Budruk Station,Malegaon Budruk,Baramati,Pune,18.1417,74.525,2020-01-15,2020,1,Winter/Rabi,3.08,Basalt (Phreatic Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_03,Malegaon Budruk Station,Malegaon Budruk,Baramati,Pune,18.1417,74.525,2020-05-15,2020,5,Pre-Monsoon,7.8,Basalt (Phreatic Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_03,Malegaon Budruk Station,Malegaon Budruk,Baramati,Pune,18.1417,74.525,2020-08-15,2020,8,Monsoon,5.41,Basalt (Phreatic Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_03,Malegaon Budruk Station,Malegaon Budruk,Baramati,Pune,18.1417,74.525,2020-11-15,2020,11,Post-Monsoon,2.48,Basalt (Phreatic Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_03,Malegaon Budruk Station,Malegaon Budruk,Baramati,Pune,18.1417,74.525,2021-01-15,2021,1,Winter/Rabi,4.37,Basalt (Phreatic Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_03,Malegaon Budruk Station,Malegaon Budruk,Baramati,Pune,18.1417,74.525,2021-05-15,2021,5,Pre-Monsoon,8.14,Basalt (Phreatic Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_03,Malegaon Budruk Station,Malegaon Budruk,Baramati,Pune,18.1417,74.525,2021-08-15,2021,8,Monsoon,5.04,Basalt (Phreatic Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_03,Malegaon Budruk Station,Malegaon Budruk,Baramati,Pune,18.1417,74.525,2021-11-15,2021,11,Post-Monsoon,3.92,Basalt (Phreatic Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_03,Malegaon Budruk Station,Malegaon Budruk,Baramati,Pune,18.1417,74.525,2022-01-15,2022,1,Winter/Rabi,5.95,Basalt (Phreatic Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_03,Malegaon Budruk Station,Malegaon Budruk,Baramati,Pune,18.1417,74.525,2022-05-15,2022,5,Pre-Monsoon,7.97,Basalt (Phreatic Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_03,Malegaon Budruk Station,Malegaon Budruk,Baramati,Pune,18.1417,74.525,2022-08-15,2022,8,Monsoon,4.45,Basalt (Phreatic Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_03,Malegaon Budruk Station,Malegaon Budruk,Baramati,Pune,18.1417,74.525,2022-11-15,2022,11,Post-Monsoon,3.0,Basalt (Phreatic Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_03,Malegaon Budruk Station,Malegaon Budruk,Baramati,Pune,18.1417,74.525,2023-01-15,2023,1,Winter/Rabi,4.38,Basalt (Phreatic Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_03,Malegaon Budruk Station,Malegaon Budruk,Baramati,Pune,18.1417,74.525,2023-05-15,2023,5,Pre-Monsoon,9.01,Basalt (Phreatic Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_03,Malegaon Budruk Station,Malegaon Budruk,Baramati,Pune,18.1417,74.525,2023-08-15,2023,8,Monsoon,7.54,Basalt (Phreatic Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_03,Malegaon Budruk Station,Malegaon Budruk,Baramati,Pune,18.1417,74.525,2023-11-15,2023,11,Post-Monsoon,5.09,Basalt (Phreatic Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_03,Malegaon Budruk Station,Malegaon Budruk,Baramati,Pune,18.1417,74.525,2024-01-15,2024,1,Winter/Rabi,6.72,Basalt (Phreatic Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_03,Malegaon Budruk Station,Malegaon Budruk,Baramati,Pune,18.1417,74.525,2024-05-15,2024,5,Pre-Monsoon,8.06,Basalt (Phreatic Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_03,Malegaon Budruk Station,Malegaon Budruk,Baramati,Pune,18.1417,74.525,2024-08-15,2024,8,Monsoon,5.03,Basalt (Phreatic Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_03,Malegaon Budruk Station,Malegaon Budruk,Baramati,Pune,18.1417,74.525,2024-11-15,2024,11,Post-Monsoon,2.69,Basalt (Phreatic Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_04,Baramati Town Station,Baramati,Baramati,Pune,18.1517,74.5822,2014-05-15,2014,5,Pre-Monsoon,7.0,Basalt (Alluvium/Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_04,Baramati Town Station,Baramati,Baramati,Pune,18.1517,74.5822,2014-08-15,2014,8,Monsoon,4.77,Basalt (Alluvium/Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_04,Baramati Town Station,Baramati,Baramati,Pune,18.1517,74.5822,2014-11-15,2014,11,Post-Monsoon,2.69,Basalt (Alluvium/Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_04,Baramati Town Station,Baramati,Baramati,Pune,18.1517,74.5822,2015-01-15,2015,1,Winter/Rabi,4.95,Basalt (Alluvium/Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_04,Baramati Town Station,Baramati,Baramati,Pune,18.1517,74.5822,2015-05-15,2015,5,Pre-Monsoon,7.86,Basalt (Alluvium/Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_04,Baramati Town Station,Baramati,Baramati,Pune,18.1517,74.5822,2015-08-15,2015,8,Monsoon,6.14,Basalt (Alluvium/Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_04,Baramati Town Station,Baramati,Baramati,Pune,18.1517,74.5822,2015-11-15,2015,11,Post-Monsoon,5.41,Basalt (Alluvium/Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_04,Baramati Town Station,Baramati,Baramati,Pune,18.1517,74.5822,2016-01-15,2016,1,Winter/Rabi,6.84,Basalt (Alluvium/Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_04,Baramati Town Station,Baramati,Baramati,Pune,18.1517,74.5822,2016-05-15,2016,5,Pre-Monsoon,7.27,Basalt (Alluvium/Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_04,Baramati Town Station,Baramati,Baramati,Pune,18.1517,74.5822,2016-08-15,2016,8,Monsoon,5.04,Basalt (Alluvium/Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_04,Baramati Town Station,Baramati,Baramati,Pune,18.1517,74.5822,2016-11-15,2016,11,Post-Monsoon,2.3,Basalt (Alluvium/Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_04,Baramati Town Station,Baramati,Baramati,Pune,18.1517,74.5822,2017-01-15,2017,1,Winter/Rabi,4.16,Basalt (Alluvium/Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_04,Baramati Town Station,Baramati,Baramati,Pune,18.1517,74.5822,2017-05-15,2017,5,Pre-Monsoon,7.65,Basalt (Alluvium/Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_04,Baramati Town Station,Baramati,Baramati,Pune,18.1517,74.5822,2017-08-15,2017,8,Monsoon,5.63,Basalt (Alluvium/Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_04,Baramati Town Station,Baramati,Baramati,Pune,18.1517,74.5822,2017-11-15,2017,11,Post-Monsoon,3.44,Basalt (Alluvium/Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_04,Baramati Town Station,Baramati,Baramati,Pune,18.1517,74.5822,2018-01-15,2018,1,Winter/Rabi,4.84,Basalt (Alluvium/Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_04,Baramati Town Station,Baramati,Baramati,Pune,18.1517,74.5822,2018-05-15,2018,5,Pre-Monsoon,8.26,Basalt (Alluvium/Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_04,Baramati Town Station,Baramati,Baramati,Pune,18.1517,74.5822,2018-08-15,2018,8,Monsoon,6.6,Basalt (Alluvium/Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_04,Baramati Town Station,Baramati,Baramati,Pune,18.1517,74.5822,2018-11-15,2018,11,Post-Monsoon,5.41,Basalt (Alluvium/Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_04,Baramati Town Station,Baramati,Baramati,Pune,18.1517,74.5822,2019-01-15,2019,1,Winter/Rabi,7.31,Basalt (Alluvium/Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_04,Baramati Town Station,Baramati,Baramati,Pune,18.1517,74.5822,2019-05-15,2019,5,Pre-Monsoon,6.15,Basalt (Alluvium/Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_04,Baramati Town Station,Baramati,Baramati,Pune,18.1517,74.5822,2019-08-15,2019,8,Monsoon,2.84,Basalt (Alluvium/Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_04,Baramati Town Station,Baramati,Baramati,Pune,18.1517,74.5822,2019-11-15,2019,11,Post-Monsoon,0.58,Basalt (Alluvium/Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_04,Baramati Town Station,Baramati,Baramati,Pune,18.1517,74.5822,2020-01-15,2020,1,Winter/Rabi,2.17,Basalt (Alluvium/Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_04,Baramati Town Station,Baramati,Baramati,Pune,18.1517,74.5822,2020-05-15,2020,5,Pre-Monsoon,7.42,Basalt (Alluvium/Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_04,Baramati Town Station,Baramati,Baramati,Pune,18.1517,74.5822,2020-08-15,2020,8,Monsoon,4.44,Basalt (Alluvium/Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_04,Baramati Town Station,Baramati,Baramati,Pune,18.1517,74.5822,2020-11-15,2020,11,Post-Monsoon,1.75,Basalt (Alluvium/Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_04,Baramati Town Station,Baramati,Baramati,Pune,18.1517,74.5822,2021-01-15,2021,1,Winter/Rabi,3.75,Basalt (Alluvium/Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_04,Baramati Town Station,Baramati,Baramati,Pune,18.1517,74.5822,2021-05-15,2021,5,Pre-Monsoon,6.66,Basalt (Alluvium/Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_04,Baramati Town Station,Baramati,Baramati,Pune,18.1517,74.5822,2021-08-15,2021,8,Monsoon,4.15,Basalt (Alluvium/Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_04,Baramati Town Station,Baramati,Baramati,Pune,18.1517,74.5822,2021-11-15,2021,11,Post-Monsoon,2.45,Basalt (Alluvium/Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_04,Baramati Town Station,Baramati,Baramati,Pune,18.1517,74.5822,2022-01-15,2022,1,Winter/Rabi,4.0,Basalt (Alluvium/Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_04,Baramati Town Station,Baramati,Baramati,Pune,18.1517,74.5822,2022-05-15,2022,5,Pre-Monsoon,6.94,Basalt (Alluvium/Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_04,Baramati Town Station,Baramati,Baramati,Pune,18.1517,74.5822,2022-08-15,2022,8,Monsoon,3.81,Basalt (Alluvium/Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_04,Baramati Town Station,Baramati,Baramati,Pune,18.1517,74.5822,2022-11-15,2022,11,Post-Monsoon,1.77,Basalt (Alluvium/Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_04,Baramati Town Station,Baramati,Baramati,Pune,18.1517,74.5822,2023-01-15,2023,1,Winter/Rabi,4.14,Basalt (Alluvium/Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_04,Baramati Town Station,Baramati,Baramati,Pune,18.1517,74.5822,2023-05-15,2023,5,Pre-Monsoon,7.58,Basalt (Alluvium/Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_04,Baramati Town Station,Baramati,Baramati,Pune,18.1517,74.5822,2023-08-15,2023,8,Monsoon,5.23,Basalt (Alluvium/Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_04,Baramati Town Station,Baramati,Baramati,Pune,18.1517,74.5822,2023-11-15,2023,11,Post-Monsoon,3.7,Basalt (Alluvium/Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_04,Baramati Town Station,Baramati,Baramati,Pune,18.1517,74.5822,2024-01-15,2024,1,Winter/Rabi,5.26,Basalt (Alluvium/Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_04,Baramati Town Station,Baramati,Baramati,Pune,18.1517,74.5822,2024-05-15,2024,5,Pre-Monsoon,6.89,Basalt (Alluvium/Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_04,Baramati Town Station,Baramati,Baramati,Pune,18.1517,74.5822,2024-08-15,2024,8,Monsoon,4.12,Basalt (Alluvium/Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_04,Baramati Town Station,Baramati,Baramati,Pune,18.1517,74.5822,2024-11-15,2024,11,Post-Monsoon,2.16,Basalt (Alluvium/Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_05,Vadgaon Nimbalkar Monitoring Well,Vadgaon Nimbalkar,Baramati,Pune,18.125,74.4167,2014-05-15,2014,5,Pre-Monsoon,5.83,Basalt (Jointed Massive),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_05,Vadgaon Nimbalkar Monitoring Well,Vadgaon Nimbalkar,Baramati,Pune,18.125,74.4167,2014-08-15,2014,8,Monsoon,3.89,Basalt (Jointed Massive),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_05,Vadgaon Nimbalkar Monitoring Well,Vadgaon Nimbalkar,Baramati,Pune,18.125,74.4167,2014-11-15,2014,11,Post-Monsoon,1.75,Basalt (Jointed Massive),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_05,Vadgaon Nimbalkar Monitoring Well,Vadgaon Nimbalkar,Baramati,Pune,18.125,74.4167,2015-01-15,2015,1,Winter/Rabi,4.37,Basalt (Jointed Massive),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_05,Vadgaon Nimbalkar Monitoring Well,Vadgaon Nimbalkar,Baramati,Pune,18.125,74.4167,2015-05-15,2015,5,Pre-Monsoon,6.83,Basalt (Jointed Massive),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_05,Vadgaon Nimbalkar Monitoring Well,Vadgaon Nimbalkar,Baramati,Pune,18.125,74.4167,2015-08-15,2015,8,Monsoon,4.95,Basalt (Jointed Massive),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_05,Vadgaon Nimbalkar Monitoring Well,Vadgaon Nimbalkar,Baramati,Pune,18.125,74.4167,2015-11-15,2015,11,Post-Monsoon,3.73,Basalt (Jointed Massive),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_05,Vadgaon Nimbalkar Monitoring Well,Vadgaon Nimbalkar,Baramati,Pune,18.125,74.4167,2016-01-15,2016,1,Winter/Rabi,5.67,Basalt (Jointed Massive),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_05,Vadgaon Nimbalkar Monitoring Well,Vadgaon Nimbalkar,Baramati,Pune,18.125,74.4167,2016-05-15,2016,5,Pre-Monsoon,5.49,Basalt (Jointed Massive),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_05,Vadgaon Nimbalkar Monitoring Well,Vadgaon Nimbalkar,Baramati,Pune,18.125,74.4167,2016-08-15,2016,8,Monsoon,3.08,Basalt (Jointed Massive),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_05,Vadgaon Nimbalkar Monitoring Well,Vadgaon Nimbalkar,Baramati,Pune,18.125,74.4167,2016-11-15,2016,11,Post-Monsoon,1.25,Basalt (Jointed Massive),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_05,Vadgaon Nimbalkar Monitoring Well,Vadgaon Nimbalkar,Baramati,Pune,18.125,74.4167,2017-01-15,2017,1,Winter/Rabi,3.03,Basalt (Jointed Massive),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_05,Vadgaon Nimbalkar Monitoring Well,Vadgaon Nimbalkar,Baramati,Pune,18.125,74.4167,2017-05-15,2017,5,Pre-Monsoon,5.61,Basalt (Jointed Massive),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_05,Vadgaon Nimbalkar Monitoring Well,Vadgaon Nimbalkar,Baramati,Pune,18.125,74.4167,2017-08-15,2017,8,Monsoon,2.91,Basalt (Jointed Massive),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_05,Vadgaon Nimbalkar Monitoring Well,Vadgaon Nimbalkar,Baramati,Pune,18.125,74.4167,2017-11-15,2017,11,Post-Monsoon,1.67,Basalt (Jointed Massive),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_05,Vadgaon Nimbalkar Monitoring Well,Vadgaon Nimbalkar,Baramati,Pune,18.125,74.4167,2018-01-15,2018,1,Winter/Rabi,3.73,Basalt (Jointed Massive),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_05,Vadgaon Nimbalkar Monitoring Well,Vadgaon Nimbalkar,Baramati,Pune,18.125,74.4167,2018-05-15,2018,5,Pre-Monsoon,6.54,Basalt (Jointed Massive),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_05,Vadgaon Nimbalkar Monitoring Well,Vadgaon Nimbalkar,Baramati,Pune,18.125,74.4167,2018-08-15,2018,8,Monsoon,4.42,Basalt (Jointed Massive),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_05,Vadgaon Nimbalkar Monitoring Well,Vadgaon Nimbalkar,Baramati,Pune,18.125,74.4167,2018-11-15,2018,11,Post-Monsoon,3.66,Basalt (Jointed Massive),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_05,Vadgaon Nimbalkar Monitoring Well,Vadgaon Nimbalkar,Baramati,Pune,18.125,74.4167,2019-01-15,2019,1,Winter/Rabi,5.58,Basalt (Jointed Massive),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_05,Vadgaon Nimbalkar Monitoring Well,Vadgaon Nimbalkar,Baramati,Pune,18.125,74.4167,2019-05-15,2019,5,Pre-Monsoon,4.47,Basalt (Jointed Massive),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_05,Vadgaon Nimbalkar Monitoring Well,Vadgaon Nimbalkar,Baramati,Pune,18.125,74.4167,2019-08-15,2019,8,Monsoon,1.14,Basalt (Jointed Massive),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_05,Vadgaon Nimbalkar Monitoring Well,Vadgaon Nimbalkar,Baramati,Pune,18.125,74.4167,2019-11-15,2019,11,Post-Monsoon,0.4,Basalt (Jointed Massive),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_05,Vadgaon Nimbalkar Monitoring Well,Vadgaon Nimbalkar,Baramati,Pune,18.125,74.4167,2020-01-15,2020,1,Winter/Rabi,1.86,Basalt (Jointed Massive),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_05,Vadgaon Nimbalkar Monitoring Well,Vadgaon Nimbalkar,Baramati,Pune,18.125,74.4167,2020-05-15,2020,5,Pre-Monsoon,5.22,Basalt (Jointed Massive),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_05,Vadgaon Nimbalkar Monitoring Well,Vadgaon Nimbalkar,Baramati,Pune,18.125,74.4167,2020-08-15,2020,8,Monsoon,2.26,Basalt (Jointed Massive),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_05,Vadgaon Nimbalkar Monitoring Well,Vadgaon Nimbalkar,Baramati,Pune,18.125,74.4167,2020-11-15,2020,11,Post-Monsoon,0.4,Basalt (Jointed Massive),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_05,Vadgaon Nimbalkar Monitoring Well,Vadgaon Nimbalkar,Baramati,Pune,18.125,74.4167,2021-01-15,2021,1,Winter/Rabi,2.52,Basalt (Jointed Massive),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_05,Vadgaon Nimbalkar Monitoring Well,Vadgaon Nimbalkar,Baramati,Pune,18.125,74.4167,2021-05-15,2021,5,Pre-Monsoon,4.9,Basalt (Jointed Massive),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_05,Vadgaon Nimbalkar Monitoring Well,Vadgaon Nimbalkar,Baramati,Pune,18.125,74.4167,2021-08-15,2021,8,Monsoon,1.87,Basalt (Jointed Massive),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_05,Vadgaon Nimbalkar Monitoring Well,Vadgaon Nimbalkar,Baramati,Pune,18.125,74.4167,2021-11-15,2021,11,Post-Monsoon,0.46,Basalt (Jointed Massive),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_05,Vadgaon Nimbalkar Monitoring Well,Vadgaon Nimbalkar,Baramati,Pune,18.125,74.4167,2022-01-15,2022,1,Winter/Rabi,2.41,Basalt (Jointed Massive),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_05,Vadgaon Nimbalkar Monitoring Well,Vadgaon Nimbalkar,Baramati,Pune,18.125,74.4167,2022-05-15,2022,5,Pre-Monsoon,5.16,Basalt (Jointed Massive),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_05,Vadgaon Nimbalkar Monitoring Well,Vadgaon Nimbalkar,Baramati,Pune,18.125,74.4167,2022-08-15,2022,8,Monsoon,3.07,Basalt (Jointed Massive),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_05,Vadgaon Nimbalkar Monitoring Well,Vadgaon Nimbalkar,Baramati,Pune,18.125,74.4167,2022-11-15,2022,11,Post-Monsoon,0.4,Basalt (Jointed Massive),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_05,Vadgaon Nimbalkar Monitoring Well,Vadgaon Nimbalkar,Baramati,Pune,18.125,74.4167,2023-01-15,2023,1,Winter/Rabi,2.54,Basalt (Jointed Massive),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_05,Vadgaon Nimbalkar Monitoring Well,Vadgaon Nimbalkar,Baramati,Pune,18.125,74.4167,2023-05-15,2023,5,Pre-Monsoon,6.46,Basalt (Jointed Massive),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_05,Vadgaon Nimbalkar Monitoring Well,Vadgaon Nimbalkar,Baramati,Pune,18.125,74.4167,2023-08-15,2023,8,Monsoon,4.53,Basalt (Jointed Massive),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_05,Vadgaon Nimbalkar Monitoring Well,Vadgaon Nimbalkar,Baramati,Pune,18.125,74.4167,2023-11-15,2023,11,Post-Monsoon,2.78,Basalt (Jointed Massive),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_05,Vadgaon Nimbalkar Monitoring Well,Vadgaon Nimbalkar,Baramati,Pune,18.125,74.4167,2024-01-15,2024,1,Winter/Rabi,4.81,Basalt (Jointed Massive),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_05,Vadgaon Nimbalkar Monitoring Well,Vadgaon Nimbalkar,Baramati,Pune,18.125,74.4167,2024-05-15,2024,5,Pre-Monsoon,5.02,Basalt (Jointed Massive),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_05,Vadgaon Nimbalkar Monitoring Well,Vadgaon Nimbalkar,Baramati,Pune,18.125,74.4167,2024-08-15,2024,8,Monsoon,2.07,Basalt (Jointed Massive),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_05,Vadgaon Nimbalkar Monitoring Well,Vadgaon Nimbalkar,Baramati,Pune,18.125,74.4167,2024-11-15,2024,11,Post-Monsoon,0.4,Basalt (Jointed Massive),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_06,Morgaon Monitoring Station,Morgaon,Baramati,Pune,18.2764,74.3167,2014-05-15,2014,5,Pre-Monsoon,15.05,Basalt (Fractured Basalt),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_06,Morgaon Monitoring Station,Morgaon,Baramati,Pune,18.2764,74.3167,2014-08-15,2014,8,Monsoon,12.11,Basalt (Fractured Basalt),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_06,Morgaon Monitoring Station,Morgaon,Baramati,Pune,18.2764,74.3167,2014-11-15,2014,11,Post-Monsoon,11.3,Basalt (Fractured Basalt),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_06,Morgaon Monitoring Station,Morgaon,Baramati,Pune,18.2764,74.3167,2015-01-15,2015,1,Winter/Rabi,12.62,Basalt (Fractured Basalt),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_06,Morgaon Monitoring Station,Morgaon,Baramati,Pune,18.2764,74.3167,2015-05-15,2015,5,Pre-Monsoon,14.69,Basalt (Fractured Basalt),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_06,Morgaon Monitoring Station,Morgaon,Baramati,Pune,18.2764,74.3167,2015-08-15,2015,8,Monsoon,13.39,Basalt (Fractured Basalt),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_06,Morgaon Monitoring Station,Morgaon,Baramati,Pune,18.2764,74.3167,2015-11-15,2015,11,Post-Monsoon,11.98,Basalt (Fractured Basalt),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_06,Morgaon Monitoring Station,Morgaon,Baramati,Pune,18.2764,74.3167,2016-01-15,2016,1,Winter/Rabi,13.46,Basalt (Fractured Basalt),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_06,Morgaon Monitoring Station,Morgaon,Baramati,Pune,18.2764,74.3167,2016-05-15,2016,5,Pre-Monsoon,13.59,Basalt (Fractured Basalt),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_06,Morgaon Monitoring Station,Morgaon,Baramati,Pune,18.2764,74.3167,2016-08-15,2016,8,Monsoon,11.17,Basalt (Fractured Basalt),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_06,Morgaon Monitoring Station,Morgaon,Baramati,Pune,18.2764,74.3167,2016-11-15,2016,11,Post-Monsoon,8.92,Basalt (Fractured Basalt),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_06,Morgaon Monitoring Station,Morgaon,Baramati,Pune,18.2764,74.3167,2017-01-15,2017,1,Winter/Rabi,10.78,Basalt (Fractured Basalt),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_06,Morgaon Monitoring Station,Morgaon,Baramati,Pune,18.2764,74.3167,2017-05-15,2017,5,Pre-Monsoon,14.27,Basalt (Fractured Basalt),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_06,Morgaon Monitoring Station,Morgaon,Baramati,Pune,18.2764,74.3167,2017-08-15,2017,8,Monsoon,11.82,Basalt (Fractured Basalt),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_06,Morgaon Monitoring Station,Morgaon,Baramati,Pune,18.2764,74.3167,2017-11-15,2017,11,Post-Monsoon,11.24,Basalt (Fractured Basalt),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_06,Morgaon Monitoring Station,Morgaon,Baramati,Pune,18.2764,74.3167,2018-01-15,2018,1,Winter/Rabi,13.23,Basalt (Fractured Basalt),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_06,Morgaon Monitoring Station,Morgaon,Baramati,Pune,18.2764,74.3167,2018-05-15,2018,5,Pre-Monsoon,13.94,Basalt (Fractured Basalt),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_06,Morgaon Monitoring Station,Morgaon,Baramati,Pune,18.2764,74.3167,2018-08-15,2018,8,Monsoon,12.25,Basalt (Fractured Basalt),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_06,Morgaon Monitoring Station,Morgaon,Baramati,Pune,18.2764,74.3167,2018-11-15,2018,11,Post-Monsoon,10.77,Basalt (Fractured Basalt),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_06,Morgaon Monitoring Station,Morgaon,Baramati,Pune,18.2764,74.3167,2019-01-15,2019,1,Winter/Rabi,12.83,Basalt (Fractured Basalt),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_06,Morgaon Monitoring Station,Morgaon,Baramati,Pune,18.2764,74.3167,2019-05-15,2019,5,Pre-Monsoon,12.81,Basalt (Fractured Basalt),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_06,Morgaon Monitoring Station,Morgaon,Baramati,Pune,18.2764,74.3167,2019-08-15,2019,8,Monsoon,9.4,Basalt (Fractured Basalt),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_06,Morgaon Monitoring Station,Morgaon,Baramati,Pune,18.2764,74.3167,2019-11-15,2019,11,Post-Monsoon,7.32,Basalt (Fractured Basalt),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_06,Morgaon Monitoring Station,Morgaon,Baramati,Pune,18.2764,74.3167,2020-01-15,2020,1,Winter/Rabi,9.38,Basalt (Fractured Basalt),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_06,Morgaon Monitoring Station,Morgaon,Baramati,Pune,18.2764,74.3167,2020-05-15,2020,5,Pre-Monsoon,12.89,Basalt (Fractured Basalt),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_06,Morgaon Monitoring Station,Morgaon,Baramati,Pune,18.2764,74.3167,2020-08-15,2020,8,Monsoon,9.66,Basalt (Fractured Basalt),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_06,Morgaon Monitoring Station,Morgaon,Baramati,Pune,18.2764,74.3167,2020-11-15,2020,11,Post-Monsoon,7.47,Basalt (Fractured Basalt),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_06,Morgaon Monitoring Station,Morgaon,Baramati,Pune,18.2764,74.3167,2021-01-15,2021,1,Winter/Rabi,9.07,Basalt (Fractured Basalt),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_06,Morgaon Monitoring Station,Morgaon,Baramati,Pune,18.2764,74.3167,2021-05-15,2021,5,Pre-Monsoon,14.46,Basalt (Fractured Basalt),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_06,Morgaon Monitoring Station,Morgaon,Baramati,Pune,18.2764,74.3167,2021-08-15,2021,8,Monsoon,11.83,Basalt (Fractured Basalt),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_06,Morgaon Monitoring Station,Morgaon,Baramati,Pune,18.2764,74.3167,2021-11-15,2021,11,Post-Monsoon,9.4,Basalt (Fractured Basalt),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_06,Morgaon Monitoring Station,Morgaon,Baramati,Pune,18.2764,74.3167,2022-01-15,2022,1,Winter/Rabi,11.48,Basalt (Fractured Basalt),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_06,Morgaon Monitoring Station,Morgaon,Baramati,Pune,18.2764,74.3167,2022-05-15,2022,5,Pre-Monsoon,14.1,Basalt (Fractured Basalt),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_06,Morgaon Monitoring Station,Morgaon,Baramati,Pune,18.2764,74.3167,2022-08-15,2022,8,Monsoon,11.16,Basalt (Fractured Basalt),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_06,Morgaon Monitoring Station,Morgaon,Baramati,Pune,18.2764,74.3167,2022-11-15,2022,11,Post-Monsoon,8.11,Basalt (Fractured Basalt),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_06,Morgaon Monitoring Station,Morgaon,Baramati,Pune,18.2764,74.3167,2023-01-15,2023,1,Winter/Rabi,9.76,Basalt (Fractured Basalt),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_06,Morgaon Monitoring Station,Morgaon,Baramati,Pune,18.2764,74.3167,2023-05-15,2023,5,Pre-Monsoon,14.88,Basalt (Fractured Basalt),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_06,Morgaon Monitoring Station,Morgaon,Baramati,Pune,18.2764,74.3167,2023-08-15,2023,8,Monsoon,12.54,Basalt (Fractured Basalt),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_06,Morgaon Monitoring Station,Morgaon,Baramati,Pune,18.2764,74.3167,2023-11-15,2023,11,Post-Monsoon,11.47,Basalt (Fractured Basalt),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_06,Morgaon Monitoring Station,Morgaon,Baramati,Pune,18.2764,74.3167,2024-01-15,2024,1,Winter/Rabi,13.5,Basalt (Fractured Basalt),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_06,Morgaon Monitoring Station,Morgaon,Baramati,Pune,18.2764,74.3167,2024-05-15,2024,5,Pre-Monsoon,13.25,Basalt (Fractured Basalt),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_06,Morgaon Monitoring Station,Morgaon,Baramati,Pune,18.2764,74.3167,2024-08-15,2024,8,Monsoon,10.36,Basalt (Fractured Basalt),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_06,Morgaon Monitoring Station,Morgaon,Baramati,Pune,18.2764,74.3167,2024-11-15,2024,11,Post-Monsoon,7.29,Basalt (Fractured Basalt),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_07,Pandare Station,Pandare,Baramati,Pune,18.1833,74.3833,2014-05-15,2014,5,Pre-Monsoon,9.62,Basalt (Weathered Zeolitic),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_07,Pandare Station,Pandare,Baramati,Pune,18.1833,74.3833,2014-08-15,2014,8,Monsoon,6.87,Basalt (Weathered Zeolitic),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_07,Pandare Station,Pandare,Baramati,Pune,18.1833,74.3833,2014-11-15,2014,11,Post-Monsoon,6.2,Basalt (Weathered Zeolitic),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_07,Pandare Station,Pandare,Baramati,Pune,18.1833,74.3833,2015-01-15,2015,1,Winter/Rabi,7.57,Basalt (Weathered Zeolitic),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_07,Pandare Station,Pandare,Baramati,Pune,18.1833,74.3833,2015-05-15,2015,5,Pre-Monsoon,10.3,Basalt (Weathered Zeolitic),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_07,Pandare Station,Pandare,Baramati,Pune,18.1833,74.3833,2015-08-15,2015,8,Monsoon,8.71,Basalt (Weathered Zeolitic),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_07,Pandare Station,Pandare,Baramati,Pune,18.1833,74.3833,2015-11-15,2015,11,Post-Monsoon,8.07,Basalt (Weathered Zeolitic),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_07,Pandare Station,Pandare,Baramati,Pune,18.1833,74.3833,2016-01-15,2016,1,Winter/Rabi,9.44,Basalt (Weathered Zeolitic),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_07,Pandare Station,Pandare,Baramati,Pune,18.1833,74.3833,2016-05-15,2016,5,Pre-Monsoon,9.94,Basalt (Weathered Zeolitic),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_07,Pandare Station,Pandare,Baramati,Pune,18.1833,74.3833,2016-08-15,2016,8,Monsoon,7.32,Basalt (Weathered Zeolitic),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_07,Pandare Station,Pandare,Baramati,Pune,18.1833,74.3833,2016-11-15,2016,11,Post-Monsoon,5.19,Basalt (Weathered Zeolitic),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_07,Pandare Station,Pandare,Baramati,Pune,18.1833,74.3833,2017-01-15,2017,1,Winter/Rabi,7.13,Basalt (Weathered Zeolitic),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_07,Pandare Station,Pandare,Baramati,Pune,18.1833,74.3833,2017-05-15,2017,5,Pre-Monsoon,9.93,Basalt (Weathered Zeolitic),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_07,Pandare Station,Pandare,Baramati,Pune,18.1833,74.3833,2017-08-15,2017,8,Monsoon,7.5,Basalt (Weathered Zeolitic),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_07,Pandare Station,Pandare,Baramati,Pune,18.1833,74.3833,2017-11-15,2017,11,Post-Monsoon,6.17,Basalt (Weathered Zeolitic),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_07,Pandare Station,Pandare,Baramati,Pune,18.1833,74.3833,2018-01-15,2018,1,Winter/Rabi,7.85,Basalt (Weathered Zeolitic),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_07,Pandare Station,Pandare,Baramati,Pune,18.1833,74.3833,2018-05-15,2018,5,Pre-Monsoon,10.4,Basalt (Weathered Zeolitic),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_07,Pandare Station,Pandare,Baramati,Pune,18.1833,74.3833,2018-08-15,2018,8,Monsoon,8.85,Basalt (Weathered Zeolitic),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_07,Pandare Station,Pandare,Baramati,Pune,18.1833,74.3833,2018-11-15,2018,11,Post-Monsoon,8.02,Basalt (Weathered Zeolitic),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_07,Pandare Station,Pandare,Baramati,Pune,18.1833,74.3833,2019-01-15,2019,1,Winter/Rabi,9.45,Basalt (Weathered Zeolitic),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_07,Pandare Station,Pandare,Baramati,Pune,18.1833,74.3833,2019-05-15,2019,5,Pre-Monsoon,9.58,Basalt (Weathered Zeolitic),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_07,Pandare Station,Pandare,Baramati,Pune,18.1833,74.3833,2019-08-15,2019,8,Monsoon,5.62,Basalt (Weathered Zeolitic),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_07,Pandare Station,Pandare,Baramati,Pune,18.1833,74.3833,2019-11-15,2019,11,Post-Monsoon,3.86,Basalt (Weathered Zeolitic),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_07,Pandare Station,Pandare,Baramati,Pune,18.1833,74.3833,2020-01-15,2020,1,Winter/Rabi,5.84,Basalt (Weathered Zeolitic),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_07,Pandare Station,Pandare,Baramati,Pune,18.1833,74.3833,2020-05-15,2020,5,Pre-Monsoon,9.09,Basalt (Weathered Zeolitic),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_07,Pandare Station,Pandare,Baramati,Pune,18.1833,74.3833,2020-08-15,2020,8,Monsoon,5.78,Basalt (Weathered Zeolitic),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_07,Pandare Station,Pandare,Baramati,Pune,18.1833,74.3833,2020-11-15,2020,11,Post-Monsoon,3.77,Basalt (Weathered Zeolitic),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_07,Pandare Station,Pandare,Baramati,Pune,18.1833,74.3833,2021-01-15,2021,1,Winter/Rabi,5.42,Basalt (Weathered Zeolitic),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_07,Pandare Station,Pandare,Baramati,Pune,18.1833,74.3833,2021-05-15,2021,5,Pre-Monsoon,9.11,Basalt (Weathered Zeolitic),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_07,Pandare Station,Pandare,Baramati,Pune,18.1833,74.3833,2021-08-15,2021,8,Monsoon,6.61,Basalt (Weathered Zeolitic),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_07,Pandare Station,Pandare,Baramati,Pune,18.1833,74.3833,2021-11-15,2021,11,Post-Monsoon,4.61,Basalt (Weathered Zeolitic),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_07,Pandare Station,Pandare,Baramati,Pune,18.1833,74.3833,2022-01-15,2022,1,Winter/Rabi,6.2,Basalt (Weathered Zeolitic),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_07,Pandare Station,Pandare,Baramati,Pune,18.1833,74.3833,2022-05-15,2022,5,Pre-Monsoon,9.21,Basalt (Weathered Zeolitic),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_07,Pandare Station,Pandare,Baramati,Pune,18.1833,74.3833,2022-08-15,2022,8,Monsoon,6.05,Basalt (Weathered Zeolitic),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_07,Pandare Station,Pandare,Baramati,Pune,18.1833,74.3833,2022-11-15,2022,11,Post-Monsoon,4.03,Basalt (Weathered Zeolitic),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_07,Pandare Station,Pandare,Baramati,Pune,18.1833,74.3833,2023-01-15,2023,1,Winter/Rabi,6.02,Basalt (Weathered Zeolitic),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_07,Pandare Station,Pandare,Baramati,Pune,18.1833,74.3833,2023-05-15,2023,5,Pre-Monsoon,9.64,Basalt (Weathered Zeolitic),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_07,Pandare Station,Pandare,Baramati,Pune,18.1833,74.3833,2023-08-15,2023,8,Monsoon,7.35,Basalt (Weathered Zeolitic),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_07,Pandare Station,Pandare,Baramati,Pune,18.1833,74.3833,2023-11-15,2023,11,Post-Monsoon,6.33,Basalt (Weathered Zeolitic),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_07,Pandare Station,Pandare,Baramati,Pune,18.1833,74.3833,2024-01-15,2024,1,Winter/Rabi,8.31,Basalt (Weathered Zeolitic),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_07,Pandare Station,Pandare,Baramati,Pune,18.1833,74.3833,2024-05-15,2024,5,Pre-Monsoon,9.22,Basalt (Weathered Zeolitic),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_07,Pandare Station,Pandare,Baramati,Pune,18.1833,74.3833,2024-08-15,2024,8,Monsoon,6.38,Basalt (Weathered Zeolitic),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_07,Pandare Station,Pandare,Baramati,Pune,18.1833,74.3833,2024-11-15,2024,11,Post-Monsoon,4.84,Basalt (Weathered Zeolitic),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_08,Murti Station,Murti,Baramati,Pune,18.2333,74.35,2014-05-15,2014,5,Pre-Monsoon,12.64,Basalt (Phreatic),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_08,Murti Station,Murti,Baramati,Pune,18.2333,74.35,2014-08-15,2014,8,Monsoon,10.2,Basalt (Phreatic),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_08,Murti Station,Murti,Baramati,Pune,18.2333,74.35,2014-11-15,2014,11,Post-Monsoon,8.57,Basalt (Phreatic),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_08,Murti Station,Murti,Baramati,Pune,18.2333,74.35,2015-01-15,2015,1,Winter/Rabi,10.7,Basalt (Phreatic),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_08,Murti Station,Murti,Baramati,Pune,18.2333,74.35,2015-05-15,2015,5,Pre-Monsoon,13.51,Basalt (Phreatic),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_08,Murti Station,Murti,Baramati,Pune,18.2333,74.35,2015-08-15,2015,8,Monsoon,12.13,Basalt (Phreatic),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_08,Murti Station,Murti,Baramati,Pune,18.2333,74.35,2015-11-15,2015,11,Post-Monsoon,11.24,Basalt (Phreatic),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_08,Murti Station,Murti,Baramati,Pune,18.2333,74.35,2016-01-15,2016,1,Winter/Rabi,13.05,Basalt (Phreatic),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_08,Murti Station,Murti,Baramati,Pune,18.2333,74.35,2016-05-15,2016,5,Pre-Monsoon,12.45,Basalt (Phreatic),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_08,Murti Station,Murti,Baramati,Pune,18.2333,74.35,2016-08-15,2016,8,Monsoon,9.73,Basalt (Phreatic),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_08,Murti Station,Murti,Baramati,Pune,18.2333,74.35,2016-11-15,2016,11,Post-Monsoon,8.15,Basalt (Phreatic),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_08,Murti Station,Murti,Baramati,Pune,18.2333,74.35,2017-01-15,2017,1,Winter/Rabi,9.91,Basalt (Phreatic),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_08,Murti Station,Murti,Baramati,Pune,18.2333,74.35,2017-05-15,2017,5,Pre-Monsoon,12.59,Basalt (Phreatic),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_08,Murti Station,Murti,Baramati,Pune,18.2333,74.35,2017-08-15,2017,8,Monsoon,10.52,Basalt (Phreatic),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_08,Murti Station,Murti,Baramati,Pune,18.2333,74.35,2017-11-15,2017,11,Post-Monsoon,8.52,Basalt (Phreatic),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_08,Murti Station,Murti,Baramati,Pune,18.2333,74.35,2018-01-15,2018,1,Winter/Rabi,10.95,Basalt (Phreatic),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_08,Murti Station,Murti,Baramati,Pune,18.2333,74.35,2018-05-15,2018,5,Pre-Monsoon,12.65,Basalt (Phreatic),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_08,Murti Station,Murti,Baramati,Pune,18.2333,74.35,2018-08-15,2018,8,Monsoon,10.54,Basalt (Phreatic),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_08,Murti Station,Murti,Baramati,Pune,18.2333,74.35,2018-11-15,2018,11,Post-Monsoon,10.12,Basalt (Phreatic),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_08,Murti Station,Murti,Baramati,Pune,18.2333,74.35,2019-01-15,2019,1,Winter/Rabi,12.16,Basalt (Phreatic),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_08,Murti Station,Murti,Baramati,Pune,18.2333,74.35,2019-05-15,2019,5,Pre-Monsoon,11.67,Basalt (Phreatic),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_08,Murti Station,Murti,Baramati,Pune,18.2333,74.35,2019-08-15,2019,8,Monsoon,8.48,Basalt (Phreatic),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_08,Murti Station,Murti,Baramati,Pune,18.2333,74.35,2019-11-15,2019,11,Post-Monsoon,6.0,Basalt (Phreatic),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_08,Murti Station,Murti,Baramati,Pune,18.2333,74.35,2020-01-15,2020,1,Winter/Rabi,7.53,Basalt (Phreatic),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_08,Murti Station,Murti,Baramati,Pune,18.2333,74.35,2020-05-15,2020,5,Pre-Monsoon,11.71,Basalt (Phreatic),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_08,Murti Station,Murti,Baramati,Pune,18.2333,74.35,2020-08-15,2020,8,Monsoon,8.38,Basalt (Phreatic),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_08,Murti Station,Murti,Baramati,Pune,18.2333,74.35,2020-11-15,2020,11,Post-Monsoon,6.8,Basalt (Phreatic),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_08,Murti Station,Murti,Baramati,Pune,18.2333,74.35,2021-01-15,2021,1,Winter/Rabi,8.56,Basalt (Phreatic),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_08,Murti Station,Murti,Baramati,Pune,18.2333,74.35,2021-05-15,2021,5,Pre-Monsoon,11.72,Basalt (Phreatic),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_08,Murti Station,Murti,Baramati,Pune,18.2333,74.35,2021-08-15,2021,8,Monsoon,8.87,Basalt (Phreatic),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_08,Murti Station,Murti,Baramati,Pune,18.2333,74.35,2021-11-15,2021,11,Post-Monsoon,7.24,Basalt (Phreatic),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_08,Murti Station,Murti,Baramati,Pune,18.2333,74.35,2022-01-15,2022,1,Winter/Rabi,8.87,Basalt (Phreatic),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_08,Murti Station,Murti,Baramati,Pune,18.2333,74.35,2022-05-15,2022,5,Pre-Monsoon,11.22,Basalt (Phreatic),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_08,Murti Station,Murti,Baramati,Pune,18.2333,74.35,2022-08-15,2022,8,Monsoon,8.04,Basalt (Phreatic),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_08,Murti Station,Murti,Baramati,Pune,18.2333,74.35,2022-11-15,2022,11,Post-Monsoon,5.85,Basalt (Phreatic),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_08,Murti Station,Murti,Baramati,Pune,18.2333,74.35,2023-01-15,2023,1,Winter/Rabi,7.5,Basalt (Phreatic),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_08,Murti Station,Murti,Baramati,Pune,18.2333,74.35,2023-05-15,2023,5,Pre-Monsoon,12.49,Basalt (Phreatic),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_08,Murti Station,Murti,Baramati,Pune,18.2333,74.35,2023-08-15,2023,8,Monsoon,10.43,Basalt (Phreatic),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_08,Murti Station,Murti,Baramati,Pune,18.2333,74.35,2023-11-15,2023,11,Post-Monsoon,8.41,Basalt (Phreatic),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_08,Murti Station,Murti,Baramati,Pune,18.2333,74.35,2024-01-15,2024,1,Winter/Rabi,9.79,Basalt (Phreatic),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_08,Murti Station,Murti,Baramati,Pune,18.2333,74.35,2024-05-15,2024,5,Pre-Monsoon,11.64,Basalt (Phreatic),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_08,Murti Station,Murti,Baramati,Pune,18.2333,74.35,2024-08-15,2024,8,Monsoon,8.7,Basalt (Phreatic),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_08,Murti Station,Murti,Baramati,Pune,18.2333,74.35,2024-11-15,2024,11,Post-Monsoon,6.92,Basalt (Phreatic),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_09,Sangavi Station,Sangavi,Baramati,Pune,18.0833,74.4667,2014-05-15,2014,5,Pre-Monsoon,5.47,Basalt (Weathered),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_09,Sangavi Station,Sangavi,Baramati,Pune,18.0833,74.4667,2014-08-15,2014,8,Monsoon,3.05,Basalt (Weathered),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_09,Sangavi Station,Sangavi,Baramati,Pune,18.0833,74.4667,2014-11-15,2014,11,Post-Monsoon,1.47,Basalt (Weathered),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_09,Sangavi Station,Sangavi,Baramati,Pune,18.0833,74.4667,2015-01-15,2015,1,Winter/Rabi,2.97,Basalt (Weathered),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_09,Sangavi Station,Sangavi,Baramati,Pune,18.0833,74.4667,2015-05-15,2015,5,Pre-Monsoon,5.87,Basalt (Weathered),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_09,Sangavi Station,Sangavi,Baramati,Pune,18.0833,74.4667,2015-08-15,2015,8,Monsoon,4.16,Basalt (Weathered),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_09,Sangavi Station,Sangavi,Baramati,Pune,18.0833,74.4667,2015-11-15,2015,11,Post-Monsoon,3.25,Basalt (Weathered),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_09,Sangavi Station,Sangavi,Baramati,Pune,18.0833,74.4667,2016-01-15,2016,1,Winter/Rabi,4.8,Basalt (Weathered),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_09,Sangavi Station,Sangavi,Baramati,Pune,18.0833,74.4667,2016-05-15,2016,5,Pre-Monsoon,5.08,Basalt (Weathered),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_09,Sangavi Station,Sangavi,Baramati,Pune,18.0833,74.4667,2016-08-15,2016,8,Monsoon,2.91,Basalt (Weathered),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_09,Sangavi Station,Sangavi,Baramati,Pune,18.0833,74.4667,2016-11-15,2016,11,Post-Monsoon,0.63,Basalt (Weathered),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_09,Sangavi Station,Sangavi,Baramati,Pune,18.0833,74.4667,2017-01-15,2017,1,Winter/Rabi,2.55,Basalt (Weathered),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_09,Sangavi Station,Sangavi,Baramati,Pune,18.0833,74.4667,2017-05-15,2017,5,Pre-Monsoon,5.53,Basalt (Weathered),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_09,Sangavi Station,Sangavi,Baramati,Pune,18.0833,74.4667,2017-08-15,2017,8,Monsoon,3.16,Basalt (Weathered),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_09,Sangavi Station,Sangavi,Baramati,Pune,18.0833,74.4667,2017-11-15,2017,11,Post-Monsoon,1.83,Basalt (Weathered),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_09,Sangavi Station,Sangavi,Baramati,Pune,18.0833,74.4667,2018-01-15,2018,1,Winter/Rabi,3.63,Basalt (Weathered),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_09,Sangavi Station,Sangavi,Baramati,Pune,18.0833,74.4667,2018-05-15,2018,5,Pre-Monsoon,5.79,Basalt (Weathered),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_09,Sangavi Station,Sangavi,Baramati,Pune,18.0833,74.4667,2018-08-15,2018,8,Monsoon,3.81,Basalt (Weathered),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_09,Sangavi Station,Sangavi,Baramati,Pune,18.0833,74.4667,2018-11-15,2018,11,Post-Monsoon,2.86,Basalt (Weathered),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_09,Sangavi Station,Sangavi,Baramati,Pune,18.0833,74.4667,2019-01-15,2019,1,Winter/Rabi,4.81,Basalt (Weathered),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_09,Sangavi Station,Sangavi,Baramati,Pune,18.0833,74.4667,2019-05-15,2019,5,Pre-Monsoon,4.71,Basalt (Weathered),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_09,Sangavi Station,Sangavi,Baramati,Pune,18.0833,74.4667,2019-08-15,2019,8,Monsoon,1.62,Basalt (Weathered),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_09,Sangavi Station,Sangavi,Baramati,Pune,18.0833,74.4667,2019-11-15,2019,11,Post-Monsoon,0.4,Basalt (Weathered),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_09,Sangavi Station,Sangavi,Baramati,Pune,18.0833,74.4667,2020-01-15,2020,1,Winter/Rabi,1.97,Basalt (Weathered),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_09,Sangavi Station,Sangavi,Baramati,Pune,18.0833,74.4667,2020-05-15,2020,5,Pre-Monsoon,4.72,Basalt (Weathered),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_09,Sangavi Station,Sangavi,Baramati,Pune,18.0833,74.4667,2020-08-15,2020,8,Monsoon,1.65,Basalt (Weathered),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_09,Sangavi Station,Sangavi,Baramati,Pune,18.0833,74.4667,2020-11-15,2020,11,Post-Monsoon,0.4,Basalt (Weathered),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_09,Sangavi Station,Sangavi,Baramati,Pune,18.0833,74.4667,2021-01-15,2021,1,Winter/Rabi,1.96,Basalt (Weathered),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_09,Sangavi Station,Sangavi,Baramati,Pune,18.0833,74.4667,2021-05-15,2021,5,Pre-Monsoon,4.41,Basalt (Weathered),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_09,Sangavi Station,Sangavi,Baramati,Pune,18.0833,74.4667,2021-08-15,2021,8,Monsoon,1.48,Basalt (Weathered),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_09,Sangavi Station,Sangavi,Baramati,Pune,18.0833,74.4667,2021-11-15,2021,11,Post-Monsoon,0.4,Basalt (Weathered),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_09,Sangavi Station,Sangavi,Baramati,Pune,18.0833,74.4667,2022-01-15,2022,1,Winter/Rabi,2.04,Basalt (Weathered),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_09,Sangavi Station,Sangavi,Baramati,Pune,18.0833,74.4667,2022-05-15,2022,5,Pre-Monsoon,3.95,Basalt (Weathered),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_09,Sangavi Station,Sangavi,Baramati,Pune,18.0833,74.4667,2022-08-15,2022,8,Monsoon,0.75,Basalt (Weathered),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_09,Sangavi Station,Sangavi,Baramati,Pune,18.0833,74.4667,2022-11-15,2022,11,Post-Monsoon,0.4,Basalt (Weathered),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_09,Sangavi Station,Sangavi,Baramati,Pune,18.0833,74.4667,2023-01-15,2023,1,Winter/Rabi,2.76,Basalt (Weathered),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_09,Sangavi Station,Sangavi,Baramati,Pune,18.0833,74.4667,2023-05-15,2023,5,Pre-Monsoon,5.76,Basalt (Weathered),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_09,Sangavi Station,Sangavi,Baramati,Pune,18.0833,74.4667,2023-08-15,2023,8,Monsoon,3.46,Basalt (Weathered),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_09,Sangavi Station,Sangavi,Baramati,Pune,18.0833,74.4667,2023-11-15,2023,11,Post-Monsoon,1.88,Basalt (Weathered),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_09,Sangavi Station,Sangavi,Baramati,Pune,18.0833,74.4667,2024-01-15,2024,1,Winter/Rabi,3.83,Basalt (Weathered),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_09,Sangavi Station,Sangavi,Baramati,Pune,18.0833,74.4667,2024-05-15,2024,5,Pre-Monsoon,4.1,Basalt (Weathered),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_09,Sangavi Station,Sangavi,Baramati,Pune,18.0833,74.4667,2024-08-15,2024,8,Monsoon,1.77,Basalt (Weathered),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_09,Sangavi Station,Sangavi,Baramati,Pune,18.0833,74.4667,2024-11-15,2024,11,Post-Monsoon,0.4,Basalt (Weathered),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_10,Shirsufal Station,Shirsufal,Baramati,Pune,18.3,74.5667,2014-05-15,2014,5,Pre-Monsoon,12.14,Basalt (Vesicular),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_10,Shirsufal Station,Shirsufal,Baramati,Pune,18.3,74.5667,2014-08-15,2014,8,Monsoon,10.17,Basalt (Vesicular),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_10,Shirsufal Station,Shirsufal,Baramati,Pune,18.3,74.5667,2014-11-15,2014,11,Post-Monsoon,8.11,Basalt (Vesicular),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_10,Shirsufal Station,Shirsufal,Baramati,Pune,18.3,74.5667,2015-01-15,2015,1,Winter/Rabi,10.28,Basalt (Vesicular),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_10,Shirsufal Station,Shirsufal,Baramati,Pune,18.3,74.5667,2015-05-15,2015,5,Pre-Monsoon,12.94,Basalt (Vesicular),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_10,Shirsufal Station,Shirsufal,Baramati,Pune,18.3,74.5667,2015-08-15,2015,8,Monsoon,11.14,Basalt (Vesicular),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_10,Shirsufal Station,Shirsufal,Baramati,Pune,18.3,74.5667,2015-11-15,2015,11,Post-Monsoon,10.21,Basalt (Vesicular),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_10,Shirsufal Station,Shirsufal,Baramati,Pune,18.3,74.5667,2016-01-15,2016,1,Winter/Rabi,12.02,Basalt (Vesicular),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_10,Shirsufal Station,Shirsufal,Baramati,Pune,18.3,74.5667,2016-05-15,2016,5,Pre-Monsoon,12.39,Basalt (Vesicular),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_10,Shirsufal Station,Shirsufal,Baramati,Pune,18.3,74.5667,2016-08-15,2016,8,Monsoon,9.95,Basalt (Vesicular),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_10,Shirsufal Station,Shirsufal,Baramati,Pune,18.3,74.5667,2016-11-15,2016,11,Post-Monsoon,7.61,Basalt (Vesicular),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_10,Shirsufal Station,Shirsufal,Baramati,Pune,18.3,74.5667,2017-01-15,2017,1,Winter/Rabi,9.37,Basalt (Vesicular),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_10,Shirsufal Station,Shirsufal,Baramati,Pune,18.3,74.5667,2017-05-15,2017,5,Pre-Monsoon,13.0,Basalt (Vesicular),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_10,Shirsufal Station,Shirsufal,Baramati,Pune,18.3,74.5667,2017-08-15,2017,8,Monsoon,10.9,Basalt (Vesicular),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_10,Shirsufal Station,Shirsufal,Baramati,Pune,18.3,74.5667,2017-11-15,2017,11,Post-Monsoon,9.47,Basalt (Vesicular),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_10,Shirsufal Station,Shirsufal,Baramati,Pune,18.3,74.5667,2018-01-15,2018,1,Winter/Rabi,10.93,Basalt (Vesicular),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_10,Shirsufal Station,Shirsufal,Baramati,Pune,18.3,74.5667,2018-05-15,2018,5,Pre-Monsoon,12.84,Basalt (Vesicular),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_10,Shirsufal Station,Shirsufal,Baramati,Pune,18.3,74.5667,2018-08-15,2018,8,Monsoon,11.47,Basalt (Vesicular),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_10,Shirsufal Station,Shirsufal,Baramati,Pune,18.3,74.5667,2018-11-15,2018,11,Post-Monsoon,10.02,Basalt (Vesicular),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_10,Shirsufal Station,Shirsufal,Baramati,Pune,18.3,74.5667,2019-01-15,2019,1,Winter/Rabi,11.6,Basalt (Vesicular),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_10,Shirsufal Station,Shirsufal,Baramati,Pune,18.3,74.5667,2019-05-15,2019,5,Pre-Monsoon,12.45,Basalt (Vesicular),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_10,Shirsufal Station,Shirsufal,Baramati,Pune,18.3,74.5667,2019-08-15,2019,8,Monsoon,9.11,Basalt (Vesicular),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_10,Shirsufal Station,Shirsufal,Baramati,Pune,18.3,74.5667,2019-11-15,2019,11,Post-Monsoon,7.19,Basalt (Vesicular),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_10,Shirsufal Station,Shirsufal,Baramati,Pune,18.3,74.5667,2020-01-15,2020,1,Winter/Rabi,9.01,Basalt (Vesicular),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_10,Shirsufal Station,Shirsufal,Baramati,Pune,18.3,74.5667,2020-05-15,2020,5,Pre-Monsoon,12.9,Basalt (Vesicular),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_10,Shirsufal Station,Shirsufal,Baramati,Pune,18.3,74.5667,2020-08-15,2020,8,Monsoon,10.3,Basalt (Vesicular),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_10,Shirsufal Station,Shirsufal,Baramati,Pune,18.3,74.5667,2020-11-15,2020,11,Post-Monsoon,7.56,Basalt (Vesicular),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_10,Shirsufal Station,Shirsufal,Baramati,Pune,18.3,74.5667,2021-01-15,2021,1,Winter/Rabi,9.65,Basalt (Vesicular),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_10,Shirsufal Station,Shirsufal,Baramati,Pune,18.3,74.5667,2021-05-15,2021,5,Pre-Monsoon,12.71,Basalt (Vesicular),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_10,Shirsufal Station,Shirsufal,Baramati,Pune,18.3,74.5667,2021-08-15,2021,8,Monsoon,10.37,Basalt (Vesicular),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_10,Shirsufal Station,Shirsufal,Baramati,Pune,18.3,74.5667,2021-11-15,2021,11,Post-Monsoon,7.75,Basalt (Vesicular),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_10,Shirsufal Station,Shirsufal,Baramati,Pune,18.3,74.5667,2022-01-15,2022,1,Winter/Rabi,9.76,Basalt (Vesicular),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_10,Shirsufal Station,Shirsufal,Baramati,Pune,18.3,74.5667,2022-05-15,2022,5,Pre-Monsoon,12.37,Basalt (Vesicular),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_10,Shirsufal Station,Shirsufal,Baramati,Pune,18.3,74.5667,2022-08-15,2022,8,Monsoon,8.59,Basalt (Vesicular),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_10,Shirsufal Station,Shirsufal,Baramati,Pune,18.3,74.5667,2022-11-15,2022,11,Post-Monsoon,6.5,Basalt (Vesicular),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_10,Shirsufal Station,Shirsufal,Baramati,Pune,18.3,74.5667,2023-01-15,2023,1,Winter/Rabi,7.69,Basalt (Vesicular),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_10,Shirsufal Station,Shirsufal,Baramati,Pune,18.3,74.5667,2023-05-15,2023,5,Pre-Monsoon,12.97,Basalt (Vesicular),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_10,Shirsufal Station,Shirsufal,Baramati,Pune,18.3,74.5667,2023-08-15,2023,8,Monsoon,11.06,Basalt (Vesicular),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_10,Shirsufal Station,Shirsufal,Baramati,Pune,18.3,74.5667,2023-11-15,2023,11,Post-Monsoon,9.93,Basalt (Vesicular),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_10,Shirsufal Station,Shirsufal,Baramati,Pune,18.3,74.5667,2024-01-15,2024,1,Winter/Rabi,11.75,Basalt (Vesicular),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_10,Shirsufal Station,Shirsufal,Baramati,Pune,18.3,74.5667,2024-05-15,2024,5,Pre-Monsoon,12.98,Basalt (Vesicular),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_10,Shirsufal Station,Shirsufal,Baramati,Pune,18.3,74.5667,2024-08-15,2024,8,Monsoon,9.69,Basalt (Vesicular),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_10,Shirsufal Station,Shirsufal,Baramati,Pune,18.3,74.5667,2024-11-15,2024,11,Post-Monsoon,7.55,Basalt (Vesicular),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_11,Supe Station,Supe,Baramati,Pune,18.3333,74.3833,2014-05-15,2014,5,Pre-Monsoon,14.88,Basalt (Fractured),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_11,Supe Station,Supe,Baramati,Pune,18.3333,74.3833,2014-08-15,2014,8,Monsoon,12.5,Basalt (Fractured),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_11,Supe Station,Supe,Baramati,Pune,18.3333,74.3833,2014-11-15,2014,11,Post-Monsoon,10.17,Basalt (Fractured),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_11,Supe Station,Supe,Baramati,Pune,18.3333,74.3833,2015-01-15,2015,1,Winter/Rabi,11.94,Basalt (Fractured),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_11,Supe Station,Supe,Baramati,Pune,18.3333,74.3833,2015-05-15,2015,5,Pre-Monsoon,14.95,Basalt (Fractured),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_11,Supe Station,Supe,Baramati,Pune,18.3333,74.3833,2015-08-15,2015,8,Monsoon,13.53,Basalt (Fractured),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_11,Supe Station,Supe,Baramati,Pune,18.3333,74.3833,2015-11-15,2015,11,Post-Monsoon,12.35,Basalt (Fractured),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_11,Supe Station,Supe,Baramati,Pune,18.3333,74.3833,2016-01-15,2016,1,Winter/Rabi,13.87,Basalt (Fractured),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_11,Supe Station,Supe,Baramati,Pune,18.3333,74.3833,2016-05-15,2016,5,Pre-Monsoon,14.27,Basalt (Fractured),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_11,Supe Station,Supe,Baramati,Pune,18.3333,74.3833,2016-08-15,2016,8,Monsoon,11.33,Basalt (Fractured),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_11,Supe Station,Supe,Baramati,Pune,18.3333,74.3833,2016-11-15,2016,11,Post-Monsoon,9.84,Basalt (Fractured),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_11,Supe Station,Supe,Baramati,Pune,18.3333,74.3833,2017-01-15,2017,1,Winter/Rabi,11.93,Basalt (Fractured),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_11,Supe Station,Supe,Baramati,Pune,18.3333,74.3833,2017-05-15,2017,5,Pre-Monsoon,14.46,Basalt (Fractured),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_11,Supe Station,Supe,Baramati,Pune,18.3333,74.3833,2017-08-15,2017,8,Monsoon,12.36,Basalt (Fractured),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_11,Supe Station,Supe,Baramati,Pune,18.3333,74.3833,2017-11-15,2017,11,Post-Monsoon,10.49,Basalt (Fractured),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_11,Supe Station,Supe,Baramati,Pune,18.3333,74.3833,2018-01-15,2018,1,Winter/Rabi,12.05,Basalt (Fractured),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_11,Supe Station,Supe,Baramati,Pune,18.3333,74.3833,2018-05-15,2018,5,Pre-Monsoon,15.31,Basalt (Fractured),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_11,Supe Station,Supe,Baramati,Pune,18.3333,74.3833,2018-08-15,2018,8,Monsoon,13.25,Basalt (Fractured),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_11,Supe Station,Supe,Baramati,Pune,18.3333,74.3833,2018-11-15,2018,11,Post-Monsoon,12.18,Basalt (Fractured),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_11,Supe Station,Supe,Baramati,Pune,18.3333,74.3833,2019-01-15,2019,1,Winter/Rabi,13.62,Basalt (Fractured),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_11,Supe Station,Supe,Baramati,Pune,18.3333,74.3833,2019-05-15,2019,5,Pre-Monsoon,14.51,Basalt (Fractured),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_11,Supe Station,Supe,Baramati,Pune,18.3333,74.3833,2019-08-15,2019,8,Monsoon,11.15,Basalt (Fractured),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_11,Supe Station,Supe,Baramati,Pune,18.3333,74.3833,2019-11-15,2019,11,Post-Monsoon,8.6,Basalt (Fractured),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_11,Supe Station,Supe,Baramati,Pune,18.3333,74.3833,2020-01-15,2020,1,Winter/Rabi,10.46,Basalt (Fractured),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_11,Supe Station,Supe,Baramati,Pune,18.3333,74.3833,2020-05-15,2020,5,Pre-Monsoon,13.93,Basalt (Fractured),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_11,Supe Station,Supe,Baramati,Pune,18.3333,74.3833,2020-08-15,2020,8,Monsoon,10.74,Basalt (Fractured),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_11,Supe Station,Supe,Baramati,Pune,18.3333,74.3833,2020-11-15,2020,11,Post-Monsoon,8.89,Basalt (Fractured),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_11,Supe Station,Supe,Baramati,Pune,18.3333,74.3833,2021-01-15,2021,1,Winter/Rabi,10.92,Basalt (Fractured),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_11,Supe Station,Supe,Baramati,Pune,18.3333,74.3833,2021-05-15,2021,5,Pre-Monsoon,14.14,Basalt (Fractured),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_11,Supe Station,Supe,Baramati,Pune,18.3333,74.3833,2021-08-15,2021,8,Monsoon,11.22,Basalt (Fractured),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_11,Supe Station,Supe,Baramati,Pune,18.3333,74.3833,2021-11-15,2021,11,Post-Monsoon,9.42,Basalt (Fractured),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_11,Supe Station,Supe,Baramati,Pune,18.3333,74.3833,2022-01-15,2022,1,Winter/Rabi,10.53,Basalt (Fractured),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_11,Supe Station,Supe,Baramati,Pune,18.3333,74.3833,2022-05-15,2022,5,Pre-Monsoon,13.24,Basalt (Fractured),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_11,Supe Station,Supe,Baramati,Pune,18.3333,74.3833,2022-08-15,2022,8,Monsoon,10.4,Basalt (Fractured),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_11,Supe Station,Supe,Baramati,Pune,18.3333,74.3833,2022-11-15,2022,11,Post-Monsoon,8.36,Basalt (Fractured),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_11,Supe Station,Supe,Baramati,Pune,18.3333,74.3833,2023-01-15,2023,1,Winter/Rabi,10.09,Basalt (Fractured),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_11,Supe Station,Supe,Baramati,Pune,18.3333,74.3833,2023-05-15,2023,5,Pre-Monsoon,15.21,Basalt (Fractured),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_11,Supe Station,Supe,Baramati,Pune,18.3333,74.3833,2023-08-15,2023,8,Monsoon,13.18,Basalt (Fractured),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_11,Supe Station,Supe,Baramati,Pune,18.3333,74.3833,2023-11-15,2023,11,Post-Monsoon,12.72,Basalt (Fractured),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_11,Supe Station,Supe,Baramati,Pune,18.3333,74.3833,2024-01-15,2024,1,Winter/Rabi,14.86,Basalt (Fractured),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_11,Supe Station,Supe,Baramati,Pune,18.3333,74.3833,2024-05-15,2024,5,Pre-Monsoon,14.17,Basalt (Fractured),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_11,Supe Station,Supe,Baramati,Pune,18.3333,74.3833,2024-08-15,2024,8,Monsoon,11.01,Basalt (Fractured),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_11,Supe Station,Supe,Baramati,Pune,18.3333,74.3833,2024-11-15,2024,11,Post-Monsoon,8.78,Basalt (Fractured),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_12,Dhumalwadi Station,Dhumalwadi,Baramati,Pune,18.2167,74.45,2014-05-15,2014,5,Pre-Monsoon,10.72,Basalt (Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_12,Dhumalwadi Station,Dhumalwadi,Baramati,Pune,18.2167,74.45,2014-08-15,2014,8,Monsoon,7.92,Basalt (Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_12,Dhumalwadi Station,Dhumalwadi,Baramati,Pune,18.2167,74.45,2014-11-15,2014,11,Post-Monsoon,6.5,Basalt (Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_12,Dhumalwadi Station,Dhumalwadi,Baramati,Pune,18.2167,74.45,2015-01-15,2015,1,Winter/Rabi,7.98,Basalt (Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_12,Dhumalwadi Station,Dhumalwadi,Baramati,Pune,18.2167,74.45,2015-05-15,2015,5,Pre-Monsoon,12.45,Basalt (Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_12,Dhumalwadi Station,Dhumalwadi,Baramati,Pune,18.2167,74.45,2015-08-15,2015,8,Monsoon,11.09,Basalt (Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_12,Dhumalwadi Station,Dhumalwadi,Baramati,Pune,18.2167,74.45,2015-11-15,2015,11,Post-Monsoon,9.72,Basalt (Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_12,Dhumalwadi Station,Dhumalwadi,Baramati,Pune,18.2167,74.45,2016-01-15,2016,1,Winter/Rabi,11.96,Basalt (Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_12,Dhumalwadi Station,Dhumalwadi,Baramati,Pune,18.2167,74.45,2016-05-15,2016,5,Pre-Monsoon,10.81,Basalt (Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_12,Dhumalwadi Station,Dhumalwadi,Baramati,Pune,18.2167,74.45,2016-08-15,2016,8,Monsoon,7.93,Basalt (Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_12,Dhumalwadi Station,Dhumalwadi,Baramati,Pune,18.2167,74.45,2016-11-15,2016,11,Post-Monsoon,6.93,Basalt (Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_12,Dhumalwadi Station,Dhumalwadi,Baramati,Pune,18.2167,74.45,2017-01-15,2017,1,Winter/Rabi,8.89,Basalt (Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_12,Dhumalwadi Station,Dhumalwadi,Baramati,Pune,18.2167,74.45,2017-05-15,2017,5,Pre-Monsoon,10.74,Basalt (Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_12,Dhumalwadi Station,Dhumalwadi,Baramati,Pune,18.2167,74.45,2017-08-15,2017,8,Monsoon,8.43,Basalt (Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_12,Dhumalwadi Station,Dhumalwadi,Baramati,Pune,18.2167,74.45,2017-11-15,2017,11,Post-Monsoon,6.65,Basalt (Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_12,Dhumalwadi Station,Dhumalwadi,Baramati,Pune,18.2167,74.45,2018-01-15,2018,1,Winter/Rabi,8.04,Basalt (Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_12,Dhumalwadi Station,Dhumalwadi,Baramati,Pune,18.2167,74.45,2018-05-15,2018,5,Pre-Monsoon,12.02,Basalt (Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_12,Dhumalwadi Station,Dhumalwadi,Baramati,Pune,18.2167,74.45,2018-08-15,2018,8,Monsoon,10.84,Basalt (Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_12,Dhumalwadi Station,Dhumalwadi,Baramati,Pune,18.2167,74.45,2018-11-15,2018,11,Post-Monsoon,8.59,Basalt (Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_12,Dhumalwadi Station,Dhumalwadi,Baramati,Pune,18.2167,74.45,2019-01-15,2019,1,Winter/Rabi,10.56,Basalt (Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_12,Dhumalwadi Station,Dhumalwadi,Baramati,Pune,18.2167,74.45,2019-05-15,2019,5,Pre-Monsoon,9.76,Basalt (Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_12,Dhumalwadi Station,Dhumalwadi,Baramati,Pune,18.2167,74.45,2019-08-15,2019,8,Monsoon,6.24,Basalt (Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_12,Dhumalwadi Station,Dhumalwadi,Baramati,Pune,18.2167,74.45,2019-11-15,2019,11,Post-Monsoon,3.88,Basalt (Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_12,Dhumalwadi Station,Dhumalwadi,Baramati,Pune,18.2167,74.45,2020-01-15,2020,1,Winter/Rabi,5.42,Basalt (Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_12,Dhumalwadi Station,Dhumalwadi,Baramati,Pune,18.2167,74.45,2020-05-15,2020,5,Pre-Monsoon,10.29,Basalt (Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_12,Dhumalwadi Station,Dhumalwadi,Baramati,Pune,18.2167,74.45,2020-08-15,2020,8,Monsoon,6.92,Basalt (Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_12,Dhumalwadi Station,Dhumalwadi,Baramati,Pune,18.2167,74.45,2020-11-15,2020,11,Post-Monsoon,5.13,Basalt (Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_12,Dhumalwadi Station,Dhumalwadi,Baramati,Pune,18.2167,74.45,2021-01-15,2021,1,Winter/Rabi,6.91,Basalt (Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_12,Dhumalwadi Station,Dhumalwadi,Baramati,Pune,18.2167,74.45,2021-05-15,2021,5,Pre-Monsoon,10.55,Basalt (Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_12,Dhumalwadi Station,Dhumalwadi,Baramati,Pune,18.2167,74.45,2021-08-15,2021,8,Monsoon,7.53,Basalt (Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_12,Dhumalwadi Station,Dhumalwadi,Baramati,Pune,18.2167,74.45,2021-11-15,2021,11,Post-Monsoon,5.73,Basalt (Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_12,Dhumalwadi Station,Dhumalwadi,Baramati,Pune,18.2167,74.45,2022-01-15,2022,1,Winter/Rabi,7.76,Basalt (Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_12,Dhumalwadi Station,Dhumalwadi,Baramati,Pune,18.2167,74.45,2022-05-15,2022,5,Pre-Monsoon,10.35,Basalt (Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_12,Dhumalwadi Station,Dhumalwadi,Baramati,Pune,18.2167,74.45,2022-08-15,2022,8,Monsoon,6.81,Basalt (Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_12,Dhumalwadi Station,Dhumalwadi,Baramati,Pune,18.2167,74.45,2022-11-15,2022,11,Post-Monsoon,4.92,Basalt (Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_12,Dhumalwadi Station,Dhumalwadi,Baramati,Pune,18.2167,74.45,2023-01-15,2023,1,Winter/Rabi,6.95,Basalt (Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_12,Dhumalwadi Station,Dhumalwadi,Baramati,Pune,18.2167,74.45,2023-05-15,2023,5,Pre-Monsoon,10.61,Basalt (Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_12,Dhumalwadi Station,Dhumalwadi,Baramati,Pune,18.2167,74.45,2023-08-15,2023,8,Monsoon,8.65,Basalt (Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_12,Dhumalwadi Station,Dhumalwadi,Baramati,Pune,18.2167,74.45,2023-11-15,2023,11,Post-Monsoon,6.81,Basalt (Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_12,Dhumalwadi Station,Dhumalwadi,Baramati,Pune,18.2167,74.45,2024-01-15,2024,1,Winter/Rabi,8.78,Basalt (Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_12,Dhumalwadi Station,Dhumalwadi,Baramati,Pune,18.2167,74.45,2024-05-15,2024,5,Pre-Monsoon,10.22,Basalt (Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_12,Dhumalwadi Station,Dhumalwadi,Baramati,Pune,18.2167,74.45,2024-08-15,2024,8,Monsoon,6.8,Basalt (Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_12,Dhumalwadi Station,Dhumalwadi,Baramati,Pune,18.2167,74.45,2024-11-15,2024,11,Post-Monsoon,4.82,Basalt (Weathered),Dug Well,CGWB National Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_13,Baburdi Station,Baburdi,Baramati,Pune,18.2667,74.5333,2014-05-15,2014,5,Pre-Monsoon,9.43,Basalt (Phreatic),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_13,Baburdi Station,Baburdi,Baramati,Pune,18.2667,74.5333,2014-08-15,2014,8,Monsoon,6.78,Basalt (Phreatic),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_13,Baburdi Station,Baburdi,Baramati,Pune,18.2667,74.5333,2014-11-15,2014,11,Post-Monsoon,5.66,Basalt (Phreatic),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_13,Baburdi Station,Baburdi,Baramati,Pune,18.2667,74.5333,2015-01-15,2015,1,Winter/Rabi,6.96,Basalt (Phreatic),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_13,Baburdi Station,Baburdi,Baramati,Pune,18.2667,74.5333,2015-05-15,2015,5,Pre-Monsoon,10.05,Basalt (Phreatic),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_13,Baburdi Station,Baburdi,Baramati,Pune,18.2667,74.5333,2015-08-15,2015,8,Monsoon,8.06,Basalt (Phreatic),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_13,Baburdi Station,Baburdi,Baramati,Pune,18.2667,74.5333,2015-11-15,2015,11,Post-Monsoon,7.09,Basalt (Phreatic),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_13,Baburdi Station,Baburdi,Baramati,Pune,18.2667,74.5333,2016-01-15,2016,1,Winter/Rabi,8.9,Basalt (Phreatic),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_13,Baburdi Station,Baburdi,Baramati,Pune,18.2667,74.5333,2016-05-15,2016,5,Pre-Monsoon,8.73,Basalt (Phreatic),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_13,Baburdi Station,Baburdi,Baramati,Pune,18.2667,74.5333,2016-08-15,2016,8,Monsoon,5.99,Basalt (Phreatic),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_13,Baburdi Station,Baburdi,Baramati,Pune,18.2667,74.5333,2016-11-15,2016,11,Post-Monsoon,4.67,Basalt (Phreatic),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_13,Baburdi Station,Baburdi,Baramati,Pune,18.2667,74.5333,2017-01-15,2017,1,Winter/Rabi,6.3,Basalt (Phreatic),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_13,Baburdi Station,Baburdi,Baramati,Pune,18.2667,74.5333,2017-05-15,2017,5,Pre-Monsoon,9.78,Basalt (Phreatic),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_13,Baburdi Station,Baburdi,Baramati,Pune,18.2667,74.5333,2017-08-15,2017,8,Monsoon,7.19,Basalt (Phreatic),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_13,Baburdi Station,Baburdi,Baramati,Pune,18.2667,74.5333,2017-11-15,2017,11,Post-Monsoon,6.19,Basalt (Phreatic),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_13,Baburdi Station,Baburdi,Baramati,Pune,18.2667,74.5333,2018-01-15,2018,1,Winter/Rabi,8.42,Basalt (Phreatic),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_13,Baburdi Station,Baburdi,Baramati,Pune,18.2667,74.5333,2018-05-15,2018,5,Pre-Monsoon,8.96,Basalt (Phreatic),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_13,Baburdi Station,Baburdi,Baramati,Pune,18.2667,74.5333,2018-08-15,2018,8,Monsoon,6.97,Basalt (Phreatic),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_13,Baburdi Station,Baburdi,Baramati,Pune,18.2667,74.5333,2018-11-15,2018,11,Post-Monsoon,6.22,Basalt (Phreatic),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_13,Baburdi Station,Baburdi,Baramati,Pune,18.2667,74.5333,2019-01-15,2019,1,Winter/Rabi,7.96,Basalt (Phreatic),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_13,Baburdi Station,Baburdi,Baramati,Pune,18.2667,74.5333,2019-05-15,2019,5,Pre-Monsoon,8.47,Basalt (Phreatic),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_13,Baburdi Station,Baburdi,Baramati,Pune,18.2667,74.5333,2019-08-15,2019,8,Monsoon,4.91,Basalt (Phreatic),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_13,Baburdi Station,Baburdi,Baramati,Pune,18.2667,74.5333,2019-11-15,2019,11,Post-Monsoon,2.83,Basalt (Phreatic),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_13,Baburdi Station,Baburdi,Baramati,Pune,18.2667,74.5333,2020-01-15,2020,1,Winter/Rabi,4.58,Basalt (Phreatic),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_13,Baburdi Station,Baburdi,Baramati,Pune,18.2667,74.5333,2020-05-15,2020,5,Pre-Monsoon,9.04,Basalt (Phreatic),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_13,Baburdi Station,Baburdi,Baramati,Pune,18.2667,74.5333,2020-08-15,2020,8,Monsoon,5.99,Basalt (Phreatic),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_13,Baburdi Station,Baburdi,Baramati,Pune,18.2667,74.5333,2020-11-15,2020,11,Post-Monsoon,3.91,Basalt (Phreatic),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_13,Baburdi Station,Baburdi,Baramati,Pune,18.2667,74.5333,2021-01-15,2021,1,Winter/Rabi,5.59,Basalt (Phreatic),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_13,Baburdi Station,Baburdi,Baramati,Pune,18.2667,74.5333,2021-05-15,2021,5,Pre-Monsoon,8.75,Basalt (Phreatic),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_13,Baburdi Station,Baburdi,Baramati,Pune,18.2667,74.5333,2021-08-15,2021,8,Monsoon,5.87,Basalt (Phreatic),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_13,Baburdi Station,Baburdi,Baramati,Pune,18.2667,74.5333,2021-11-15,2021,11,Post-Monsoon,4.27,Basalt (Phreatic),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_13,Baburdi Station,Baburdi,Baramati,Pune,18.2667,74.5333,2022-01-15,2022,1,Winter/Rabi,5.94,Basalt (Phreatic),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_13,Baburdi Station,Baburdi,Baramati,Pune,18.2667,74.5333,2022-05-15,2022,5,Pre-Monsoon,8.57,Basalt (Phreatic),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_13,Baburdi Station,Baburdi,Baramati,Pune,18.2667,74.5333,2022-08-15,2022,8,Monsoon,5.94,Basalt (Phreatic),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_13,Baburdi Station,Baburdi,Baramati,Pune,18.2667,74.5333,2022-11-15,2022,11,Post-Monsoon,3.41,Basalt (Phreatic),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_13,Baburdi Station,Baburdi,Baramati,Pune,18.2667,74.5333,2023-01-15,2023,1,Winter/Rabi,5.11,Basalt (Phreatic),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_13,Baburdi Station,Baburdi,Baramati,Pune,18.2667,74.5333,2023-05-15,2023,5,Pre-Monsoon,10.06,Basalt (Phreatic),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_13,Baburdi Station,Baburdi,Baramati,Pune,18.2667,74.5333,2023-08-15,2023,8,Monsoon,7.81,Basalt (Phreatic),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_13,Baburdi Station,Baburdi,Baramati,Pune,18.2667,74.5333,2023-11-15,2023,11,Post-Monsoon,5.78,Basalt (Phreatic),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_13,Baburdi Station,Baburdi,Baramati,Pune,18.2667,74.5333,2024-01-15,2024,1,Winter/Rabi,7.28,Basalt (Phreatic),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_13,Baburdi Station,Baburdi,Baramati,Pune,18.2667,74.5333,2024-05-15,2024,5,Pre-Monsoon,8.08,Basalt (Phreatic),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_13,Baburdi Station,Baburdi,Baramati,Pune,18.2667,74.5333,2024-08-15,2024,8,Monsoon,5.1,Basalt (Phreatic),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_13,Baburdi Station,Baburdi,Baramati,Pune,18.2667,74.5333,2024-11-15,2024,11,Post-Monsoon,3.26,Basalt (Phreatic),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_14,Karanje Station,Karanje,Baramati,Pune,18.191,74.485,2014-05-15,2014,5,Pre-Monsoon,10.26,Basalt (Weathered),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_14,Karanje Station,Karanje,Baramati,Pune,18.191,74.485,2014-08-15,2014,8,Monsoon,7.82,Basalt (Weathered),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_14,Karanje Station,Karanje,Baramati,Pune,18.191,74.485,2014-11-15,2014,11,Post-Monsoon,6.56,Basalt (Weathered),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_14,Karanje Station,Karanje,Baramati,Pune,18.191,74.485,2015-01-15,2015,1,Winter/Rabi,7.7,Basalt (Weathered),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_14,Karanje Station,Karanje,Baramati,Pune,18.191,74.485,2015-05-15,2015,5,Pre-Monsoon,10.97,Basalt (Weathered),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_14,Karanje Station,Karanje,Baramati,Pune,18.191,74.485,2015-08-15,2015,8,Monsoon,9.58,Basalt (Weathered),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_14,Karanje Station,Karanje,Baramati,Pune,18.191,74.485,2015-11-15,2015,11,Post-Monsoon,7.72,Basalt (Weathered),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_14,Karanje Station,Karanje,Baramati,Pune,18.191,74.485,2016-01-15,2016,1,Winter/Rabi,9.86,Basalt (Weathered),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_14,Karanje Station,Karanje,Baramati,Pune,18.191,74.485,2016-05-15,2016,5,Pre-Monsoon,10.01,Basalt (Weathered),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_14,Karanje Station,Karanje,Baramati,Pune,18.191,74.485,2016-08-15,2016,8,Monsoon,7.26,Basalt (Weathered),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_14,Karanje Station,Karanje,Baramati,Pune,18.191,74.485,2016-11-15,2016,11,Post-Monsoon,5.82,Basalt (Weathered),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_14,Karanje Station,Karanje,Baramati,Pune,18.191,74.485,2017-01-15,2017,1,Winter/Rabi,8.3,Basalt (Weathered),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_14,Karanje Station,Karanje,Baramati,Pune,18.191,74.485,2017-05-15,2017,5,Pre-Monsoon,10.32,Basalt (Weathered),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_14,Karanje Station,Karanje,Baramati,Pune,18.191,74.485,2017-08-15,2017,8,Monsoon,8.14,Basalt (Weathered),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_14,Karanje Station,Karanje,Baramati,Pune,18.191,74.485,2017-11-15,2017,11,Post-Monsoon,6.38,Basalt (Weathered),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_14,Karanje Station,Karanje,Baramati,Pune,18.191,74.485,2018-01-15,2018,1,Winter/Rabi,7.93,Basalt (Weathered),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_14,Karanje Station,Karanje,Baramati,Pune,18.191,74.485,2018-05-15,2018,5,Pre-Monsoon,11.08,Basalt (Weathered),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_14,Karanje Station,Karanje,Baramati,Pune,18.191,74.485,2018-08-15,2018,8,Monsoon,9.07,Basalt (Weathered),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_14,Karanje Station,Karanje,Baramati,Pune,18.191,74.485,2018-11-15,2018,11,Post-Monsoon,8.17,Basalt (Weathered),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_14,Karanje Station,Karanje,Baramati,Pune,18.191,74.485,2019-01-15,2019,1,Winter/Rabi,9.83,Basalt (Weathered),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_14,Karanje Station,Karanje,Baramati,Pune,18.191,74.485,2019-05-15,2019,5,Pre-Monsoon,9.32,Basalt (Weathered),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_14,Karanje Station,Karanje,Baramati,Pune,18.191,74.485,2019-08-15,2019,8,Monsoon,6.05,Basalt (Weathered),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_14,Karanje Station,Karanje,Baramati,Pune,18.191,74.485,2019-11-15,2019,11,Post-Monsoon,4.01,Basalt (Weathered),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_14,Karanje Station,Karanje,Baramati,Pune,18.191,74.485,2020-01-15,2020,1,Winter/Rabi,5.66,Basalt (Weathered),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_14,Karanje Station,Karanje,Baramati,Pune,18.191,74.485,2020-05-15,2020,5,Pre-Monsoon,9.27,Basalt (Weathered),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_14,Karanje Station,Karanje,Baramati,Pune,18.191,74.485,2020-08-15,2020,8,Monsoon,5.85,Basalt (Weathered),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_14,Karanje Station,Karanje,Baramati,Pune,18.191,74.485,2020-11-15,2020,11,Post-Monsoon,3.86,Basalt (Weathered),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_14,Karanje Station,Karanje,Baramati,Pune,18.191,74.485,2021-01-15,2021,1,Winter/Rabi,5.77,Basalt (Weathered),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_14,Karanje Station,Karanje,Baramati,Pune,18.191,74.485,2021-05-15,2021,5,Pre-Monsoon,10.05,Basalt (Weathered),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_14,Karanje Station,Karanje,Baramati,Pune,18.191,74.485,2021-08-15,2021,8,Monsoon,7.02,Basalt (Weathered),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_14,Karanje Station,Karanje,Baramati,Pune,18.191,74.485,2021-11-15,2021,11,Post-Monsoon,5.73,Basalt (Weathered),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_14,Karanje Station,Karanje,Baramati,Pune,18.191,74.485,2022-01-15,2022,1,Winter/Rabi,7.94,Basalt (Weathered),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_14,Karanje Station,Karanje,Baramati,Pune,18.191,74.485,2022-05-15,2022,5,Pre-Monsoon,9.42,Basalt (Weathered),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_14,Karanje Station,Karanje,Baramati,Pune,18.191,74.485,2022-08-15,2022,8,Monsoon,6.73,Basalt (Weathered),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_14,Karanje Station,Karanje,Baramati,Pune,18.191,74.485,2022-11-15,2022,11,Post-Monsoon,3.69,Basalt (Weathered),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_14,Karanje Station,Karanje,Baramati,Pune,18.191,74.485,2023-01-15,2023,1,Winter/Rabi,5.12,Basalt (Weathered),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_14,Karanje Station,Karanje,Baramati,Pune,18.191,74.485,2023-05-15,2023,5,Pre-Monsoon,9.66,Basalt (Weathered),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_14,Karanje Station,Karanje,Baramati,Pune,18.191,74.485,2023-08-15,2023,8,Monsoon,7.98,Basalt (Weathered),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_14,Karanje Station,Karanje,Baramati,Pune,18.191,74.485,2023-11-15,2023,11,Post-Monsoon,6.32,Basalt (Weathered),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_14,Karanje Station,Karanje,Baramati,Pune,18.191,74.485,2024-01-15,2024,1,Winter/Rabi,8.1,Basalt (Weathered),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_14,Karanje Station,Karanje,Baramati,Pune,18.191,74.485,2024-05-15,2024,5,Pre-Monsoon,9.74,Basalt (Weathered),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_14,Karanje Station,Karanje,Baramati,Pune,18.191,74.485,2024-08-15,2024,8,Monsoon,6.53,Basalt (Weathered),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_14,Karanje Station,Karanje,Baramati,Pune,18.191,74.485,2024-11-15,2024,11,Post-Monsoon,5.77,Basalt (Weathered),Dug Well,GSDA State Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_15,Anjangaon Station,Anjangaon,Baramati,Pune,18.175,74.55,2014-05-15,2014,5,Pre-Monsoon,7.97,Basalt (Phreatic),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_15,Anjangaon Station,Anjangaon,Baramati,Pune,18.175,74.55,2014-08-15,2014,8,Monsoon,5.81,Basalt (Phreatic),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_15,Anjangaon Station,Anjangaon,Baramati,Pune,18.175,74.55,2014-11-15,2014,11,Post-Monsoon,4.15,Basalt (Phreatic),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_15,Anjangaon Station,Anjangaon,Baramati,Pune,18.175,74.55,2015-01-15,2015,1,Winter/Rabi,6.02,Basalt (Phreatic),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_15,Anjangaon Station,Anjangaon,Baramati,Pune,18.175,74.55,2015-05-15,2015,5,Pre-Monsoon,8.36,Basalt (Phreatic),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_15,Anjangaon Station,Anjangaon,Baramati,Pune,18.175,74.55,2015-08-15,2015,8,Monsoon,6.88,Basalt (Phreatic),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_15,Anjangaon Station,Anjangaon,Baramati,Pune,18.175,74.55,2015-11-15,2015,11,Post-Monsoon,6.29,Basalt (Phreatic),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_15,Anjangaon Station,Anjangaon,Baramati,Pune,18.175,74.55,2016-01-15,2016,1,Winter/Rabi,8.49,Basalt (Phreatic),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_15,Anjangaon Station,Anjangaon,Baramati,Pune,18.175,74.55,2016-05-15,2016,5,Pre-Monsoon,8.31,Basalt (Phreatic),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_15,Anjangaon Station,Anjangaon,Baramati,Pune,18.175,74.55,2016-08-15,2016,8,Monsoon,5.53,Basalt (Phreatic),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_15,Anjangaon Station,Anjangaon,Baramati,Pune,18.175,74.55,2016-11-15,2016,11,Post-Monsoon,3.55,Basalt (Phreatic),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_15,Anjangaon Station,Anjangaon,Baramati,Pune,18.175,74.55,2017-01-15,2017,1,Winter/Rabi,5.31,Basalt (Phreatic),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_15,Anjangaon Station,Anjangaon,Baramati,Pune,18.175,74.55,2017-05-15,2017,5,Pre-Monsoon,8.07,Basalt (Phreatic),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_15,Anjangaon Station,Anjangaon,Baramati,Pune,18.175,74.55,2017-08-15,2017,8,Monsoon,6.15,Basalt (Phreatic),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_15,Anjangaon Station,Anjangaon,Baramati,Pune,18.175,74.55,2017-11-15,2017,11,Post-Monsoon,3.7,Basalt (Phreatic),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_15,Anjangaon Station,Anjangaon,Baramati,Pune,18.175,74.55,2018-01-15,2018,1,Winter/Rabi,5.96,Basalt (Phreatic),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_15,Anjangaon Station,Anjangaon,Baramati,Pune,18.175,74.55,2018-05-15,2018,5,Pre-Monsoon,8.49,Basalt (Phreatic),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_15,Anjangaon Station,Anjangaon,Baramati,Pune,18.175,74.55,2018-08-15,2018,8,Monsoon,6.61,Basalt (Phreatic),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_15,Anjangaon Station,Anjangaon,Baramati,Pune,18.175,74.55,2018-11-15,2018,11,Post-Monsoon,5.2,Basalt (Phreatic),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_15,Anjangaon Station,Anjangaon,Baramati,Pune,18.175,74.55,2019-01-15,2019,1,Winter/Rabi,6.5,Basalt (Phreatic),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_15,Anjangaon Station,Anjangaon,Baramati,Pune,18.175,74.55,2019-05-15,2019,5,Pre-Monsoon,7.25,Basalt (Phreatic),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_15,Anjangaon Station,Anjangaon,Baramati,Pune,18.175,74.55,2019-08-15,2019,8,Monsoon,3.9,Basalt (Phreatic),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_15,Anjangaon Station,Anjangaon,Baramati,Pune,18.175,74.55,2019-11-15,2019,11,Post-Monsoon,1.13,Basalt (Phreatic),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_15,Anjangaon Station,Anjangaon,Baramati,Pune,18.175,74.55,2020-01-15,2020,1,Winter/Rabi,2.54,Basalt (Phreatic),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_15,Anjangaon Station,Anjangaon,Baramati,Pune,18.175,74.55,2020-05-15,2020,5,Pre-Monsoon,7.04,Basalt (Phreatic),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_15,Anjangaon Station,Anjangaon,Baramati,Pune,18.175,74.55,2020-08-15,2020,8,Monsoon,4.42,Basalt (Phreatic),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_15,Anjangaon Station,Anjangaon,Baramati,Pune,18.175,74.55,2020-11-15,2020,11,Post-Monsoon,1.7,Basalt (Phreatic),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_15,Anjangaon Station,Anjangaon,Baramati,Pune,18.175,74.55,2021-01-15,2021,1,Winter/Rabi,3.05,Basalt (Phreatic),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_15,Anjangaon Station,Anjangaon,Baramati,Pune,18.175,74.55,2021-05-15,2021,5,Pre-Monsoon,7.45,Basalt (Phreatic),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_15,Anjangaon Station,Anjangaon,Baramati,Pune,18.175,74.55,2021-08-15,2021,8,Monsoon,4.62,Basalt (Phreatic),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_15,Anjangaon Station,Anjangaon,Baramati,Pune,18.175,74.55,2021-11-15,2021,11,Post-Monsoon,1.89,Basalt (Phreatic),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_15,Anjangaon Station,Anjangaon,Baramati,Pune,18.175,74.55,2022-01-15,2022,1,Winter/Rabi,3.67,Basalt (Phreatic),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_15,Anjangaon Station,Anjangaon,Baramati,Pune,18.175,74.55,2022-05-15,2022,5,Pre-Monsoon,6.96,Basalt (Phreatic),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_15,Anjangaon Station,Anjangaon,Baramati,Pune,18.175,74.55,2022-08-15,2022,8,Monsoon,3.92,Basalt (Phreatic),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_15,Anjangaon Station,Anjangaon,Baramati,Pune,18.175,74.55,2022-11-15,2022,11,Post-Monsoon,2.15,Basalt (Phreatic),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_15,Anjangaon Station,Anjangaon,Baramati,Pune,18.175,74.55,2023-01-15,2023,1,Winter/Rabi,4.29,Basalt (Phreatic),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_15,Anjangaon Station,Anjangaon,Baramati,Pune,18.175,74.55,2023-05-15,2023,5,Pre-Monsoon,8.07,Basalt (Phreatic),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_15,Anjangaon Station,Anjangaon,Baramati,Pune,18.175,74.55,2023-08-15,2023,8,Monsoon,5.61,Basalt (Phreatic),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_15,Anjangaon Station,Anjangaon,Baramati,Pune,18.175,74.55,2023-11-15,2023,11,Post-Monsoon,5.4,Basalt (Phreatic),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_15,Anjangaon Station,Anjangaon,Baramati,Pune,18.175,74.55,2024-01-15,2024,1,Winter/Rabi,7.22,Basalt (Phreatic),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_15,Anjangaon Station,Anjangaon,Baramati,Pune,18.175,74.55,2024-05-15,2024,5,Pre-Monsoon,7.43,Basalt (Phreatic),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_15,Anjangaon Station,Anjangaon,Baramati,Pune,18.175,74.55,2024-08-15,2024,8,Monsoon,4.55,Basalt (Phreatic),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA
+CGWB_MH_PUN_15,Anjangaon Station,Anjangaon,Baramati,Pune,18.175,74.55,2024-11-15,2024,11,Post-Monsoon,2.67,Basalt (Phreatic),Dug Well,CGWB/GSDA Network,Verified_CGWB_GSDA

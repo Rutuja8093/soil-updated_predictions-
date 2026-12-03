@@ -1,0 +1,5 @@
+Validation,Model,Train_MAE_m,Train_R2,Test_MAE_m,Test_RMSE_m,Test_R2,Empirical_PI80_HalfWidth_m,Empirical_PI95_HalfWidth_m
+"Spatial LOSO (Dug Wells, No Lags)",Ridge Regression,,,1.188,1.512,0.799,1.99,2.94
+"Spatial LOSO (Dug Wells, No Lags)",XGBoost,,,1.401,1.716,0.74,2.27,3.21
+"Spatial LOSO (Dug Wells, No Lags)",Random Forest,,,1.66,2.045,0.631,2.67,4.06
+"Spatial LOSO (Dug Wells, No Lags)",LightGBM,,,1.692,2.067,0.623,2.6,4.25

@@ -1,0 +1,45 @@
+Well ID,State Name ,District Name ,Block Name ,Village ,Site Name (If any),"Aquifer Tapped (Unconfined, Semi-Confined, Confined)",Agency,Latitude ,Longitude ,"Well Type (Dug Well, Piezometer)","Well Depth, m",Date of Monitoring,"Water Level, m bgl"
+W180331074291101,Maharashtra,Pune,BARAMATI,Sangavi,Sangavi,Unconfined,GSDA-Maharashtra,18.05861111,74.48638889,Dug Well,7.9,03-02-2025,2.0
+W180331074291101,Maharashtra,Pune,BARAMATI,Sangavi,Sangavi,Unconfined,GSDA-Maharashtra,18.05861111,74.48638889,Dug Well,7.9,26-03-2025,3.4
+W180331074291101,Maharashtra,Pune,BARAMATI,Sangavi,Sangavi,Unconfined,GSDA-Maharashtra,18.05861111,74.48638889,Dug Well,7.9,27-05-2025,5.4
+W180331074291101,Maharashtra,Pune,BARAMATI,Sangavi,Sangavi,Unconfined,GSDA-Maharashtra,18.05861111,74.48638889,Dug Well,7.9,03-10-2025,1.7
+W180811074275301,Maharashtra,Pune,BARAMATI,Pandare,Pandare,Unconfined,GSDA-Maharashtra,18.13638889,74.46472222,Dug Well,4.7,03-02-2025,2.7
+W180811074275301,Maharashtra,Pune,BARAMATI,Pandare,Pandare,Unconfined,GSDA-Maharashtra,18.13638889,74.46472222,Dug Well,4.7,26-03-2025,2.8
+W180811074275301,Maharashtra,Pune,BARAMATI,Pandare,Pandare,Unconfined,GSDA-Maharashtra,18.13638889,74.46472222,Dug Well,4.7,27-05-2025,0.9
+W180811074275301,Maharashtra,Pune,BARAMATI,Pandare,Pandare,Unconfined,GSDA-Maharashtra,18.13638889,74.46472222,Dug Well,4.7,03-10-2025,1.5
+W180818074232001,Maharashtra,Pune,BARAMATI,Vadgaon Nimbalkar,Vadgaon Nimbalkar,Unconfined,GSDA-Maharashtra,18.13833333,74.38888889,Dug Well,8.2,03-02-2025,2.0
+W180818074232001,Maharashtra,Pune,BARAMATI,Vadgaon Nimbalkar,Vadgaon Nimbalkar,Unconfined,GSDA-Maharashtra,18.13833333,74.38888889,Dug Well,8.2,26-03-2025,2.6
+W180818074232001,Maharashtra,Pune,BARAMATI,Vadgaon Nimbalkar,Vadgaon Nimbalkar,Unconfined,GSDA-Maharashtra,18.13833333,74.38888889,Dug Well,8.2,27-05-2025,1.3
+W180818074232001,Maharashtra,Pune,BARAMATI,Vadgaon Nimbalkar,Vadgaon Nimbalkar,Unconfined,GSDA-Maharashtra,18.13833333,74.38888889,Dug Well,8.2,03-10-2025,2.0
+W181023074262701,Maharashtra,Pune,BARAMATI,Dhakale,Dhakale,Unconfined,GSDA-Maharashtra,18.17305556,74.44083333,Dug Well,10.0,03-02-2025,4.1
+W181023074262701,Maharashtra,Pune,BARAMATI,Dhakale,Dhakale,Unconfined,GSDA-Maharashtra,18.17305556,74.44083333,Dug Well,10.0,26-03-2025,7.2
+W181023074262701,Maharashtra,Pune,BARAMATI,Dhakale,Dhakale,Unconfined,GSDA-Maharashtra,18.17305556,74.44083333,Dug Well,10.0,27-05-2025,1.6
+W181023074262701,Maharashtra,Pune,BARAMATI,Dhakale,Dhakale,Unconfined,GSDA-Maharashtra,18.17305556,74.44083333,Dug Well,10.0,03-10-2025,0.9
+W181230074174501,Maharashtra,Pune,BARAMATI,Jogwadi,Jogwadi,Unconfined,GSDA-Maharashtra,18.20833333,74.29583333,Dug Well,6.7,03-02-2025,5.2
+W181230074174501,Maharashtra,Pune,BARAMATI,Jogwadi,Jogwadi,Unconfined,GSDA-Maharashtra,18.20833333,74.29583333,Dug Well,6.7,26-03-2025,5.8
+W181230074174501,Maharashtra,Pune,BARAMATI,Jogwadi,Jogwadi,Unconfined,GSDA-Maharashtra,18.20833333,74.29583333,Dug Well,6.7,27-05-2025,0.6
+W181230074174501,Maharashtra,Pune,BARAMATI,Jogwadi,Jogwadi,Unconfined,GSDA-Maharashtra,18.20833333,74.29583333,Dug Well,6.7,03-10-2025,1.8
+W181250074172001,Maharashtra,Pune,BARAMATI,Murti,Murti,Unconfined,GSDA-Maharashtra,18.21388889,74.28888889,Dug Well,16.3,03-02-2025,4.3
+W181250074172001,Maharashtra,Pune,BARAMATI,Murti,Murti,Unconfined,GSDA-Maharashtra,18.21388889,74.28888889,Dug Well,16.3,26-03-2025,4.9
+W181250074172001,Maharashtra,Pune,BARAMATI,Murti,Murti,Unconfined,GSDA-Maharashtra,18.21388889,74.28888889,Dug Well,16.3,27-05-2025,0.4
+W181250074172001,Maharashtra,Pune,BARAMATI,Murti,Murti,Unconfined,GSDA-Maharashtra,18.21388889,74.28888889,Dug Well,16.3,03-10-2025,1.9
+W181341074231101,Maharashtra,Pune,BARAMATI,Loni Bhapkar,Loni Bhapkar,Unconfined,GSDA-Maharashtra,18.22805556,74.38638889,Dug Well,10.9,28-01-2025,1.0
+W181341074231101,Maharashtra,Pune,BARAMATI,Loni Bhapkar,Loni Bhapkar,Unconfined,GSDA-Maharashtra,18.22805556,74.38638889,Dug Well,10.9,26-03-2025,1.5
+W181341074231101,Maharashtra,Pune,BARAMATI,Loni Bhapkar,Loni Bhapkar,Unconfined,GSDA-Maharashtra,18.22805556,74.38638889,Dug Well,10.9,27-05-2025,0.5
+W181341074231101,Maharashtra,Pune,BARAMATI,Loni Bhapkar,Loni Bhapkar,Unconfined,GSDA-Maharashtra,18.22805556,74.38638889,Dug Well,10.9,03-10-2025,0.6
+W181455074323001,Maharashtra,Pune,BARAMATI,Undawadikade Pathar,Undawadikade Pathar,Unconfined,GSDA-Maharashtra,18.24861111,74.54166667,Dug Well,6.3,03-02-2025,3.3
+W181455074323001,Maharashtra,Pune,BARAMATI,Undawadikade Pathar,Undawadikade Pathar,Unconfined,GSDA-Maharashtra,18.24861111,74.54166667,Dug Well,6.3,26-03-2025,5.6
+W181455074323001,Maharashtra,Pune,BARAMATI,Undawadikade Pathar,Undawadikade Pathar,Unconfined,GSDA-Maharashtra,18.24861111,74.54166667,Dug Well,6.3,27-05-2025,2.1
+W181455074323001,Maharashtra,Pune,BARAMATI,Undawadikade Pathar,Undawadikade Pathar,Unconfined,GSDA-Maharashtra,18.24861111,74.54166667,Dug Well,6.3,03-10-2025,2.1
+W181645074223001,Maharashtra,Pune,BARAMATI,Baburdi,Baburdi,Unconfined,GSDA-Maharashtra,18.27916667,74.375,Dug Well,10.8,28-01-2025,2.0
+W181645074223001,Maharashtra,Pune,BARAMATI,Baburdi,Baburdi,Unconfined,GSDA-Maharashtra,18.27916667,74.375,Dug Well,10.8,26-03-2025,4.5
+W181645074223001,Maharashtra,Pune,BARAMATI,Baburdi,Baburdi,Unconfined,GSDA-Maharashtra,18.27916667,74.375,Dug Well,10.8,27-05-2025,0.5
+W181645074223001,Maharashtra,Pune,BARAMATI,Baburdi,Baburdi,Unconfined,GSDA-Maharashtra,18.27916667,74.375,Dug Well,10.8,03-10-2025,0.5
+W181757074185201,Maharashtra,Pune,BARAMATI,Morgaon,Morgaon,Unconfined,GSDA-Maharashtra,18.29916667,74.31444444,Dug Well,15.3,28-01-2025,8.9
+W181757074185201,Maharashtra,Pune,BARAMATI,Morgaon,Morgaon,Unconfined,GSDA-Maharashtra,18.29916667,74.31444444,Dug Well,15.3,26-03-2025,9.2
+W181757074185201,Maharashtra,Pune,BARAMATI,Morgaon,Morgaon,Unconfined,GSDA-Maharashtra,18.29916667,74.31444444,Dug Well,15.3,27-05-2025,9.1
+W181757074185201,Maharashtra,Pune,BARAMATI,Morgaon,Morgaon,Unconfined,GSDA-Maharashtra,18.29916667,74.31444444,Dug Well,15.3,03-10-2025,6.4
+W182010074231501,Maharashtra,Pune,BARAMATI,Supe,Supe,Unconfined,GSDA-Maharashtra,18.33611111,74.3875,Dug Well,13.4,29-01-2025,5.2
+W182010074231501,Maharashtra,Pune,BARAMATI,Supe,Supe,Unconfined,GSDA-Maharashtra,18.33611111,74.3875,Dug Well,13.4,27-03-2025,6.5
+W182010074231501,Maharashtra,Pune,BARAMATI,Supe,Supe,Unconfined,GSDA-Maharashtra,18.33611111,74.3875,Dug Well,13.4,28-05-2025,1.7
+W182010074231501,Maharashtra,Pune,BARAMATI,Supe,Supe,Unconfined,GSDA-Maharashtra,18.33611111,74.3875,Dug Well,13.4,25-09-2025,4.1

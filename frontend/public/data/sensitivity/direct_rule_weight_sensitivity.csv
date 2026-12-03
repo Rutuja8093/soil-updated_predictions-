@@ -1,0 +1,463 @@
+crop_code,crop_name,parameter_key,parameter_name,baseline_weight_pct,delta_weight_pct,applied_weight_pct,mean_score_baseline,mean_score_perturbed,score_swing,gats_class_flipped,elasticity
+sugarcane,Sugarcane,texture,Textural Class,27.68,-40.0,16.61,58.3,64.77,6.47,124,-0.2774
+sugarcane,Sugarcane,texture,Textural Class,27.68,-20.0,22.14,58.3,61.49,3.19,79,-0.2739
+sugarcane,Sugarcane,texture,Textural Class,27.68,-10.0,24.91,58.3,59.88,1.58,10,-0.2718
+sugarcane,Sugarcane,texture,Textural Class,27.68,10.0,30.45,58.3,56.7,-1.6,20,-0.2743
+sugarcane,Sugarcane,texture,Textural Class,27.68,20.0,33.22,58.3,55.14,-3.16,49,-0.2711
+sugarcane,Sugarcane,texture,Textural Class,27.68,40.0,38.75,58.3,52.04,-6.26,66,-0.2684
+sugarcane,Sugarcane,ph,Soil pH,18.26,-40.0,10.96,58.3,58.43,0.13,7,-0.0057
+sugarcane,Sugarcane,ph,Soil pH,18.26,-20.0,14.61,58.3,58.36,0.06,6,-0.005
+sugarcane,Sugarcane,ph,Soil pH,18.26,-10.0,16.43,58.3,58.32,0.02,5,-0.0029
+sugarcane,Sugarcane,ph,Soil pH,18.26,10.0,20.09,58.3,58.25,-0.05,1,-0.0077
+sugarcane,Sugarcane,ph,Soil pH,18.26,20.0,21.91,58.3,58.22,-0.08,15,-0.0068
+sugarcane,Sugarcane,ph,Soil pH,18.26,40.0,25.56,58.3,58.15,-0.15,21,-0.0064
+sugarcane,Sugarcane,oc,Organic Carbon (OC),13.78,-40.0,8.27,58.3,57.75,-0.55,17,0.0236
+sugarcane,Sugarcane,oc,Organic Carbon (OC),13.78,-20.0,11.02,58.3,58.01,-0.29,10,0.0251
+sugarcane,Sugarcane,oc,Organic Carbon (OC),13.78,-10.0,12.4,58.3,58.15,-0.15,3,0.0258
+sugarcane,Sugarcane,oc,Organic Carbon (OC),13.78,10.0,15.16,58.3,58.41,0.11,0,0.0194
+sugarcane,Sugarcane,oc,Organic Carbon (OC),13.78,20.0,16.54,58.3,58.55,0.25,2,0.0214
+sugarcane,Sugarcane,oc,Organic Carbon (OC),13.78,40.0,19.29,58.3,58.83,0.53,2,0.0227
+sugarcane,Sugarcane,caco3,Calcium Carbonate (CaCO3),10.68,-40.0,6.41,58.3,57.18,-1.12,16,0.0479
+sugarcane,Sugarcane,caco3,Calcium Carbonate (CaCO3),10.68,-20.0,8.54,58.3,57.75,-0.55,13,0.0473
+sugarcane,Sugarcane,caco3,Calcium Carbonate (CaCO3),10.68,-10.0,9.61,58.3,58.02,-0.28,7,0.0487
+sugarcane,Sugarcane,caco3,Calcium Carbonate (CaCO3),10.68,10.0,11.75,58.3,58.55,0.25,3,0.0431
+sugarcane,Sugarcane,caco3,Calcium Carbonate (CaCO3),10.68,20.0,12.82,58.3,58.83,0.53,3,0.0451
+sugarcane,Sugarcane,caco3,Calcium Carbonate (CaCO3),10.68,40.0,14.95,58.3,59.36,1.06,11,0.0455
+sugarcane,Sugarcane,rainfall,Annual Rainfall / Irrigation,8.26,-40.0,4.96,58.3,56.59,-1.71,18,0.0735
+sugarcane,Sugarcane,rainfall,Annual Rainfall / Irrigation,8.26,-20.0,6.61,58.3,57.44,-0.86,10,0.0734
+sugarcane,Sugarcane,rainfall,Annual Rainfall / Irrigation,8.26,-10.0,7.43,58.3,57.86,-0.44,3,0.0758
+sugarcane,Sugarcane,rainfall,Annual Rainfall / Irrigation,8.26,10.0,9.09,58.3,58.71,0.41,3,0.0699
+sugarcane,Sugarcane,rainfall,Annual Rainfall / Irrigation,8.26,20.0,9.91,58.3,59.13,0.84,11,0.0716
+sugarcane,Sugarcane,rainfall,Annual Rainfall / Irrigation,8.26,40.0,11.56,58.3,59.96,1.66,12,0.0714
+sugarcane,Sugarcane,temperature,Mean Temperature,6.26,-40.0,3.76,58.3,58.3,0.0,0,-0.0
+sugarcane,Sugarcane,temperature,Mean Temperature,6.26,-20.0,5.01,58.3,58.3,0.0,0,-0.0
+sugarcane,Sugarcane,temperature,Mean Temperature,6.26,-10.0,5.63,58.3,58.3,0.0,0,-0.0
+sugarcane,Sugarcane,temperature,Mean Temperature,6.26,10.0,6.89,58.3,58.3,0.0,0,0.0
+sugarcane,Sugarcane,temperature,Mean Temperature,6.26,20.0,7.51,58.3,58.3,0.0,0,0.0
+sugarcane,Sugarcane,temperature,Mean Temperature,6.26,40.0,8.76,58.3,58.3,0.0,0,0.0
+sugarcane,Sugarcane,humidity,Relative Humidity,4.86,-40.0,2.92,58.3,58.3,0.0,0,-0.0
+sugarcane,Sugarcane,humidity,Relative Humidity,4.86,-20.0,3.89,58.3,58.3,0.0,0,-0.0
+sugarcane,Sugarcane,humidity,Relative Humidity,4.86,-10.0,4.37,58.3,58.3,0.0,0,-0.0
+sugarcane,Sugarcane,humidity,Relative Humidity,4.86,10.0,5.35,58.3,58.3,0.0,0,0.0
+sugarcane,Sugarcane,humidity,Relative Humidity,4.86,20.0,5.83,58.3,58.3,0.0,0,0.0
+sugarcane,Sugarcane,humidity,Relative Humidity,4.86,40.0,6.8,58.3,58.3,0.0,0,0.0
+sugarcane,Sugarcane,ec,Electrical Conductivity (EC),3.62,-40.0,2.17,58.3,57.6,-0.7,9,0.0299
+sugarcane,Sugarcane,ec,Electrical Conductivity (EC),3.62,-20.0,2.9,58.3,57.96,-0.34,3,0.0295
+sugarcane,Sugarcane,ec,Electrical Conductivity (EC),3.62,-10.0,3.26,58.3,58.13,-0.17,3,0.0296
+sugarcane,Sugarcane,ec,Electrical Conductivity (EC),3.62,10.0,3.98,58.3,58.45,0.15,0,0.026
+sugarcane,Sugarcane,ec,Electrical Conductivity (EC),3.62,20.0,4.34,58.3,58.62,0.32,1,0.0277
+sugarcane,Sugarcane,ec,Electrical Conductivity (EC),3.62,40.0,5.07,58.3,58.95,0.65,3,0.0278
+sugarcane,Sugarcane,nitrogen,Available Nitrogen (N),2.77,-40.0,1.66,58.3,57.82,-0.48,4,0.0207
+sugarcane,Sugarcane,nitrogen,Available Nitrogen (N),2.77,-20.0,2.22,58.3,58.06,-0.24,4,0.0209
+sugarcane,Sugarcane,nitrogen,Available Nitrogen (N),2.77,-10.0,2.49,58.3,58.17,-0.13,3,0.0222
+sugarcane,Sugarcane,nitrogen,Available Nitrogen (N),2.77,10.0,3.05,58.3,58.42,0.12,0,0.0198
+sugarcane,Sugarcane,nitrogen,Available Nitrogen (N),2.77,20.0,3.32,58.3,58.53,0.23,1,0.0194
+sugarcane,Sugarcane,nitrogen,Available Nitrogen (N),2.77,40.0,3.88,58.3,58.75,0.45,2,0.0194
+sugarcane,Sugarcane,phosphorus,Available Phosphorus (P),2.15,-40.0,1.29,58.3,57.88,-0.42,3,0.018
+sugarcane,Sugarcane,phosphorus,Available Phosphorus (P),2.15,-20.0,1.72,58.3,58.08,-0.22,3,0.0186
+sugarcane,Sugarcane,phosphorus,Available Phosphorus (P),2.15,-10.0,1.94,58.3,58.19,-0.11,0,0.019
+sugarcane,Sugarcane,phosphorus,Available Phosphorus (P),2.15,10.0,2.37,58.3,58.39,0.09,0,0.0162
+sugarcane,Sugarcane,phosphorus,Available Phosphorus (P),2.15,20.0,2.58,58.3,58.48,0.18,0,0.0158
+sugarcane,Sugarcane,phosphorus,Available Phosphorus (P),2.15,40.0,3.01,58.3,58.67,0.37,3,0.016
+sugarcane,Sugarcane,potassium,Available Potassium (K),1.68,-40.0,1.01,58.3,58.04,-0.26,4,0.011
+sugarcane,Sugarcane,potassium,Available Potassium (K),1.68,-20.0,1.34,58.3,58.17,-0.13,4,0.0113
+sugarcane,Sugarcane,potassium,Available Potassium (K),1.68,-10.0,1.51,58.3,58.24,-0.06,0,0.0108
+sugarcane,Sugarcane,potassium,Available Potassium (K),1.68,10.0,1.85,58.3,58.33,0.03,0,0.0048
+sugarcane,Sugarcane,potassium,Available Potassium (K),1.68,20.0,2.02,58.3,58.4,0.1,0,0.0086
+sugarcane,Sugarcane,potassium,Available Potassium (K),1.68,40.0,2.35,58.3,58.53,0.23,1,0.0098
+pomegranate,Pomegranate,texture,Textural Class,28.37,-40.0,17.02,55.63,62.44,6.82,108,-0.3064
+pomegranate,Pomegranate,texture,Textural Class,28.37,-20.0,22.7,55.63,58.98,3.36,33,-0.3018
+pomegranate,Pomegranate,texture,Textural Class,28.37,-10.0,25.53,55.63,57.28,1.65,21,-0.2974
+pomegranate,Pomegranate,texture,Textural Class,28.37,10.0,31.21,55.63,54.01,-1.62,24,-0.2914
+pomegranate,Pomegranate,texture,Textural Class,28.37,20.0,34.04,55.63,52.38,-3.24,42,-0.2915
+pomegranate,Pomegranate,texture,Textural Class,28.37,40.0,39.72,55.63,49.27,-6.35,45,-0.2855
+pomegranate,Pomegranate,ph,Soil pH,17.18,-40.0,10.31,55.63,55.51,-0.12,25,0.0052
+pomegranate,Pomegranate,ph,Soil pH,17.18,-20.0,13.74,55.63,55.56,-0.07,25,0.0059
+pomegranate,Pomegranate,ph,Soil pH,17.18,-10.0,15.46,55.63,55.61,-0.01,2,0.0025
+pomegranate,Pomegranate,ph,Soil pH,17.18,10.0,18.9,55.63,55.66,0.03,0,0.0057
+pomegranate,Pomegranate,ph,Soil pH,17.18,20.0,20.62,55.63,55.71,0.08,7,0.007
+pomegranate,Pomegranate,ph,Soil pH,17.18,40.0,24.05,55.63,55.75,0.12,7,0.0056
+pomegranate,Pomegranate,oc,Organic Carbon (OC),13.1,-40.0,7.86,55.63,54.9,-0.72,24,0.0326
+pomegranate,Pomegranate,oc,Organic Carbon (OC),13.1,-20.0,10.48,55.63,55.25,-0.37,24,0.0335
+pomegranate,Pomegranate,oc,Organic Carbon (OC),13.1,-10.0,11.79,55.63,55.45,-0.18,1,0.0317
+pomegranate,Pomegranate,oc,Organic Carbon (OC),13.1,10.0,14.41,55.63,55.81,0.18,0,0.0324
+pomegranate,Pomegranate,oc,Organic Carbon (OC),13.1,20.0,15.72,55.63,55.99,0.36,0,0.0328
+pomegranate,Pomegranate,oc,Organic Carbon (OC),13.1,40.0,18.34,55.63,56.38,0.76,7,0.034
+pomegranate,Pomegranate,caco3,Calcium Carbonate (CaCO3),9.58,-40.0,5.75,55.63,54.45,-1.18,23,0.0529
+pomegranate,Pomegranate,caco3,Calcium Carbonate (CaCO3),9.58,-20.0,7.66,55.63,55.06,-0.57,1,0.0513
+pomegranate,Pomegranate,caco3,Calcium Carbonate (CaCO3),9.58,-10.0,8.62,55.63,55.35,-0.28,1,0.0498
+pomegranate,Pomegranate,caco3,Calcium Carbonate (CaCO3),9.58,10.0,10.54,55.63,55.93,0.31,0,0.0552
+pomegranate,Pomegranate,caco3,Calcium Carbonate (CaCO3),9.58,20.0,11.5,55.63,56.21,0.58,0,0.0521
+pomegranate,Pomegranate,caco3,Calcium Carbonate (CaCO3),9.58,40.0,13.41,55.63,56.79,1.16,19,0.0523
+pomegranate,Pomegranate,rainfall,Annual Rainfall / Irrigation,7.4,-40.0,4.44,55.63,55.63,0.0,0,-0.0
+pomegranate,Pomegranate,rainfall,Annual Rainfall / Irrigation,7.4,-20.0,5.92,55.63,55.63,0.0,0,-0.0
+pomegranate,Pomegranate,rainfall,Annual Rainfall / Irrigation,7.4,-10.0,6.66,55.63,55.63,0.0,0,-0.0
+pomegranate,Pomegranate,rainfall,Annual Rainfall / Irrigation,7.4,10.0,8.14,55.63,55.63,0.0,0,0.0
+pomegranate,Pomegranate,rainfall,Annual Rainfall / Irrigation,7.4,20.0,8.88,55.63,55.63,0.0,0,0.0
+pomegranate,Pomegranate,rainfall,Annual Rainfall / Irrigation,7.4,40.0,10.36,55.63,55.63,0.0,0,0.0
+pomegranate,Pomegranate,temperature,Mean Temperature,5.81,-40.0,3.49,55.63,55.63,0.0,0,-0.0
+pomegranate,Pomegranate,temperature,Mean Temperature,5.81,-20.0,4.65,55.63,55.63,0.0,0,-0.0
+pomegranate,Pomegranate,temperature,Mean Temperature,5.81,-10.0,5.23,55.63,55.63,0.0,0,-0.0
+pomegranate,Pomegranate,temperature,Mean Temperature,5.81,10.0,6.39,55.63,55.63,0.0,0,0.0
+pomegranate,Pomegranate,temperature,Mean Temperature,5.81,20.0,6.97,55.63,55.63,0.0,0,0.0
+pomegranate,Pomegranate,temperature,Mean Temperature,5.81,40.0,8.13,55.63,55.63,0.0,0,0.0
+pomegranate,Pomegranate,humidity,Relative Humidity,4.24,-40.0,2.54,55.63,55.63,0.0,0,-0.0
+pomegranate,Pomegranate,humidity,Relative Humidity,4.24,-20.0,3.39,55.63,55.63,0.0,0,-0.0
+pomegranate,Pomegranate,humidity,Relative Humidity,4.24,-10.0,3.82,55.63,55.63,0.0,0,-0.0
+pomegranate,Pomegranate,humidity,Relative Humidity,4.24,10.0,4.66,55.63,55.63,0.0,0,0.0
+pomegranate,Pomegranate,humidity,Relative Humidity,4.24,20.0,5.09,55.63,55.63,0.0,0,0.0
+pomegranate,Pomegranate,humidity,Relative Humidity,4.24,40.0,5.94,55.63,55.63,0.0,0,0.0
+pomegranate,Pomegranate,ec,Electrical Conductivity (EC),4.15,-40.0,2.49,55.63,54.74,-0.89,23,0.04
+pomegranate,Pomegranate,ec,Electrical Conductivity (EC),4.15,-20.0,3.32,55.63,55.2,-0.42,0,0.0381
+pomegranate,Pomegranate,ec,Electrical Conductivity (EC),4.15,-10.0,3.74,55.63,55.4,-0.23,0,0.0412
+pomegranate,Pomegranate,ec,Electrical Conductivity (EC),4.15,10.0,4.57,55.63,55.85,0.23,0,0.0409
+pomegranate,Pomegranate,ec,Electrical Conductivity (EC),4.15,20.0,4.98,55.63,56.07,0.44,1,0.0396
+pomegranate,Pomegranate,ec,Electrical Conductivity (EC),4.15,40.0,5.81,55.63,56.53,0.9,1,0.0406
+pomegranate,Pomegranate,nitrogen,Available Nitrogen (N),3.53,-40.0,2.12,55.63,54.93,-0.7,23,0.0315
+pomegranate,Pomegranate,nitrogen,Available Nitrogen (N),3.53,-20.0,2.82,55.63,55.28,-0.35,1,0.0316
+pomegranate,Pomegranate,nitrogen,Available Nitrogen (N),3.53,-10.0,3.18,55.63,55.45,-0.18,0,0.0317
+pomegranate,Pomegranate,nitrogen,Available Nitrogen (N),3.53,10.0,3.88,55.63,55.81,0.18,0,0.0328
+pomegranate,Pomegranate,nitrogen,Available Nitrogen (N),3.53,20.0,4.24,55.63,55.99,0.36,1,0.0323
+pomegranate,Pomegranate,nitrogen,Available Nitrogen (N),3.53,40.0,4.94,55.63,56.32,0.7,1,0.0313
+pomegranate,Pomegranate,phosphorus,Available Phosphorus (P),3.24,-40.0,1.94,55.63,54.94,-0.69,23,0.031
+pomegranate,Pomegranate,phosphorus,Available Phosphorus (P),3.24,-20.0,2.59,55.63,55.29,-0.34,1,0.0305
+pomegranate,Pomegranate,phosphorus,Available Phosphorus (P),3.24,-10.0,2.92,55.63,55.48,-0.15,0,0.0263
+pomegranate,Pomegranate,phosphorus,Available Phosphorus (P),3.24,10.0,3.56,55.63,55.81,0.19,0,0.0334
+pomegranate,Pomegranate,phosphorus,Available Phosphorus (P),3.24,20.0,3.89,55.63,55.98,0.36,1,0.0321
+pomegranate,Pomegranate,phosphorus,Available Phosphorus (P),3.24,40.0,4.54,55.63,56.34,0.71,1,0.0321
+pomegranate,Pomegranate,potassium,Available Potassium (K),3.4,-40.0,2.04,55.63,54.91,-0.71,23,0.0321
+pomegranate,Pomegranate,potassium,Available Potassium (K),3.4,-20.0,2.72,55.63,55.25,-0.37,1,0.0335
+pomegranate,Pomegranate,potassium,Available Potassium (K),3.4,-10.0,3.06,55.63,55.46,-0.17,0,0.03
+pomegranate,Pomegranate,potassium,Available Potassium (K),3.4,10.0,3.74,55.63,55.82,0.19,0,0.0347
+pomegranate,Pomegranate,potassium,Available Potassium (K),3.4,20.0,4.08,55.63,56.0,0.37,1,0.0332
+pomegranate,Pomegranate,potassium,Available Potassium (K),3.4,40.0,4.76,55.63,56.35,0.73,1,0.0326
+soybean,Soybean,texture,Textural Class,29.97,-40.0,17.98,53.29,60.55,7.26,92,-0.3405
+soybean,Soybean,texture,Textural Class,29.97,-20.0,23.98,53.29,56.86,3.57,30,-0.335
+soybean,Soybean,texture,Textural Class,29.97,-10.0,26.97,53.29,55.05,1.76,23,-0.3309
+soybean,Soybean,texture,Textural Class,29.97,10.0,32.97,53.29,51.6,-1.69,23,-0.3175
+soybean,Soybean,texture,Textural Class,29.97,20.0,35.96,53.29,49.92,-3.37,23,-0.3165
+soybean,Soybean,texture,Textural Class,29.97,40.0,41.96,53.29,46.68,-6.61,28,-0.3103
+soybean,Soybean,ph,Soil pH,16.74,-40.0,10.04,53.29,52.93,-0.36,18,0.0168
+soybean,Soybean,ph,Soil pH,16.74,-20.0,13.39,53.29,53.13,-0.16,2,0.0152
+soybean,Soybean,ph,Soil pH,16.74,-10.0,15.07,53.29,53.21,-0.08,1,0.0153
+soybean,Soybean,ph,Soil pH,16.74,10.0,18.41,53.29,53.39,0.1,3,0.0182
+soybean,Soybean,ph,Soil pH,16.74,20.0,20.09,53.29,53.48,0.19,6,0.0181
+soybean,Soybean,ph,Soil pH,16.74,40.0,23.44,53.29,53.65,0.36,6,0.0168
+soybean,Soybean,oc,Organic Carbon (OC),10.98,-40.0,6.59,53.29,52.5,-0.79,19,0.0368
+soybean,Soybean,oc,Organic Carbon (OC),10.98,-20.0,8.78,53.29,52.9,-0.39,1,0.0363
+soybean,Soybean,oc,Organic Carbon (OC),10.98,-10.0,9.88,53.29,53.11,-0.18,1,0.0341
+soybean,Soybean,oc,Organic Carbon (OC),10.98,10.0,12.08,53.29,53.5,0.21,0,0.0387
+soybean,Soybean,oc,Organic Carbon (OC),10.98,20.0,13.18,53.29,53.69,0.4,0,0.0374
+soybean,Soybean,oc,Organic Carbon (OC),10.98,40.0,15.37,53.29,54.08,0.79,1,0.0371
+soybean,Soybean,caco3,Calcium Carbonate (CaCO3),8.24,-40.0,4.94,53.29,52.15,-1.14,22,0.0537
+soybean,Soybean,caco3,Calcium Carbonate (CaCO3),8.24,-20.0,6.59,53.29,52.72,-0.57,22,0.0531
+soybean,Soybean,caco3,Calcium Carbonate (CaCO3),8.24,-10.0,7.42,53.29,53.01,-0.28,1,0.0527
+soybean,Soybean,caco3,Calcium Carbonate (CaCO3),8.24,10.0,9.06,53.29,53.59,0.3,0,0.0554
+soybean,Soybean,caco3,Calcium Carbonate (CaCO3),8.24,20.0,9.89,53.29,53.86,0.57,0,0.0533
+soybean,Soybean,caco3,Calcium Carbonate (CaCO3),8.24,40.0,11.54,53.29,54.43,1.14,1,0.0537
+soybean,Soybean,rainfall,Annual Rainfall / Irrigation,9.28,-40.0,5.57,53.29,53.29,0.0,0,-0.0
+soybean,Soybean,rainfall,Annual Rainfall / Irrigation,9.28,-20.0,7.42,53.29,53.29,0.0,0,-0.0
+soybean,Soybean,rainfall,Annual Rainfall / Irrigation,9.28,-10.0,8.35,53.29,53.29,0.0,0,-0.0
+soybean,Soybean,rainfall,Annual Rainfall / Irrigation,9.28,10.0,10.21,53.29,53.29,0.0,0,0.0
+soybean,Soybean,rainfall,Annual Rainfall / Irrigation,9.28,20.0,11.14,53.29,53.29,0.0,0,0.0
+soybean,Soybean,rainfall,Annual Rainfall / Irrigation,9.28,40.0,12.99,53.29,53.29,0.0,0,0.0
+soybean,Soybean,temperature,Mean Temperature,6.53,-40.0,3.92,53.29,53.29,0.0,0,-0.0
+soybean,Soybean,temperature,Mean Temperature,6.53,-20.0,5.22,53.29,53.29,0.0,0,-0.0
+soybean,Soybean,temperature,Mean Temperature,6.53,-10.0,5.88,53.29,53.29,0.0,0,-0.0
+soybean,Soybean,temperature,Mean Temperature,6.53,10.0,7.18,53.29,53.29,0.0,0,0.0
+soybean,Soybean,temperature,Mean Temperature,6.53,20.0,7.84,53.29,53.29,0.0,0,0.0
+soybean,Soybean,temperature,Mean Temperature,6.53,40.0,9.14,53.29,53.29,0.0,0,0.0
+soybean,Soybean,humidity,Relative Humidity,5.28,-40.0,3.17,53.29,53.29,0.0,0,-0.0
+soybean,Soybean,humidity,Relative Humidity,5.28,-20.0,4.22,53.29,53.29,0.0,0,-0.0
+soybean,Soybean,humidity,Relative Humidity,5.28,-10.0,4.75,53.29,53.29,0.0,0,-0.0
+soybean,Soybean,humidity,Relative Humidity,5.28,10.0,5.81,53.29,53.29,0.0,0,0.0
+soybean,Soybean,humidity,Relative Humidity,5.28,20.0,6.34,53.29,53.29,0.0,0,0.0
+soybean,Soybean,humidity,Relative Humidity,5.28,40.0,7.39,53.29,53.29,0.0,0,0.0
+soybean,Soybean,ec,Electrical Conductivity (EC),4.73,-40.0,2.84,53.29,52.16,-1.13,22,0.0529
+soybean,Soybean,ec,Electrical Conductivity (EC),4.73,-20.0,3.78,53.29,52.73,-0.56,4,0.0525
+soybean,Soybean,ec,Electrical Conductivity (EC),4.73,-10.0,4.26,53.29,53.02,-0.27,1,0.0515
+soybean,Soybean,ec,Electrical Conductivity (EC),4.73,10.0,5.2,53.29,53.59,0.3,0,0.0562
+soybean,Soybean,ec,Electrical Conductivity (EC),4.73,20.0,5.68,53.29,53.86,0.57,0,0.0537
+soybean,Soybean,ec,Electrical Conductivity (EC),4.73,40.0,6.62,53.29,54.43,1.14,0,0.0535
+soybean,Soybean,nitrogen,Available Nitrogen (N),3.04,-40.0,1.82,53.29,52.63,-0.66,3,0.0308
+soybean,Soybean,nitrogen,Available Nitrogen (N),3.04,-20.0,2.43,53.29,52.96,-0.33,1,0.0313
+soybean,Soybean,nitrogen,Available Nitrogen (N),3.04,-10.0,2.74,53.29,53.14,-0.15,1,0.0289
+soybean,Soybean,nitrogen,Available Nitrogen (N),3.04,10.0,3.34,53.29,53.46,0.17,0,0.0323
+soybean,Soybean,nitrogen,Available Nitrogen (N),3.04,20.0,3.65,53.29,53.63,0.34,0,0.032
+soybean,Soybean,nitrogen,Available Nitrogen (N),3.04,40.0,4.26,53.29,53.97,0.68,0,0.0319
+soybean,Soybean,phosphorus,Available Phosphorus (P),2.87,-40.0,1.72,53.29,52.62,-0.67,6,0.0314
+soybean,Soybean,phosphorus,Available Phosphorus (P),2.87,-20.0,2.3,53.29,52.96,-0.33,1,0.0306
+soybean,Soybean,phosphorus,Available Phosphorus (P),2.87,-10.0,2.58,53.29,53.14,-0.15,1,0.0288
+soybean,Soybean,phosphorus,Available Phosphorus (P),2.87,10.0,3.16,53.29,53.47,0.18,0,0.0343
+soybean,Soybean,phosphorus,Available Phosphorus (P),2.87,20.0,3.44,53.29,53.63,0.34,0,0.0322
+soybean,Soybean,phosphorus,Available Phosphorus (P),2.87,40.0,4.02,53.29,53.97,0.68,0,0.0319
+soybean,Soybean,potassium,Available Potassium (K),2.34,-40.0,1.4,53.29,52.86,-0.43,1,0.0202
+soybean,Soybean,potassium,Available Potassium (K),2.34,-20.0,1.87,53.29,53.08,-0.21,0,0.0197
+soybean,Soybean,potassium,Available Potassium (K),2.34,-10.0,2.11,53.29,53.19,-0.09,0,0.0178
+soybean,Soybean,potassium,Available Potassium (K),2.34,10.0,2.57,53.29,53.43,0.14,0,0.0259
+soybean,Soybean,potassium,Available Potassium (K),2.34,20.0,2.81,53.29,53.51,0.22,0,0.0209
+soybean,Soybean,potassium,Available Potassium (K),2.34,40.0,3.28,53.29,53.74,0.45,0,0.0209
+maize,Maize,texture,Textural Class,30.33,-40.0,18.2,54.36,61.95,7.59,123,-0.3488
+maize,Maize,texture,Textural Class,30.33,-20.0,24.26,54.36,58.07,3.71,39,-0.3417
+maize,Maize,texture,Textural Class,30.33,-10.0,27.3,54.36,56.2,1.84,23,-0.338
+maize,Maize,texture,Textural Class,30.33,10.0,33.36,54.36,52.56,-1.8,17,-0.3311
+maize,Maize,texture,Textural Class,30.33,20.0,36.4,54.36,50.82,-3.54,23,-0.3257
+maize,Maize,texture,Textural Class,30.33,40.0,42.46,54.36,47.43,-6.93,25,-0.3185
+maize,Maize,ph,Soil pH,15.31,-40.0,9.19,54.36,54.14,-0.22,2,0.0102
+maize,Maize,ph,Soil pH,15.31,-20.0,12.25,54.36,54.25,-0.11,2,0.01
+maize,Maize,ph,Soil pH,15.31,-10.0,13.78,54.36,54.31,-0.05,0,0.0085
+maize,Maize,ph,Soil pH,15.31,10.0,16.84,54.36,54.42,0.06,0,0.012
+maize,Maize,ph,Soil pH,15.31,20.0,18.37,54.36,54.48,0.12,0,0.0106
+maize,Maize,ph,Soil pH,15.31,40.0,21.43,54.36,54.58,0.22,29,0.01
+maize,Maize,oc,Organic Carbon (OC),10.21,-40.0,6.13,54.36,53.7,-0.66,1,0.0302
+maize,Maize,oc,Organic Carbon (OC),10.21,-20.0,8.17,54.36,54.03,-0.33,1,0.03
+maize,Maize,oc,Organic Carbon (OC),10.21,-10.0,9.19,54.36,54.2,-0.16,0,0.0293
+maize,Maize,oc,Organic Carbon (OC),10.21,10.0,11.23,54.36,54.53,0.17,0,0.032
+maize,Maize,oc,Organic Carbon (OC),10.21,20.0,12.25,54.36,54.7,0.34,0,0.0314
+maize,Maize,oc,Organic Carbon (OC),10.21,40.0,14.29,54.36,55.02,0.66,23,0.0303
+maize,Maize,caco3,Calcium Carbonate (CaCO3),7.17,-40.0,4.3,54.36,53.42,-0.94,17,0.0432
+maize,Maize,caco3,Calcium Carbonate (CaCO3),7.17,-20.0,5.74,54.36,53.88,-0.48,1,0.0438
+maize,Maize,caco3,Calcium Carbonate (CaCO3),7.17,-10.0,6.45,54.36,54.14,-0.22,1,0.0414
+maize,Maize,caco3,Calcium Carbonate (CaCO3),7.17,10.0,7.89,54.36,54.6,0.24,0,0.0441
+maize,Maize,caco3,Calcium Carbonate (CaCO3),7.17,20.0,8.6,54.36,54.83,0.47,0,0.0435
+maize,Maize,caco3,Calcium Carbonate (CaCO3),7.17,40.0,10.04,54.36,55.28,0.92,0,0.0425
+maize,Maize,rainfall,Annual Rainfall / Irrigation,8.19,-40.0,4.91,54.36,54.36,0.0,0,-0.0
+maize,Maize,rainfall,Annual Rainfall / Irrigation,8.19,-20.0,6.55,54.36,54.36,0.0,0,-0.0
+maize,Maize,rainfall,Annual Rainfall / Irrigation,8.19,-10.0,7.37,54.36,54.36,0.0,0,-0.0
+maize,Maize,rainfall,Annual Rainfall / Irrigation,8.19,10.0,9.01,54.36,54.36,0.0,0,0.0
+maize,Maize,rainfall,Annual Rainfall / Irrigation,8.19,20.0,9.83,54.36,54.36,0.0,0,0.0
+maize,Maize,rainfall,Annual Rainfall / Irrigation,8.19,40.0,11.47,54.36,54.36,0.0,0,0.0
+maize,Maize,temperature,Mean Temperature,6.74,-40.0,4.04,54.36,54.36,0.0,0,-0.0
+maize,Maize,temperature,Mean Temperature,6.74,-20.0,5.39,54.36,54.36,0.0,0,-0.0
+maize,Maize,temperature,Mean Temperature,6.74,-10.0,6.07,54.36,54.36,0.0,0,-0.0
+maize,Maize,temperature,Mean Temperature,6.74,10.0,7.41,54.36,54.36,0.0,0,0.0
+maize,Maize,temperature,Mean Temperature,6.74,20.0,8.09,54.36,54.36,0.0,0,0.0
+maize,Maize,temperature,Mean Temperature,6.74,40.0,9.44,54.36,54.36,0.0,0,0.0
+maize,Maize,humidity,Relative Humidity,5.71,-40.0,3.43,54.36,54.36,0.0,0,-0.0
+maize,Maize,humidity,Relative Humidity,5.71,-20.0,4.57,54.36,54.36,0.0,0,-0.0
+maize,Maize,humidity,Relative Humidity,5.71,-10.0,5.14,54.36,54.36,0.0,0,-0.0
+maize,Maize,humidity,Relative Humidity,5.71,10.0,6.28,54.36,54.36,0.0,0,0.0
+maize,Maize,humidity,Relative Humidity,5.71,20.0,6.85,54.36,54.36,0.0,0,0.0
+maize,Maize,humidity,Relative Humidity,5.71,40.0,7.99,54.36,54.36,0.0,0,0.0
+maize,Maize,ec,Electrical Conductivity (EC),4.62,-40.0,2.77,54.36,53.29,-1.07,1,0.0492
+maize,Maize,ec,Electrical Conductivity (EC),4.62,-20.0,3.7,54.36,53.82,-0.54,1,0.0495
+maize,Maize,ec,Electrical Conductivity (EC),4.62,-10.0,4.16,54.36,54.1,-0.26,0,0.0475
+maize,Maize,ec,Electrical Conductivity (EC),4.62,10.0,5.08,54.36,54.63,0.27,0,0.0498
+maize,Maize,ec,Electrical Conductivity (EC),4.62,20.0,5.54,54.36,54.9,0.54,0,0.0498
+maize,Maize,ec,Electrical Conductivity (EC),4.62,40.0,6.47,54.36,55.43,1.07,22,0.049
+maize,Maize,nitrogen,Available Nitrogen (N),4.23,-40.0,2.54,54.36,53.45,-0.91,1,0.0418
+maize,Maize,nitrogen,Available Nitrogen (N),4.23,-20.0,3.38,54.36,53.91,-0.45,1,0.0417
+maize,Maize,nitrogen,Available Nitrogen (N),4.23,-10.0,3.81,54.36,54.13,-0.23,0,0.0422
+maize,Maize,nitrogen,Available Nitrogen (N),4.23,10.0,4.65,54.36,54.61,0.25,0,0.0458
+maize,Maize,nitrogen,Available Nitrogen (N),4.23,20.0,5.08,54.36,54.82,0.46,0,0.0422
+maize,Maize,nitrogen,Available Nitrogen (N),4.23,40.0,5.92,54.36,55.27,0.91,22,0.0416
+maize,Maize,phosphorus,Available Phosphorus (P),4.02,-40.0,2.41,54.36,53.43,-0.93,1,0.0426
+maize,Maize,phosphorus,Available Phosphorus (P),4.02,-20.0,3.22,54.36,53.9,-0.46,1,0.0421
+maize,Maize,phosphorus,Available Phosphorus (P),4.02,-10.0,3.62,54.36,54.13,-0.23,0,0.0419
+maize,Maize,phosphorus,Available Phosphorus (P),4.02,10.0,4.42,54.36,54.58,0.22,0,0.0413
+maize,Maize,phosphorus,Available Phosphorus (P),4.02,20.0,4.82,54.36,54.83,0.47,0,0.0433
+maize,Maize,phosphorus,Available Phosphorus (P),4.02,40.0,5.63,54.36,55.3,0.94,22,0.0432
+maize,Maize,potassium,Available Potassium (K),3.47,-40.0,2.08,54.36,53.74,-0.62,0,0.0285
+maize,Maize,potassium,Available Potassium (K),3.47,-20.0,2.78,54.36,54.05,-0.31,0,0.029
+maize,Maize,potassium,Available Potassium (K),3.47,-10.0,3.12,54.36,54.2,-0.16,0,0.0286
+maize,Maize,potassium,Available Potassium (K),3.47,10.0,3.82,54.36,54.53,0.17,0,0.0315
+maize,Maize,potassium,Available Potassium (K),3.47,20.0,4.16,54.36,54.68,0.32,0,0.029
+maize,Maize,potassium,Available Potassium (K),3.47,40.0,4.86,54.36,54.99,0.63,0,0.0291
+tomato,Tomato,texture,Textural Class,30.57,-40.0,18.34,51.43,58.33,6.91,71,-0.3358
+tomato,Tomato,texture,Textural Class,30.57,-20.0,24.46,51.43,54.79,3.37,19,-0.3272
+tomato,Tomato,texture,Textural Class,30.57,-10.0,27.51,51.43,53.1,1.67,1,-0.325
+tomato,Tomato,texture,Textural Class,30.57,10.0,33.63,51.43,49.79,-1.63,2,-0.3174
+tomato,Tomato,texture,Textural Class,30.57,20.0,36.68,51.43,48.22,-3.21,5,-0.312
+tomato,Tomato,texture,Textural Class,30.57,40.0,42.8,51.43,45.11,-6.32,11,-0.3072
+tomato,Tomato,ph,Soil pH,15.78,-40.0,9.47,51.43,50.92,-0.5,1,0.0244
+tomato,Tomato,ph,Soil pH,15.78,-20.0,12.62,51.43,51.17,-0.25,0,0.0246
+tomato,Tomato,ph,Soil pH,15.78,-10.0,14.2,51.43,51.29,-0.13,0,0.0256
+tomato,Tomato,ph,Soil pH,15.78,10.0,17.36,51.43,51.53,0.11,2,0.0211
+tomato,Tomato,ph,Soil pH,15.78,20.0,18.94,51.43,51.69,0.26,2,0.0254
+tomato,Tomato,ph,Soil pH,15.78,40.0,22.09,51.43,51.93,0.5,4,0.0245
+tomato,Tomato,oc,Organic Carbon (OC),10.44,-40.0,6.26,51.43,50.59,-0.84,2,0.0406
+tomato,Tomato,oc,Organic Carbon (OC),10.44,-20.0,8.35,51.43,51.01,-0.41,2,0.0402
+tomato,Tomato,oc,Organic Carbon (OC),10.44,-10.0,9.4,51.43,51.23,-0.2,0,0.039
+tomato,Tomato,oc,Organic Carbon (OC),10.44,10.0,11.48,51.43,51.63,0.21,0,0.0401
+tomato,Tomato,oc,Organic Carbon (OC),10.44,20.0,12.53,51.43,51.83,0.41,0,0.0394
+tomato,Tomato,oc,Organic Carbon (OC),10.44,40.0,14.62,51.43,52.26,0.84,0,0.0407
+tomato,Tomato,caco3,Calcium Carbonate (CaCO3),7.54,-40.0,4.52,51.43,50.32,-1.11,2,0.0539
+tomato,Tomato,caco3,Calcium Carbonate (CaCO3),7.54,-20.0,6.03,51.43,50.87,-0.55,2,0.0539
+tomato,Tomato,caco3,Calcium Carbonate (CaCO3),7.54,-10.0,6.79,51.43,51.16,-0.26,2,0.0512
+tomato,Tomato,caco3,Calcium Carbonate (CaCO3),7.54,10.0,8.29,51.43,51.71,0.28,0,0.0544
+tomato,Tomato,caco3,Calcium Carbonate (CaCO3),7.54,20.0,9.05,51.43,51.97,0.55,0,0.0531
+tomato,Tomato,caco3,Calcium Carbonate (CaCO3),7.54,40.0,10.56,51.43,52.52,1.09,1,0.0531
+tomato,Tomato,rainfall,Annual Rainfall / Irrigation,8.56,-40.0,5.14,51.43,51.43,0.0,0,-0.0
+tomato,Tomato,rainfall,Annual Rainfall / Irrigation,8.56,-20.0,6.85,51.43,51.43,0.0,0,-0.0
+tomato,Tomato,rainfall,Annual Rainfall / Irrigation,8.56,-10.0,7.7,51.43,51.43,0.0,0,-0.0
+tomato,Tomato,rainfall,Annual Rainfall / Irrigation,8.56,10.0,9.42,51.43,51.43,0.0,0,0.0
+tomato,Tomato,rainfall,Annual Rainfall / Irrigation,8.56,20.0,10.27,51.43,51.43,0.0,0,0.0
+tomato,Tomato,rainfall,Annual Rainfall / Irrigation,8.56,40.0,11.98,51.43,51.43,0.0,0,0.0
+tomato,Tomato,temperature,Mean Temperature,6.59,-40.0,3.95,51.43,51.43,0.0,0,-0.0
+tomato,Tomato,temperature,Mean Temperature,6.59,-20.0,5.27,51.43,51.43,0.0,0,-0.0
+tomato,Tomato,temperature,Mean Temperature,6.59,-10.0,5.93,51.43,51.43,0.0,0,-0.0
+tomato,Tomato,temperature,Mean Temperature,6.59,10.0,7.25,51.43,51.43,0.0,0,0.0
+tomato,Tomato,temperature,Mean Temperature,6.59,20.0,7.91,51.43,51.43,0.0,0,0.0
+tomato,Tomato,temperature,Mean Temperature,6.59,40.0,9.23,51.43,51.43,0.0,0,0.0
+tomato,Tomato,humidity,Relative Humidity,4.66,-40.0,2.8,51.43,51.43,0.0,0,-0.0
+tomato,Tomato,humidity,Relative Humidity,4.66,-20.0,3.73,51.43,51.43,0.0,0,-0.0
+tomato,Tomato,humidity,Relative Humidity,4.66,-10.0,4.19,51.43,51.43,0.0,0,-0.0
+tomato,Tomato,humidity,Relative Humidity,4.66,10.0,5.13,51.43,51.43,0.0,0,0.0
+tomato,Tomato,humidity,Relative Humidity,4.66,20.0,5.59,51.43,51.43,0.0,0,0.0
+tomato,Tomato,humidity,Relative Humidity,4.66,40.0,6.52,51.43,51.43,0.0,0,0.0
+tomato,Tomato,ec,Electrical Conductivity (EC),4.65,-40.0,2.79,51.43,50.29,-1.13,2,0.0551
+tomato,Tomato,ec,Electrical Conductivity (EC),4.65,-20.0,3.72,51.43,50.84,-0.58,2,0.0565
+tomato,Tomato,ec,Electrical Conductivity (EC),4.65,-10.0,4.19,51.43,51.14,-0.29,2,0.0556
+tomato,Tomato,ec,Electrical Conductivity (EC),4.65,10.0,5.12,51.43,51.7,0.27,0,0.0532
+tomato,Tomato,ec,Electrical Conductivity (EC),4.65,20.0,5.58,51.43,51.98,0.56,0,0.0542
+tomato,Tomato,ec,Electrical Conductivity (EC),4.65,40.0,6.51,51.43,52.55,1.13,1,0.0548
+tomato,Tomato,nitrogen,Available Nitrogen (N),3.93,-40.0,2.36,51.43,50.51,-0.91,2,0.0443
+tomato,Tomato,nitrogen,Available Nitrogen (N),3.93,-20.0,3.14,51.43,50.97,-0.46,0,0.0444
+tomato,Tomato,nitrogen,Available Nitrogen (N),3.93,-10.0,3.54,51.43,51.21,-0.22,0,0.0419
+tomato,Tomato,nitrogen,Available Nitrogen (N),3.93,10.0,4.32,51.43,51.66,0.23,0,0.0449
+tomato,Tomato,nitrogen,Available Nitrogen (N),3.93,20.0,4.72,51.43,51.86,0.44,0,0.0425
+tomato,Tomato,nitrogen,Available Nitrogen (N),3.93,40.0,5.5,51.43,52.33,0.9,0,0.0438
+tomato,Tomato,phosphorus,Available Phosphorus (P),3.55,-40.0,2.13,51.43,50.55,-0.88,2,0.0428
+tomato,Tomato,phosphorus,Available Phosphorus (P),3.55,-20.0,2.84,51.43,51.0,-0.42,2,0.0412
+tomato,Tomato,phosphorus,Available Phosphorus (P),3.55,-10.0,3.19,51.43,51.21,-0.22,2,0.042
+tomato,Tomato,phosphorus,Available Phosphorus (P),3.55,10.0,3.91,51.43,51.65,0.23,0,0.0445
+tomato,Tomato,phosphorus,Available Phosphorus (P),3.55,20.0,4.26,51.43,51.87,0.44,0,0.0431
+tomato,Tomato,phosphorus,Available Phosphorus (P),3.55,40.0,4.97,51.43,52.29,0.86,0,0.0418
+tomato,Tomato,potassium,Available Potassium (K),3.73,-40.0,2.24,51.43,51.81,0.39,2,-0.0189
+tomato,Tomato,potassium,Available Potassium (K),3.73,-20.0,2.98,51.43,51.62,0.19,0,-0.0187
+tomato,Tomato,potassium,Available Potassium (K),3.73,-10.0,3.36,51.43,51.53,0.1,0,-0.0202
+tomato,Tomato,potassium,Available Potassium (K),3.73,10.0,4.1,51.43,51.34,-0.09,0,-0.0177
+tomato,Tomato,potassium,Available Potassium (K),3.73,20.0,4.48,51.43,51.21,-0.21,0,-0.0209
+tomato,Tomato,potassium,Available Potassium (K),3.73,40.0,5.22,51.43,51.05,-0.38,0,-0.0183
+onion,Onion,texture,Textural Class,37.65,-40.0,22.59,47.65,55.77,8.11,51,-0.4257
+onion,Onion,texture,Textural Class,37.65,-20.0,30.12,47.65,51.61,3.95,9,-0.4147
+onion,Onion,texture,Textural Class,37.65,-10.0,33.88,47.65,49.62,1.96,7,-0.4122
+onion,Onion,texture,Textural Class,37.65,10.0,41.41,47.65,45.76,-1.89,0,-0.3963
+onion,Onion,texture,Textural Class,37.65,20.0,45.18,47.65,43.89,-3.76,4,-0.3944
+onion,Onion,texture,Textural Class,37.65,40.0,52.71,47.65,40.33,-7.32,120,-0.3842
+onion,Onion,ph,Soil pH,14.44,-40.0,8.66,47.65,46.89,-0.76,3,0.0401
+onion,Onion,ph,Soil pH,14.44,-20.0,11.55,47.65,47.28,-0.37,3,0.0386
+onion,Onion,ph,Soil pH,14.44,-10.0,13.0,47.65,47.48,-0.18,1,0.0368
+onion,Onion,ph,Soil pH,14.44,10.0,15.88,47.65,47.84,0.18,0,0.0387
+onion,Onion,ph,Soil pH,14.44,20.0,17.33,47.65,48.04,0.38,4,0.0401
+onion,Onion,ph,Soil pH,14.44,40.0,20.22,47.65,48.39,0.74,4,0.0389
+onion,Onion,oc,Organic Carbon (OC),9.24,-40.0,5.54,47.65,46.75,-0.91,0,0.0476
+onion,Onion,oc,Organic Carbon (OC),9.24,-20.0,7.39,47.65,47.21,-0.44,0,0.046
+onion,Onion,oc,Organic Carbon (OC),9.24,-10.0,8.32,47.65,47.43,-0.22,0,0.0459
+onion,Onion,oc,Organic Carbon (OC),9.24,10.0,10.16,47.65,47.89,0.23,0,0.0492
+onion,Onion,oc,Organic Carbon (OC),9.24,20.0,11.09,47.65,48.1,0.45,4,0.0472
+onion,Onion,oc,Organic Carbon (OC),9.24,40.0,12.94,47.65,48.54,0.89,5,0.0468
+onion,Onion,caco3,Calcium Carbonate (CaCO3),6.72,-40.0,4.03,47.65,46.59,-1.06,0,0.0558
+onion,Onion,caco3,Calcium Carbonate (CaCO3),6.72,-20.0,5.38,47.65,47.12,-0.53,0,0.0559
+onion,Onion,caco3,Calcium Carbonate (CaCO3),6.72,-10.0,6.05,47.65,47.39,-0.26,0,0.0553
+onion,Onion,caco3,Calcium Carbonate (CaCO3),6.72,10.0,7.39,47.65,47.92,0.27,1,0.0568
+onion,Onion,caco3,Calcium Carbonate (CaCO3),6.72,20.0,8.06,47.65,48.2,0.54,1,0.057
+onion,Onion,caco3,Calcium Carbonate (CaCO3),6.72,40.0,9.41,47.65,48.72,1.06,4,0.0558
+onion,Onion,rainfall,Annual Rainfall / Irrigation,7.58,-40.0,4.55,47.65,47.65,0.0,0,-0.0
+onion,Onion,rainfall,Annual Rainfall / Irrigation,7.58,-20.0,6.06,47.65,47.65,0.0,0,-0.0
+onion,Onion,rainfall,Annual Rainfall / Irrigation,7.58,-10.0,6.82,47.65,47.65,0.0,0,-0.0
+onion,Onion,rainfall,Annual Rainfall / Irrigation,7.58,10.0,8.34,47.65,47.65,0.0,0,0.0
+onion,Onion,rainfall,Annual Rainfall / Irrigation,7.58,20.0,9.1,47.65,47.65,0.0,0,0.0
+onion,Onion,rainfall,Annual Rainfall / Irrigation,7.58,40.0,10.61,47.65,47.65,0.0,0,0.0
+onion,Onion,temperature,Mean Temperature,5.86,-40.0,3.52,47.65,47.65,0.0,0,-0.0
+onion,Onion,temperature,Mean Temperature,5.86,-20.0,4.69,47.65,47.65,0.0,0,-0.0
+onion,Onion,temperature,Mean Temperature,5.86,-10.0,5.27,47.65,47.65,0.0,0,-0.0
+onion,Onion,temperature,Mean Temperature,5.86,10.0,6.45,47.65,47.65,0.0,0,0.0
+onion,Onion,temperature,Mean Temperature,5.86,20.0,7.03,47.65,47.65,0.0,0,0.0
+onion,Onion,temperature,Mean Temperature,5.86,40.0,8.2,47.65,47.65,0.0,0,0.0
+onion,Onion,humidity,Relative Humidity,4.1,-40.0,2.46,47.65,47.65,0.0,0,-0.0
+onion,Onion,humidity,Relative Humidity,4.1,-20.0,3.28,47.65,47.65,0.0,0,-0.0
+onion,Onion,humidity,Relative Humidity,4.1,-10.0,3.69,47.65,47.65,0.0,0,-0.0
+onion,Onion,humidity,Relative Humidity,4.1,10.0,4.51,47.65,47.65,0.0,0,0.0
+onion,Onion,humidity,Relative Humidity,4.1,20.0,4.92,47.65,47.65,0.0,0,0.0
+onion,Onion,humidity,Relative Humidity,4.1,40.0,5.74,47.65,47.65,0.0,0,0.0
+onion,Onion,ec,Electrical Conductivity (EC),4.02,-40.0,2.41,47.65,46.63,-1.02,0,0.0536
+onion,Onion,ec,Electrical Conductivity (EC),4.02,-20.0,3.22,47.65,47.14,-0.51,0,0.0537
+onion,Onion,ec,Electrical Conductivity (EC),4.02,-10.0,3.62,47.65,47.41,-0.24,0,0.0504
+onion,Onion,ec,Electrical Conductivity (EC),4.02,10.0,4.42,47.65,47.91,0.26,3,0.0536
+onion,Onion,ec,Electrical Conductivity (EC),4.02,20.0,4.82,47.65,48.17,0.52,3,0.0545
+onion,Onion,ec,Electrical Conductivity (EC),4.02,40.0,5.63,47.65,48.69,1.03,5,0.0542
+onion,Onion,nitrogen,Available Nitrogen (N),3.65,-40.0,2.19,47.65,46.78,-0.87,0,0.0458
+onion,Onion,nitrogen,Available Nitrogen (N),3.65,-20.0,2.92,47.65,47.21,-0.44,0,0.0461
+onion,Onion,nitrogen,Available Nitrogen (N),3.65,-10.0,3.28,47.65,47.45,-0.2,0,0.0429
+onion,Onion,nitrogen,Available Nitrogen (N),3.65,10.0,4.02,47.65,47.88,0.23,0,0.048
+onion,Onion,nitrogen,Available Nitrogen (N),3.65,20.0,4.38,47.65,48.1,0.45,1,0.0472
+onion,Onion,nitrogen,Available Nitrogen (N),3.65,40.0,5.11,47.65,48.54,0.88,3,0.0463
+onion,Onion,phosphorus,Available Phosphorus (P),3.28,-40.0,1.97,47.65,46.82,-0.83,0,0.0437
+onion,Onion,phosphorus,Available Phosphorus (P),3.28,-20.0,2.62,47.65,47.25,-0.41,0,0.0426
+onion,Onion,phosphorus,Available Phosphorus (P),3.28,-10.0,2.95,47.65,47.45,-0.2,0,0.0429
+onion,Onion,phosphorus,Available Phosphorus (P),3.28,10.0,3.61,47.65,47.86,0.21,0,0.0444
+onion,Onion,phosphorus,Available Phosphorus (P),3.28,20.0,3.94,47.65,48.08,0.43,3,0.0451
+onion,Onion,phosphorus,Available Phosphorus (P),3.28,40.0,4.59,47.65,48.48,0.82,5,0.0433
+onion,Onion,potassium,Available Potassium (K),3.46,-40.0,2.08,47.65,47.96,0.3,0,-0.016
+onion,Onion,potassium,Available Potassium (K),3.46,-20.0,2.77,47.65,47.81,0.16,0,-0.017
+onion,Onion,potassium,Available Potassium (K),3.46,-10.0,3.11,47.65,47.73,0.07,0,-0.0156
+onion,Onion,potassium,Available Potassium (K),3.46,10.0,3.81,47.65,47.58,-0.07,0,-0.0152
+onion,Onion,potassium,Available Potassium (K),3.46,20.0,4.15,47.65,47.5,-0.15,1,-0.0158
+onion,Onion,potassium,Available Potassium (K),3.46,40.0,4.84,47.65,47.36,-0.29,2,-0.0151
+banana,Banana,texture,Textural Class,28.0,-40.0,16.8,55.86,62.17,6.31,108,-0.2823
+banana,Banana,texture,Textural Class,28.0,-20.0,22.4,55.86,58.98,3.12,26,-0.2791
+banana,Banana,texture,Textural Class,28.0,-10.0,25.2,55.86,57.43,1.57,10,-0.2809
+banana,Banana,texture,Textural Class,28.0,10.0,30.8,55.86,54.33,-1.53,24,-0.2741
+banana,Banana,texture,Textural Class,28.0,20.0,33.6,55.86,52.81,-3.05,42,-0.273
+banana,Banana,texture,Textural Class,28.0,40.0,39.2,55.86,49.83,-6.03,44,-0.2698
+banana,Banana,ph,Soil pH,16.0,-40.0,9.6,55.86,55.78,-0.08,25,0.0035
+banana,Banana,ph,Soil pH,16.0,-20.0,12.8,55.86,55.8,-0.06,24,0.0055
+banana,Banana,ph,Soil pH,16.0,-10.0,14.4,55.86,55.83,-0.03,7,0.0051
+banana,Banana,ph,Soil pH,16.0,10.0,17.6,55.86,55.87,0.01,0,0.0019
+banana,Banana,ph,Soil pH,16.0,20.0,19.2,55.86,55.89,0.03,6,0.003
+banana,Banana,ph,Soil pH,16.0,40.0,22.4,55.86,55.95,0.09,10,0.0039
+banana,Banana,oc,Organic Carbon (OC),12.0,-40.0,7.2,55.86,56.92,1.07,4,-0.0477
+banana,Banana,oc,Organic Carbon (OC),12.0,-20.0,9.6,55.86,56.39,0.53,1,-0.0476
+banana,Banana,oc,Organic Carbon (OC),12.0,-10.0,10.8,55.86,56.13,0.27,0,-0.0488
+banana,Banana,oc,Organic Carbon (OC),12.0,10.0,13.2,55.86,55.59,-0.26,0,-0.0474
+banana,Banana,oc,Organic Carbon (OC),12.0,20.0,14.4,55.86,55.32,-0.53,6,-0.0478
+banana,Banana,oc,Organic Carbon (OC),12.0,40.0,16.8,55.86,54.8,-1.05,22,-0.0472
+banana,Banana,caco3,Calcium Carbonate (CaCO3),8.0,-40.0,4.8,55.86,54.96,-0.9,23,0.0403
+banana,Banana,caco3,Calcium Carbonate (CaCO3),8.0,-20.0,6.4,55.86,55.41,-0.45,6,0.0405
+banana,Banana,caco3,Calcium Carbonate (CaCO3),8.0,-10.0,7.2,55.86,55.63,-0.22,0,0.0402
+banana,Banana,caco3,Calcium Carbonate (CaCO3),8.0,10.0,8.8,55.86,56.08,0.23,0,0.0405
+banana,Banana,caco3,Calcium Carbonate (CaCO3),8.0,20.0,9.6,55.86,56.29,0.43,0,0.0389
+banana,Banana,caco3,Calcium Carbonate (CaCO3),8.0,40.0,11.2,55.86,56.74,0.88,1,0.0396
+banana,Banana,rainfall,Annual Rainfall / Irrigation,14.0,-40.0,8.4,55.86,52.51,-3.35,42,0.1498
+banana,Banana,rainfall,Annual Rainfall / Irrigation,14.0,-20.0,11.2,55.86,54.2,-1.66,23,0.1486
+banana,Banana,rainfall,Annual Rainfall / Irrigation,14.0,-10.0,12.6,55.86,55.02,-0.84,22,0.1499
+banana,Banana,rainfall,Annual Rainfall / Irrigation,14.0,10.0,15.4,55.86,56.68,0.82,6,0.1465
+banana,Banana,rainfall,Annual Rainfall / Irrigation,14.0,20.0,16.8,55.86,57.48,1.63,11,0.1455
+banana,Banana,rainfall,Annual Rainfall / Irrigation,14.0,40.0,19.6,55.86,59.12,3.26,28,0.1459
+banana,Banana,temperature,Mean Temperature,8.0,-40.0,4.8,55.86,55.86,0.0,0,-0.0
+banana,Banana,temperature,Mean Temperature,8.0,-20.0,6.4,55.86,55.86,0.0,0,-0.0
+banana,Banana,temperature,Mean Temperature,8.0,-10.0,7.2,55.86,55.86,0.0,0,-0.0
+banana,Banana,temperature,Mean Temperature,8.0,10.0,8.8,55.86,55.86,0.0,0,0.0
+banana,Banana,temperature,Mean Temperature,8.0,20.0,9.6,55.86,55.86,0.0,0,0.0
+banana,Banana,temperature,Mean Temperature,8.0,40.0,11.2,55.86,55.86,0.0,0,0.0
+banana,Banana,humidity,Relative Humidity,5.0,-40.0,3.0,55.86,55.86,0.0,0,-0.0
+banana,Banana,humidity,Relative Humidity,5.0,-20.0,4.0,55.86,55.86,0.0,0,-0.0
+banana,Banana,humidity,Relative Humidity,5.0,-10.0,4.5,55.86,55.86,0.0,0,-0.0
+banana,Banana,humidity,Relative Humidity,5.0,10.0,5.5,55.86,55.86,0.0,0,0.0
+banana,Banana,humidity,Relative Humidity,5.0,20.0,6.0,55.86,55.86,0.0,0,0.0
+banana,Banana,humidity,Relative Humidity,5.0,40.0,7.0,55.86,55.86,0.0,0,0.0
+banana,Banana,ec,Electrical Conductivity (EC),3.0,-40.0,1.8,55.86,55.25,-0.61,22,0.0274
+banana,Banana,ec,Electrical Conductivity (EC),3.0,-20.0,2.4,55.86,55.56,-0.3,6,0.0271
+banana,Banana,ec,Electrical Conductivity (EC),3.0,-10.0,2.7,55.86,55.71,-0.15,0,0.0273
+banana,Banana,ec,Electrical Conductivity (EC),3.0,10.0,3.3,55.86,56.0,0.14,0,0.0251
+banana,Banana,ec,Electrical Conductivity (EC),3.0,20.0,3.6,55.86,56.15,0.3,0,0.0265
+banana,Banana,ec,Electrical Conductivity (EC),3.0,40.0,4.2,55.86,56.45,0.59,0,0.0265
+banana,Banana,nitrogen,Available Nitrogen (N),3.0,-40.0,1.8,55.86,55.29,-0.57,22,0.0256
+banana,Banana,nitrogen,Available Nitrogen (N),3.0,-20.0,2.4,55.86,55.58,-0.28,6,0.0253
+banana,Banana,nitrogen,Available Nitrogen (N),3.0,-10.0,2.7,55.86,55.71,-0.14,0,0.0258
+banana,Banana,nitrogen,Available Nitrogen (N),3.0,10.0,3.3,55.86,55.99,0.13,0,0.0233
+banana,Banana,nitrogen,Available Nitrogen (N),3.0,20.0,3.6,55.86,56.14,0.28,0,0.0248
+banana,Banana,nitrogen,Available Nitrogen (N),3.0,40.0,4.2,55.86,56.41,0.56,1,0.0249
+banana,Banana,phosphorus,Available Phosphorus (P),2.0,-40.0,1.2,55.86,55.45,-0.41,6,0.0181
+banana,Banana,phosphorus,Available Phosphorus (P),2.0,-20.0,1.6,55.86,55.66,-0.2,0,0.0177
+banana,Banana,phosphorus,Available Phosphorus (P),2.0,-10.0,1.8,55.86,55.76,-0.1,0,0.0172
+banana,Banana,phosphorus,Available Phosphorus (P),2.0,10.0,2.2,55.86,55.96,0.1,0,0.0175
+banana,Banana,phosphorus,Available Phosphorus (P),2.0,20.0,2.4,55.86,56.06,0.2,0,0.0179
+banana,Banana,phosphorus,Available Phosphorus (P),2.0,40.0,2.8,55.86,56.26,0.4,1,0.018
+banana,Banana,potassium,Available Potassium (K),1.0,-40.0,0.6,55.86,55.74,-0.11,0,0.0051
+banana,Banana,potassium,Available Potassium (K),1.0,-20.0,0.8,55.86,55.8,-0.05,0,0.0048
+banana,Banana,potassium,Available Potassium (K),1.0,-10.0,0.9,55.86,55.83,-0.03,0,0.005
+banana,Banana,potassium,Available Potassium (K),1.0,10.0,1.1,55.86,55.89,0.03,0,0.005
+banana,Banana,potassium,Available Potassium (K),1.0,20.0,1.2,55.86,55.91,0.05,0,0.0043
+banana,Banana,potassium,Available Potassium (K),1.0,40.0,1.4,55.86,55.96,0.1,0,0.0046

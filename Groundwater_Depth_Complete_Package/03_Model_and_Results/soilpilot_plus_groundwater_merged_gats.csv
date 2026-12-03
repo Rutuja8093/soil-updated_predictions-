@@ -1,0 +1,238 @@
+polygon_id,display_label,gat_no,dem_elevation_m,twi,slope_deg,gw_nov_2027_m,gw_nov_2027_ft,gw_may_2027_m,gw_may_2027_ft,seasonal_drop_m,water_status,soil_texture,soil_ph,soil_soc,soil_nitrogen,soil_phosphorus,soil_potassium,soil_ec
+GAT_POLY_001,Gat 90,90,562.53,11.2,0.7,4.9,16.1,8.63,28.3,3.73,Moderate Stress (8.0-9.0m May),Sandy Clay Loam,8.43,0.63,64.0,33.2,390.0,0.65
+GAT_POLY_002,Gat 89,89,565.21,7.7,0.78,4.92,16.1,8.65,28.4,3.73,Moderate Stress (8.0-9.0m May),Sandy Clay Loam,8.43,0.64,64.0,33.2,390.0,0.65
+GAT_POLY_003,Gat 88,88,564.96,8.33,0.41,4.93,16.2,8.56,28.1,3.63,Moderate Stress (8.0-9.0m May),Sandy Clay Loam,8.31,0.64,118.0,32.9,472.0,0.69
+GAT_POLY_004,Gat 86,86,566.17,8.26,0.45,4.94,16.2,8.56,28.1,3.62,Moderate Stress (8.0-9.0m May),Sandy Clay Loam,8.08,0.64,217.0,32.3,625.0,0.78
+GAT_POLY_005,Gat 87,87,566.41,7.95,0.6,4.94,16.2,8.56,28.1,3.62,Moderate Stress (8.0-9.0m May),Sandy Clay Loam,8.08,0.64,217.0,32.3,625.0,0.78
+GAT_POLY_006,Gat 85,85,565.66,9.19,0.53,4.94,16.2,8.56,28.1,3.62,Moderate Stress (8.0-9.0m May),Sandy Clay Loam,8.08,0.63,217.0,32.3,624.0,0.78
+GAT_POLY_007,Gat 83,83,566.06,8.42,0.76,4.94,16.2,8.56,28.1,3.62,Moderate Stress (8.0-9.0m May),Sandy Clay Loam,8.17,0.62,212.0,30.5,600.0,0.61
+GAT_POLY_008,Gat 84,84,563.62,9.53,1.0,4.79,15.7,8.06,26.4,3.27,Moderate Stress (8.0-9.0m May),Sandy Clay Loam,8.12,0.63,224.0,31.2,622.0,0.71
+GAT_POLY_009,Gat 91,91,566.38,7.93,0.62,4.81,15.8,8.06,26.4,3.25,Moderate Stress (8.0-9.0m May),Sandy Clay Loam,8.26,0.68,141.0,32.8,507.0,0.71
+GAT_POLY_010,Gat 92,92,566.5,8.45,0.37,4.81,15.8,8.06,26.4,3.25,Moderate Stress (8.0-9.0m May),Sandy Clay Loam,8.27,0.69,134.0,32.8,497.0,0.71
+GAT_POLY_011,Gat 93,93,566.04,9.29,0.79,4.81,15.8,8.06,26.4,3.25,Moderate Stress (8.0-9.0m May),Sandy Clay Loam,8.29,0.7,129.0,32.8,490.0,0.7
+GAT_POLY_012,Gat 94,94,566.05,8.2,0.47,4.81,15.8,8.06,26.4,3.25,Moderate Stress (8.0-9.0m May),Sandy Clay Loam,8.3,0.71,124.0,32.9,484.0,0.7
+GAT_POLY_013,Gat 82,82,564.24,8.44,0.37,4.42,14.5,8.06,26.4,3.64,Moderate Stress (8.0-9.0m May),Sandy Clay Loam,8.27,0.64,169.0,30.2,507.0,0.69
+GAT_POLY_014,Gat 95,95,564.64,7.91,0.63,4.42,14.5,8.06,26.4,3.64,Moderate Stress (8.0-9.0m May),Sandy Clay Loam,8.29,0.65,154.0,30.2,469.0,0.76
+GAT_POLY_015,Gat 96,96,562.83,8.27,0.88,4.4,14.4,8.04,26.4,3.64,Moderate Stress (8.0-9.0m May),Sandy Clay Loam,8.37,0.65,200.0,31.3,517.0,0.74
+GAT_POLY_016,Gat 97,97,562.39,8.25,0.45,4.49,14.7,8.13,26.7,3.64,Moderate Stress (8.0-9.0m May),Sandy Clay Loam,8.17,0.67,222.0,33.3,802.0,0.79
+GAT_POLY_017,Gat 99,99,560.47,7.91,1.26,4.4,14.4,8.04,26.4,3.64,Moderate Stress (8.0-9.0m May),Sandy Clay Loam,8.28,0.71,258.0,31.6,847.0,0.69
+GAT_POLY_018,Gat 98,98,559.89,7.77,0.72,4.31,14.1,7.73,25.4,3.42,Adequate (<=8.0m May),Sandy Clay Loam,8.16,0.67,228.0,30.5,425.0,0.88
+GAT_POLY_019,Gat 81,81,564.41,7.95,1.22,4.94,16.2,8.58,28.1,3.64,Moderate Stress (8.0-9.0m May),Sandy Clay Loam,8.22,0.61,190.0,30.2,579.0,0.53
+GAT_POLY_020,Gat 80,80,565.82,7.95,1.82,4.96,16.3,8.58,28.1,3.62,Moderate Stress (8.0-9.0m May),Sandy Clay Loam,8.22,0.61,190.0,30.2,579.0,0.53
+GAT_POLY_021,Gat 79,79,561.81,7.0,1.57,4.92,16.1,8.56,28.1,3.64,Moderate Stress (8.0-9.0m May),Sandy Clay Loam,8.44,0.58,188.0,25.7,431.0,0.5
+GAT_POLY_022,Gat 100,100,561.56,8.13,0.51,4.4,14.4,8.04,26.4,3.64,Moderate Stress (8.0-9.0m May),Sandy Clay Loam,8.24,0.7,236.0,30.2,617.0,0.75
+GAT_POLY_023,Gat 219,219,559.41,9.03,0.41,4.22,13.8,7.64,25.1,3.42,Adequate (<=8.0m May),Sandy Clay Loam,8.18,0.73,231.0,29.9,674.0,0.77
+GAT_POLY_024,Gat 101,101,555.69,7.26,2.42,3.98,13.1,7.19,23.6,3.21,Adequate (<=8.0m May),Sandy Loam,8.47,0.58,219.0,27.8,424.0,0.58
+GAT_POLY_025,Gat 106,106,558.99,9.63,0.45,4.22,13.8,7.64,25.1,3.42,Adequate (<=8.0m May),Sandy Clay Loam,8.23,0.71,219.0,27.4,613.0,0.71
+GAT_POLY_026,Gat 107,107,559.33,8.79,0.78,4.22,13.8,7.64,25.1,3.42,Adequate (<=8.0m May),Sandy Clay Loam,8.24,0.69,208.0,25.8,554.0,0.68
+GAT_POLY_027,Gat 108,108,557.62,7.47,0.98,4.49,14.7,7.91,26.0,3.42,Adequate (<=8.0m May),Sandy Clay Loam,8.13,0.76,215.0,26.4,735.0,0.74
+GAT_POLY_028,Gat 105,105,553.66,7.51,2.83,3.75,12.3,6.97,22.9,3.22,Adequate (<=8.0m May),Sandy Loam,8.44,0.52,176.0,24.7,391.0,0.49
+GAT_POLY_029,Gat 109,109,558.05,7.8,0.7,4.31,14.1,7.73,25.4,3.42,Adequate (<=8.0m May),Sandy Clay Loam,8.19,0.74,185.0,22.2,396.0,0.74
+GAT_POLY_030,Gat 110,110,557.55,8.42,0.38,4.56,15.0,7.98,26.2,3.42,Adequate (<=8.0m May),Sandy Clay Loam,8.07,0.81,148.0,22.6,754.0,0.77
+GAT_POLY_031,Gat 111,111,562.23,6.29,3.19,4.4,14.4,8.04,26.4,3.64,Moderate Stress (8.0-9.0m May),Sandy Clay Loam,8.24,0.67,202.0,27.3,717.0,0.61
+GAT_POLY_032,Gat 112,112,556.52,8.39,1.17,4.56,15.0,7.98,26.2,3.42,Adequate (<=8.0m May),Sandy Clay Loam,8.11,0.83,147.0,17.9,794.0,0.54
+GAT_POLY_033,Gat 113,113,561.75,6.38,2.92,4.4,14.4,8.04,26.4,3.64,Moderate Stress (8.0-9.0m May),Sandy Clay Loam,8.2,0.64,210.0,27.9,769.0,0.61
+GAT_POLY_034,Gat 119,119,554.62,9.43,0.42,3.88,12.7,7.41,24.3,3.53,Adequate (<=8.0m May),Sandy Clay Loam,8.2,0.85,191.0,27.2,707.0,0.81
+GAT_POLY_035,Gat 115,115,557.61,7.24,2.46,4.49,14.7,7.96,26.1,3.47,Adequate (<=8.0m May),Sandy Clay Loam,8.49,0.64,213.0,28.7,538.0,0.61
+GAT_POLY_036,Gat 116,116,555.55,8.33,0.83,4.03,13.2,7.56,24.8,3.53,Adequate (<=8.0m May),Sandy Clay Loam,8.59,0.67,209.0,29.1,443.0,0.58
+GAT_POLY_037,Gat 120,120,554.06,8.17,0.49,3.88,12.7,7.41,24.3,3.53,Adequate (<=8.0m May),Sandy Clay Loam,8.31,0.76,205.0,30.1,598.0,0.89
+GAT_POLY_038,Gat 118,118,554.39,7.61,0.85,3.81,12.5,7.34,24.1,3.53,Adequate (<=8.0m May),Sandy Clay Loam,8.71,0.69,212.0,32.4,459.0,0.6
+GAT_POLY_039,Gat 121,121,553.46,8.59,0.64,3.88,12.7,7.41,24.3,3.53,Adequate (<=8.0m May),Sandy Clay Loam,8.3,0.7,205.0,29.9,596.0,0.89
+GAT_POLY_040,Gat 122,122,553.41,8.7,0.23,3.57,11.7,7.36,24.1,3.79,Adequate (<=8.0m May),Sandy Clay Loam,8.27,0.65,206.0,27.4,524.0,0.88
+GAT_POLY_041,Gat 123,123,553.38,8.24,0.45,3.57,11.7,7.36,24.1,3.79,Adequate (<=8.0m May),Sandy Clay Loam,8.28,0.64,210.0,27.6,503.0,0.77
+GAT_POLY_042,Gat 124,124,551.45,9.74,0.71,3.57,11.7,7.36,24.1,3.79,Adequate (<=8.0m May),Sandy Clay Loam,8.2,0.64,218.0,30.9,578.0,0.51
+GAT_POLY_043,Gat 125,125,548.97,8.18,1.93,5.46,17.9,9.28,30.4,3.82,High Summer Stress (>9.0m May),Sandy Clay Loam,8.23,0.66,219.0,31.0,539.0,0.53
+GAT_POLY_044,Gat 126,126,544.97,7.35,1.1,5.55,18.2,9.36,30.7,3.81,High Summer Stress (>9.0m May),Sandy Clay Loam,8.15,0.51,232.0,36.3,491.0,0.56
+GAT_POLY_045,Gat 127,127,547.75,10.38,0.8,5.4,17.7,9.23,30.3,3.83,High Summer Stress (>9.0m May),Sandy Clay Loam,8.19,0.52,233.0,36.0,432.0,0.63
+GAT_POLY_046,Gat 130,130,549.45,7.91,1.27,5.4,17.7,9.23,30.3,3.83,High Summer Stress (>9.0m May),Sandy Clay Loam,8.13,0.5,239.0,39.1,450.0,0.6
+GAT_POLY_047,Gat 131,131,548.43,8.11,1.03,5.4,17.7,9.23,30.3,3.83,High Summer Stress (>9.0m May),Sandy Clay Loam,8.13,0.52,237.0,38.2,464.0,0.59
+GAT_POLY_048,Gat 132,132,547.17,6.53,2.5,5.41,17.7,9.08,29.8,3.67,High Summer Stress (>9.0m May),Sandy Clay Loam,8.19,0.54,223.0,32.9,548.0,0.52
+GAT_POLY_049,Gat 133,133,547.84,7.83,1.37,5.4,17.7,9.23,30.3,3.83,High Summer Stress (>9.0m May),Sandy Clay Loam,8.18,0.54,226.0,34.0,532.0,0.53
+GAT_POLY_050,Gat 134,134,547.63,6.71,2.09,5.36,17.6,8.93,29.3,3.57,Moderate Stress (8.0-9.0m May),Sandy Clay Loam,8.21,0.54,218.0,31.1,578.0,0.49
+GAT_POLY_051,Gat 135,135,547.64,6.95,1.65,5.36,17.6,8.93,29.3,3.57,Moderate Stress (8.0-9.0m May),Sandy Clay Loam,8.21,0.52,218.0,31.1,578.0,0.49
+GAT_POLY_052,Gat 136,136,546.75,8.59,0.32,5.41,17.7,9.08,29.8,3.67,High Summer Stress (>9.0m May),Sandy Clay Loam,8.21,0.5,218.0,31.1,574.0,0.49
+GAT_POLY_053,Gat 137,137,545.01,7.05,1.5,5.51,18.1,9.06,29.7,3.55,High Summer Stress (>9.0m May),Sandy Clay Loam,8.21,0.53,218.0,31.1,571.0,0.49
+GAT_POLY_054,Gat 138,138,545.05,7.76,0.73,5.51,18.1,9.06,29.7,3.55,High Summer Stress (>9.0m May),Sandy Clay Loam,8.21,0.51,218.0,31.1,576.0,0.49
+GAT_POLY_055,Gat 139,139,543.26,7.48,0.97,5.51,18.1,9.06,29.7,3.55,High Summer Stress (>9.0m May),Sandy Clay Loam,8.21,0.57,218.0,31.1,575.0,0.49
+GAT_POLY_056,Gat 140,140,544.47,9.79,1.26,5.51,18.1,9.06,29.7,3.55,High Summer Stress (>9.0m May),Sandy Clay Loam,8.21,0.55,218.0,31.1,578.0,0.49
+GAT_POLY_057,Gat 141,141,546.48,7.16,1.33,5.41,17.7,9.08,29.8,3.67,High Summer Stress (>9.0m May),Sandy Clay Loam,8.21,0.49,218.0,31.1,578.0,0.49
+GAT_POLY_058,Gat 128,128,551.65,10.82,0.65,3.81,12.5,7.34,24.1,3.53,Adequate (<=8.0m May),Sandy Clay Loam,8.46,0.61,213.0,27.8,397.0,0.71
+GAT_POLY_059,Gat 129,129,551.83,7.67,0.8,3.49,11.5,7.28,23.9,3.79,Adequate (<=8.0m May),Sandy Clay Loam,8.21,0.55,222.0,32.1,523.0,0.55
+GAT_POLY_060,Gat 142 (Part 1),142,550.78,10.39,0.58,3.43,11.3,6.96,22.8,3.53,Adequate (<=8.0m May),Sandy Clay Loam,8.22,0.48,217.0,29.9,546.0,0.5
+GAT_POLY_061,Gat 143,143,553.61,7.4,1.05,3.43,11.3,6.96,22.8,3.53,Adequate (<=8.0m May),Sandy Clay Loam,8.23,0.44,217.0,29.5,534.0,0.5
+GAT_POLY_062,Gat 144,144,553.51,6.62,2.3,3.75,12.3,7.02,23.0,3.27,Adequate (<=8.0m May),Sandy Loam,8.35,0.47,211.0,22.7,375.0,0.51
+GAT_POLY_063,Gat 152 (Part 1),152,553.46,7.29,1.18,3.75,12.3,7.02,23.0,3.27,Adequate (<=8.0m May),Sandy Clay Loam,8.3,0.59,203.0,23.4,299.0,0.44
+GAT_POLY_064,Gat 114,114,553.67,7.97,1.78,3.75,12.3,7.02,23.0,3.27,Adequate (<=8.0m May),Sandy Clay Loam,8.33,0.59,208.0,22.7,309.0,0.45
+GAT_POLY_065,Gat 117,117,554.58,7.7,2.35,3.81,12.5,7.34,24.1,3.53,Adequate (<=8.0m May),Sandy Clay Loam,8.39,0.6,213.0,27.5,446.0,0.59
+GAT_POLY_066,Gat 142 (Part 2),142,547.31,7.39,1.06,5.41,17.7,9.08,29.8,3.67,High Summer Stress (>9.0m May),Sandy Clay Loam,8.22,0.48,217.0,29.9,546.0,0.5
+GAT_POLY_067,Gat 149,149,544.31,6.95,1.66,5.51,18.1,9.06,29.7,3.55,High Summer Stress (>9.0m May),Sandy Clay Loam,8.31,0.61,236.0,26.7,416.0,0.33
+GAT_POLY_068,Gat 148,148,546.38,7.39,1.06,5.51,18.1,9.06,29.7,3.55,High Summer Stress (>9.0m May),Sandy Loam,8.36,0.55,222.0,23.1,356.0,0.43
+GAT_POLY_069,Gat 150,150,545.8,9.29,1.11,5.51,18.1,9.06,29.7,3.55,High Summer Stress (>9.0m May),Sandy Clay Loam,8.34,0.6,241.0,25.6,372.0,0.29
+GAT_POLY_070,Gat 147,147,547.31,10.04,1.05,5.41,17.7,9.08,29.8,3.67,High Summer Stress (>9.0m May),Sandy Loam,8.39,0.51,209.0,20.1,312.0,0.52
+GAT_POLY_071,Gat 151,151,546.97,9.11,1.14,5.41,17.7,9.08,29.8,3.67,High Summer Stress (>9.0m May),Sandy Clay Loam,8.35,0.56,232.0,24.0,355.0,0.36
+GAT_POLY_072,Gat 146,146,547.08,7.38,2.13,5.41,17.7,9.08,29.8,3.67,High Summer Stress (>9.0m May),Sandy Loam,8.38,0.52,217.0,21.5,327.0,0.46
+GAT_POLY_073,Gat 145,145,550.29,6.56,4.83,5.36,17.6,8.93,29.3,3.57,Moderate Stress (8.0-9.0m May),Sandy Loam,8.37,0.49,212.0,21.5,341.0,0.51
+GAT_POLY_074,Gat 152 (Part 2),152,546.76,9.07,1.59,5.72,18.8,9.14,30.0,3.42,High Summer Stress (>9.0m May),Sandy Clay Loam,8.3,0.59,203.0,23.4,299.0,0.44
+GAT_POLY_075,Gat 153,153,548.62,9.7,1.58,5.67,18.6,8.93,29.3,3.26,Moderate Stress (8.0-9.0m May),Sandy Clay Loam,8.12,0.57,145.0,26.3,188.0,0.5
+GAT_POLY_076,Polygon 76 (Unassigned Cadastral Parcel),UNASSIGNED,549.37,7.44,3.04,5.67,18.6,8.93,29.3,3.26,Moderate Stress (8.0-9.0m May),,,,,,,
+GAT_POLY_077,Gat 155,155,547.7,8.25,0.45,5.67,18.6,8.93,29.3,3.26,Moderate Stress (8.0-9.0m May),Sandy Clay Loam,8.28,0.61,202.0,24.8,459.0,0.49
+GAT_POLY_078,Gat 154,154,546.82,8.24,0.91,5.72,18.8,9.14,30.0,3.42,High Summer Stress (>9.0m May),Sandy Clay Loam,8.12,0.63,145.0,26.3,190.0,0.5
+GAT_POLY_079,Gat 160,160,546.33,9.05,0.61,5.83,19.1,9.12,29.9,3.29,High Summer Stress (>9.0m May),Sandy Clay Loam,8.17,0.62,214.0,34.4,483.0,0.68
+GAT_POLY_080,Gat 157,157,546.82,10.39,0.53,5.72,18.8,9.14,30.0,3.42,High Summer Stress (>9.0m May),Sandy Clay Loam,8.33,0.63,242.0,21.7,466.0,0.57
+GAT_POLY_081,Gat 156,156,547.67,7.59,1.73,5.67,18.6,8.98,29.5,3.31,Moderate Stress (8.0-9.0m May),Sandy Clay Loam,8.33,0.62,242.0,21.7,461.0,0.57
+GAT_POLY_082,Gat 159,159,546.6,8.65,1.2,5.72,18.8,9.14,30.0,3.42,High Summer Stress (>9.0m May),Sandy Clay Loam,8.33,0.65,242.0,21.7,467.0,0.57
+GAT_POLY_083,Gat 179,179,545.78,11.74,0.26,5.83,19.1,9.12,29.9,3.29,High Summer Stress (>9.0m May),Sandy Clay Loam,8.34,0.64,235.0,22.6,457.0,0.55
+GAT_POLY_084,Gat 171,171,542.65,9.76,0.4,5.51,18.1,9.06,29.7,3.55,High Summer Stress (>9.0m May),Sandy Clay Loam,8.21,0.57,218.0,31.1,578.0,0.49
+GAT_POLY_085,Gat 170,170,543.12,7.46,0.99,5.51,18.1,9.06,29.7,3.55,High Summer Stress (>9.0m May),Sandy Clay Loam,8.21,0.57,218.0,31.1,569.0,0.49
+GAT_POLY_086,Gat 169,169,543.03,8.07,0.54,5.51,18.1,9.06,29.7,3.55,High Summer Stress (>9.0m May),Sandy Clay Loam,8.21,0.57,218.0,31.1,546.0,0.49
+GAT_POLY_087,Gat 172,172,543.77,8.35,1.21,5.51,18.1,9.06,29.7,3.55,High Summer Stress (>9.0m May),Sandy Clay Loam,8.21,0.6,218.0,31.1,578.0,0.49
+GAT_POLY_088,Gat 174,174,543.46,8.21,0.93,5.51,18.1,9.06,29.7,3.55,High Summer Stress (>9.0m May),Sandy Clay Loam,8.43,0.61,214.0,22.4,365.0,0.48
+GAT_POLY_089,Gat 173,173,544.18,8.04,1.11,5.51,18.1,9.06,29.7,3.55,High Summer Stress (>9.0m May),Sandy Clay Loam,8.21,0.6,218.0,31.1,578.0,0.49
+GAT_POLY_090,Gat 166,166,543.76,9.07,1.58,5.51,18.1,9.06,29.7,3.55,High Summer Stress (>9.0m May),Sandy Clay Loam,8.21,0.6,218.0,31.1,573.0,0.49
+GAT_POLY_091,Gat 167,167,544.71,7.52,0.93,5.51,18.1,9.06,29.7,3.55,High Summer Stress (>9.0m May),Sandy Clay Loam,8.21,0.59,218.0,31.1,576.0,0.49
+GAT_POLY_092,Gat 168,168,544.99,8.27,0.44,5.51,18.1,9.06,29.7,3.55,High Summer Stress (>9.0m May),Sandy Clay Loam,8.21,0.59,218.0,31.1,571.0,0.49
+GAT_POLY_093,Gat 165,165,544.95,8.15,0.49,5.51,18.1,9.06,29.7,3.55,High Summer Stress (>9.0m May),Sandy Clay Loam,8.23,0.61,218.0,30.2,557.0,0.49
+GAT_POLY_094,Gat 175,175,543.48,7.52,1.86,5.51,18.1,9.06,29.7,3.55,High Summer Stress (>9.0m May),Sandy Clay Loam,8.42,0.6,214.0,23.0,378.0,0.48
+GAT_POLY_095,Gat 176,176,543.55,7.17,1.32,5.51,18.1,9.06,29.7,3.55,High Summer Stress (>9.0m May),Sandy Clay Loam,8.43,0.6,214.0,22.4,365.0,0.48
+GAT_POLY_096,Gat 220,220,544.8,8.35,0.41,5.51,18.1,9.06,29.7,3.55,High Summer Stress (>9.0m May),Sandy Clay Loam,8.43,0.61,214.0,22.4,365.0,0.48
+GAT_POLY_097,Gat 177,177,544.57,7.86,1.33,5.51,18.1,9.06,29.7,3.55,High Summer Stress (>9.0m May),Sandy Clay Loam,8.43,0.6,214.0,22.4,365.0,0.48
+GAT_POLY_098,Gat 221,221,546.11,8.11,1.03,5.51,18.1,9.06,29.7,3.55,High Summer Stress (>9.0m May),Sandy Clay Loam,8.43,0.6,214.0,22.4,365.0,0.48
+GAT_POLY_099,Gat 180,180,547.53,8.03,1.12,5.67,18.6,8.98,29.5,3.31,Moderate Stress (8.0-9.0m May),Sandy Clay Loam,8.37,0.62,229.0,22.3,425.0,0.53
+GAT_POLY_100,Gat 197,197,547.88,8.7,0.29,5.67,18.6,8.98,29.5,3.31,Moderate Stress (8.0-9.0m May),Sandy Clay Loam,8.36,0.62,235.0,21.9,441.0,0.55
+GAT_POLY_101,Gat 191,191,547.64,8.61,0.31,5.67,18.6,8.98,29.5,3.31,Moderate Stress (8.0-9.0m May),Sandy Clay Loam,8.39,0.61,226.0,22.1,408.0,0.52
+GAT_POLY_102,Gat 192,192,547.27,9.88,0.61,5.72,18.8,9.14,30.0,3.42,High Summer Stress (>9.0m May),Sandy Clay Loam,8.34,0.62,232.0,23.1,455.0,0.54
+GAT_POLY_103,Gat 183,183,547.27,9.88,0.61,5.72,18.8,9.14,30.0,3.42,High Summer Stress (>9.0m May),Sandy Clay Loam,8.33,0.61,242.0,21.7,467.0,0.57
+GAT_POLY_104,Gat 184,184,547.27,9.88,0.61,5.72,18.8,9.14,30.0,3.42,High Summer Stress (>9.0m May),Sandy Clay Loam,8.43,0.61,214.0,22.4,365.0,0.48
+GAT_POLY_105,Gat 188,188,546.9,10.02,0.61,5.72,18.8,9.14,30.0,3.42,High Summer Stress (>9.0m May),Sandy Clay Loam,8.21,0.62,218.0,31.1,578.0,0.49
+GAT_POLY_106,Gat 190,190,547.62,7.26,1.21,5.67,18.6,8.98,29.5,3.31,Moderate Stress (8.0-9.0m May),Sandy Clay Loam,8.31,0.61,216.0,27.1,480.0,0.49
+GAT_POLY_107,Polygon 107 (Unassigned Cadastral Parcel),UNASSIGNED,547.21,7.7,0.78,5.72,18.8,9.14,30.0,3.42,High Summer Stress (>9.0m May),,,,,,,
+GAT_POLY_108,Gat 195,195,547.09,10.6,0.9,5.72,18.8,9.14,30.0,3.42,High Summer Stress (>9.0m May),Sandy Clay Loam,8.21,0.61,218.0,31.1,578.0,0.49
+GAT_POLY_109,Polygon 109 (Unassigned Cadastral Parcel),UNASSIGNED,546.83,11.11,0.62,5.72,18.8,9.14,30.0,3.42,High Summer Stress (>9.0m May),,,,,,,
+GAT_POLY_110,Gat 181,181,546.51,7.43,1.02,5.41,17.7,9.08,29.8,3.67,High Summer Stress (>9.0m May),Sandy Clay Loam,8.43,0.59,214.0,22.4,367.0,0.48
+GAT_POLY_111,Gat 182,182,545.37,7.08,1.44,5.51,18.1,9.06,29.7,3.55,High Summer Stress (>9.0m May),Sandy Clay Loam,8.43,0.6,214.0,22.4,370.0,0.48
+GAT_POLY_112,Gat 187,187,545.52,7.73,1.5,5.51,18.1,9.06,29.7,3.55,High Summer Stress (>9.0m May),Sandy Clay Loam,8.43,0.59,214.0,22.4,376.0,0.48
+GAT_POLY_113,Gat 185,185,543.74,8.77,0.8,5.51,18.1,9.06,29.7,3.55,High Summer Stress (>9.0m May),Sandy Clay Loam,8.3,0.5,210.0,22.0,420.0,0.45
+GAT_POLY_114,Gat 186,186,543.74,8.77,0.8,5.51,18.1,9.06,29.7,3.55,High Summer Stress (>9.0m May),Sandy Clay Loam,8.43,0.59,214.0,22.4,373.0,0.48
+GAT_POLY_115,Gat 193,193,543.33,11.69,0.36,5.51,18.1,9.06,29.7,3.55,High Summer Stress (>9.0m May),Sandy Clay Loam,8.43,0.59,214.0,22.4,390.0,0.48
+GAT_POLY_116,Gat 198,198,543.59,11.53,0.88,5.51,18.1,9.06,29.7,3.55,High Summer Stress (>9.0m May),Sandy Clay Loam,8.21,0.59,218.0,31.1,596.0,0.49
+GAT_POLY_117,Polygon 117 (Unassigned Cadastral Parcel),UNASSIGNED,544.2,7.95,1.21,5.51,18.1,9.06,29.7,3.55,High Summer Stress (>9.0m May),,,,,,,
+GAT_POLY_118,Polygon 118 (Unassigned Cadastral Parcel),UNASSIGNED,544.2,7.95,1.21,5.51,18.1,9.06,29.7,3.55,High Summer Stress (>9.0m May),,,,,,,
+GAT_POLY_119,Polygon 119 (Unassigned Cadastral Parcel),UNASSIGNED,543.58,8.9,0.93,5.51,18.1,9.06,29.7,3.55,High Summer Stress (>9.0m May),,,,,,,
+GAT_POLY_120,Gat 196,196,544.15,7.86,1.33,5.51,18.1,9.06,29.7,3.55,High Summer Stress (>9.0m May),Sandy Clay Loam,8.3,0.5,210.0,22.0,420.0,0.45
+GAT_POLY_121,Gat 194,194,544.15,7.86,1.33,5.51,18.1,9.06,29.7,3.55,High Summer Stress (>9.0m May),Sandy Clay Loam,8.21,0.58,219.0,31.1,623.0,0.49
+GAT_POLY_122,Polygon 122 (Unassigned Cadastral Parcel),UNASSIGNED,544.98,11.09,0.84,5.51,18.1,9.06,29.7,3.55,High Summer Stress (>9.0m May),,,,,,,
+GAT_POLY_123,Gat 189,189,544.98,11.09,0.84,5.51,18.1,9.06,29.7,3.55,High Summer Stress (>9.0m May),Sandy Clay Loam,8.43,0.59,214.0,22.4,374.0,0.48
+GAT_POLY_124,Polygon 124 (Unassigned Cadastral Parcel),UNASSIGNED,544.98,11.09,0.84,5.51,18.1,9.06,29.7,3.55,High Summer Stress (>9.0m May),,,,,,,
+GAT_POLY_125,Polygon 125 (Unassigned Cadastral Parcel),UNASSIGNED,544.94,7.85,0.67,5.51,18.1,9.06,29.7,3.55,High Summer Stress (>9.0m May),,,,,,,
+GAT_POLY_126,Gat 207,207,544.06,11.61,0.78,5.51,18.1,9.06,29.7,3.55,High Summer Stress (>9.0m May),Sandy Clay Loam,8.21,0.59,218.0,31.1,586.0,0.49
+GAT_POLY_127,Polygon 127 (Unassigned Cadastral Parcel),UNASSIGNED,544.03,8.19,0.95,5.51,18.1,9.06,29.7,3.55,High Summer Stress (>9.0m May),,,,,,,
+GAT_POLY_128,Polygon 128 (Unassigned Cadastral Parcel),UNASSIGNED,544.53,7.84,0.68,5.51,18.1,9.06,29.7,3.55,High Summer Stress (>9.0m May),,,,,,,
+GAT_POLY_129,Gat 213,213,544.53,7.84,0.68,5.51,18.1,9.06,29.7,3.55,High Summer Stress (>9.0m May),Sandy Clay Loam,8.21,0.59,218.0,31.1,578.0,0.49
+GAT_POLY_130,Gat 212 (Part 1),212,544.72,8.24,0.46,5.51,18.1,9.06,29.7,3.55,High Summer Stress (>9.0m May),Sandy Clay Loam,8.21,0.57,218.0,31.1,579.0,0.49
+GAT_POLY_131,Gat 212 (Part 2),212,545.78,11.61,0.5,5.83,19.1,9.12,29.9,3.29,High Summer Stress (>9.0m May),Sandy Clay Loam,8.21,0.57,218.0,31.1,579.0,0.49
+GAT_POLY_132,Gat 211,211,545.28,11.13,0.73,5.51,18.1,9.06,29.7,3.55,High Summer Stress (>9.0m May),Sandy Clay Loam,8.21,0.59,218.0,31.1,578.0,0.49
+GAT_POLY_133,Polygon 133 (Unassigned Cadastral Parcel),UNASSIGNED,544.36,12.28,0.23,5.51,18.1,9.06,29.7,3.55,High Summer Stress (>9.0m May),,,,,,,
+GAT_POLY_134,Gat 210,210,546.15,9.37,0.73,5.83,19.1,9.12,29.9,3.29,High Summer Stress (>9.0m May),Sandy Clay Loam,8.21,0.59,218.0,31.1,578.0,0.49
+GAT_POLY_135,Gat 208,208,546.32,11.4,0.5,5.83,19.1,9.12,29.9,3.29,High Summer Stress (>9.0m May),Sandy Clay Loam,8.21,0.59,218.0,31.1,579.0,0.49
+GAT_POLY_136,Gat 209,209,544.36,12.28,0.23,5.51,18.1,9.06,29.7,3.55,High Summer Stress (>9.0m May),Sandy Clay Loam,8.21,0.59,218.0,31.1,578.0,0.49
+GAT_POLY_137,Polygon 137 (Unassigned Cadastral Parcel),UNASSIGNED,544.61,7.86,0.66,5.51,18.1,9.06,29.7,3.55,High Summer Stress (>9.0m May),,,,,,,
+GAT_POLY_138,Gat 206,206,546.64,7.89,0.64,5.72,18.8,9.14,30.0,3.42,High Summer Stress (>9.0m May),Sandy Clay Loam,8.21,0.6,218.0,31.1,578.0,0.49
+GAT_POLY_139,Gat 205,205,546.99,7.71,0.77,5.72,18.8,9.14,30.0,3.42,High Summer Stress (>9.0m May),Sandy Clay Loam,8.3,0.5,210.0,22.0,420.0,0.45
+GAT_POLY_140,Gat 204,204,545.51,10.3,1.1,5.51,18.1,9.06,29.7,3.55,High Summer Stress (>9.0m May),Sandy Clay Loam,8.21,0.59,218.0,31.1,590.0,0.49
+GAT_POLY_141,Gat 203,203,546.74,9.35,0.45,5.72,18.8,9.14,30.0,3.42,High Summer Stress (>9.0m May),Sandy Clay Loam,8.26,0.6,217.0,28.9,525.0,0.49
+GAT_POLY_142,Gat 200,200,544.94,7.85,0.67,5.51,18.1,9.06,29.7,3.55,High Summer Stress (>9.0m May),Sandy Clay Loam,8.21,0.6,218.0,31.1,578.0,0.49
+GAT_POLY_143,Gat 202,202,546.19,10.78,0.61,5.51,18.1,9.06,29.7,3.55,High Summer Stress (>9.0m May),Sandy Clay Loam,8.21,0.59,218.0,31.1,579.0,0.49
+GAT_POLY_144,Gat 76,76,566.01,8.78,1.06,4.96,16.3,8.58,28.1,3.62,Moderate Stress (8.0-9.0m May),Sandy Clay Loam,8.12,0.62,222.0,35.8,428.0,0.57
+GAT_POLY_145,Gat 74,74,557.38,7.8,1.41,4.43,14.5,7.59,24.9,3.16,Adequate (<=8.0m May),Sandy Clay Loam,8.32,0.62,169.0,25.3,263.0,0.48
+GAT_POLY_146,Gat 72,72,551.69,10.12,1.39,3.75,12.3,6.97,22.9,3.22,Adequate (<=8.0m May),Sandy Clay Loam,8.38,0.59,159.0,22.7,271.0,0.48
+GAT_POLY_147,Gat 75,75,564.78,7.68,1.6,4.94,16.2,8.58,28.1,3.64,Moderate Stress (8.0-9.0m May),Sandy Clay Loam,8.13,0.63,226.0,36.0,429.0,0.56
+GAT_POLY_148,Gat 73,73,563.6,10.27,0.71,4.94,16.2,8.58,28.1,3.64,Moderate Stress (8.0-9.0m May),Sandy Clay Loam,8.16,0.62,224.0,35.5,428.0,0.61
+GAT_POLY_149,Gat 71,71,554.36,11.55,1.01,3.75,12.3,6.97,22.9,3.22,Adequate (<=8.0m May),Sandy Loam,8.3,0.61,205.0,28.7,556.0,0.72
+GAT_POLY_150,Gat 102 (Part 1),102,551.35,7.53,0.92,3.75,12.3,6.97,22.9,3.22,Adequate (<=8.0m May),Sandy Clay Loam,8.38,0.53,185.0,27.1,479.0,0.57
+GAT_POLY_151,Gat 104,104,553.35,10.52,1.62,3.75,12.3,6.97,22.9,3.22,Adequate (<=8.0m May),Sandy Clay Loam,8.29,0.62,228.0,29.4,895.0,0.57
+GAT_POLY_152,Gat 102 (Part 2),102,549.32,8.01,1.14,5.67,18.6,8.93,29.3,3.26,Moderate Stress (8.0-9.0m May),Sandy Clay Loam,8.38,0.53,185.0,27.1,479.0,0.57
+GAT_POLY_153,Gat 70,70,552.07,10.74,0.7,3.75,12.3,6.97,22.9,3.22,Adequate (<=8.0m May),Sandy Clay Loam,8.31,0.55,196.0,29.8,525.0,0.67
+GAT_POLY_154,Gat 69,69,552.27,11.92,0.48,3.75,12.3,6.97,22.9,3.22,Adequate (<=8.0m May),Sandy Clay Loam,8.24,0.59,205.0,30.6,569.0,0.59
+GAT_POLY_155,Polygon 155 (Unassigned Cadastral Parcel),UNASSIGNED,554.6,7.93,1.23,3.75,12.3,6.97,22.9,3.22,Adequate (<=8.0m May),,,,,,,
+GAT_POLY_156,Gat 1,1,555.57,7.79,1.42,3.98,13.1,7.19,23.6,3.21,Adequate (<=8.0m May),Sandy Loam,8.18,0.69,238.0,30.1,453.0,0.37
+GAT_POLY_157,Gat 67,67,567.12,7.86,0.66,4.89,16.0,8.52,28.0,3.63,Moderate Stress (8.0-9.0m May),Sandy Clay Loam,8.16,0.62,220.0,34.8,474.0,0.58
+GAT_POLY_158,Gat 66,66,568.25,10.41,0.36,4.89,16.0,8.52,28.0,3.63,Moderate Stress (8.0-9.0m May),Sandy Clay Loam,8.14,0.62,226.0,34.3,503.0,0.53
+GAT_POLY_159,Gat 65,65,565.82,9.08,0.59,4.96,16.3,8.58,28.1,3.62,Moderate Stress (8.0-9.0m May),Sandy Loam,8.12,0.63,229.0,36.9,378.0,0.6
+GAT_POLY_160,Polygon 160 (Unassigned Cadastral Parcel),UNASSIGNED,563.3,7.67,0.8,4.32,14.2,7.7,25.3,3.38,Adequate (<=8.0m May),,,,,,,
+GAT_POLY_161,Gat 60,60,559.24,7.66,0.81,4.18,13.7,7.34,24.1,3.16,Adequate (<=8.0m May),Sandy Loam,8.16,0.64,209.0,30.5,558.0,0.48
+GAT_POLY_162,Gat 59,59,561.12,12.07,1.22,4.79,15.7,7.68,25.2,2.89,Adequate (<=8.0m May),Sandy Clay Loam,8.2,0.63,209.0,32.5,578.0,0.47
+GAT_POLY_163,Gat 61,61,561.47,10.49,1.39,4.3,14.1,7.68,25.2,3.38,Adequate (<=8.0m May),Sandy Clay Loam,8.12,0.63,230.0,36.6,408.0,0.61
+GAT_POLY_164,Gat 62,62,568.41,8.64,0.61,4.89,16.0,8.52,28.0,3.63,Moderate Stress (8.0-9.0m May),Sandy Clay Loam,8.13,0.63,227.0,35.4,452.0,0.57
+GAT_POLY_165,Gat 57,57,569.03,8.71,0.57,5.49,18.0,8.93,29.3,3.44,Moderate Stress (8.0-9.0m May),Sandy Clay Loam,8.17,0.63,214.0,31.0,559.0,0.54
+GAT_POLY_166,Gat 58,58,568.29,11.04,0.52,4.89,16.0,8.52,28.0,3.63,Moderate Stress (8.0-9.0m May),Sandy Loam,8.01,0.62,207.0,33.1,435.0,0.73
+GAT_POLY_167,Gat 56,56,570.63,8.7,0.25,5.49,18.0,8.93,29.3,3.44,Moderate Stress (8.0-9.0m May),Sandy Clay Loam,8.08,0.62,196.0,30.3,513.0,0.68
+GAT_POLY_168,Gat 55,55,570.45,8.28,0.44,5.49,18.0,8.93,29.3,3.44,Moderate Stress (8.0-9.0m May),Sandy Loam,8.03,0.62,181.0,29.8,493.0,0.74
+GAT_POLY_169,Gat 51,51,569.24,7.91,1.26,4.89,16.0,8.55,28.1,3.66,Moderate Stress (8.0-9.0m May),Sandy Loam,8.02,0.61,182.0,29.9,490.0,0.75
+GAT_POLY_170,Gat 54,54,564.68,7.6,0.86,4.94,16.2,8.58,28.1,3.64,Moderate Stress (8.0-9.0m May),Sandy Loam,8.16,0.61,195.0,30.0,593.0,0.54
+GAT_POLY_171,Gat 53,53,563.19,11.91,0.87,4.94,16.2,8.58,28.1,3.64,Moderate Stress (8.0-9.0m May),Sandy Loam,8.15,0.6,193.0,30.4,580.0,0.55
+GAT_POLY_172,Gat 52,52,562.97,8.05,0.55,4.92,16.1,8.56,28.1,3.64,Moderate Stress (8.0-9.0m May),Sandy Loam,8.21,0.59,201.0,31.3,543.0,0.62
+GAT_POLY_173,Gat 50,50,567.95,11.62,0.31,4.89,16.0,8.52,28.0,3.63,Moderate Stress (8.0-9.0m May),Sandy Loam,8.0,0.63,191.0,31.7,456.0,0.75
+GAT_POLY_174,Gat 49,49,568.83,10.04,0.3,5.49,18.0,8.93,29.3,3.44,Moderate Stress (8.0-9.0m May),Sandy Clay Loam,7.94,0.7,208.0,33.8,326.0,0.83
+GAT_POLY_175,Gat 31,31,565.17,9.05,1.21,4.94,16.2,8.58,28.1,3.64,Moderate Stress (8.0-9.0m May),Sandy Loam,8.29,0.78,127.0,35.5,246.0,0.44
+GAT_POLY_176,Gat 30,30,560.9,8.18,1.45,4.92,16.1,8.56,28.1,3.64,Moderate Stress (8.0-9.0m May),Sandy Loam,8.04,0.65,193.0,33.1,532.0,0.67
+GAT_POLY_177,Gat 29,29,559.18,7.36,1.09,5.14,16.9,8.22,27.0,3.08,Moderate Stress (8.0-9.0m May),Sandy Clay Loam,8.17,0.64,196.0,27.9,489.0,0.7
+GAT_POLY_178,Gat 24,24,558.71,7.45,1.0,5.01,16.4,7.34,24.1,2.33,Adequate (<=8.0m May),Sandy Clay Loam,8.23,0.6,199.0,28.6,523.0,0.6
+GAT_POLY_179,Gat 23 (Part 1),23,556.08,6.85,1.82,3.98,13.1,7.19,23.6,3.21,Adequate (<=8.0m May),Sandy Clay Loam,8.14,0.62,208.0,27.0,531.0,0.67
+GAT_POLY_180,Gat 22,22,552.71,7.23,1.25,3.75,12.3,6.97,22.9,3.22,Adequate (<=8.0m May),Sandy Clay Loam,8.37,0.62,206.0,31.7,432.0,0.62
+GAT_POLY_181,Gat 2,2,550.19,9.85,1.54,5.67,18.6,8.93,29.3,3.26,Moderate Stress (8.0-9.0m May),Sandy Clay Loam,8.29,0.66,206.0,29.1,431.0,0.53
+GAT_POLY_182,Gat 11,11,552.13,8.46,0.36,3.75,12.3,6.97,22.9,3.22,Adequate (<=8.0m May),Sandy Loam,9.03,0.57,187.0,37.1,291.0,0.51
+GAT_POLY_183,Gat 214,214,543.5,8.7,0.0,5.51,18.1,9.06,29.7,3.55,High Summer Stress (>9.0m May),Sandy Clay Loam,8.31,0.58,216.0,21.2,480.0,0.48
+GAT_POLY_184,Gat 215,215,543.98,10.7,1.71,5.51,18.1,9.06,29.7,3.55,High Summer Stress (>9.0m May),Sandy Clay Loam,8.26,0.57,217.0,26.1,529.0,0.48
+GAT_POLY_185,Gat 9,9,548.17,9.9,0.86,5.67,18.6,8.93,29.3,3.26,Moderate Stress (8.0-9.0m May),Sandy Clay Loam,8.35,0.62,203.0,21.9,409.0,0.47
+GAT_POLY_186,Gat 8,8,549.01,8.7,0.25,5.67,18.6,8.93,29.3,3.26,Moderate Stress (8.0-9.0m May),Sandy Clay Loam,8.39,0.62,201.0,23.0,426.0,0.47
+GAT_POLY_187,Gat 7,7,547.69,8.35,0.41,5.67,18.6,8.93,29.3,3.26,Moderate Stress (8.0-9.0m May),Sandy Clay Loam,8.29,0.59,197.0,20.6,523.0,0.45
+GAT_POLY_188,Gat 6,6,547.48,7.08,1.45,5.72,18.8,9.14,30.0,3.42,High Summer Stress (>9.0m May),Sandy Clay Loam,8.36,0.55,208.0,15.1,440.0,0.45
+GAT_POLY_189,Gat 5,5,545.84,9.89,0.96,5.83,19.1,9.12,29.9,3.29,High Summer Stress (>9.0m May),Sandy Clay Loam,8.4,0.52,214.0,11.8,392.0,0.46
+GAT_POLY_190,Gat 4,4,545.69,8.34,0.41,5.83,19.1,9.12,29.9,3.29,High Summer Stress (>9.0m May),Sandy Clay Loam,8.4,0.54,214.0,11.8,387.0,0.46
+GAT_POLY_191,Gat 217,217,547.87,8.36,0.4,5.67,18.6,8.98,29.5,3.31,Moderate Stress (8.0-9.0m May),Sandy Clay Loam,8.45,0.57,203.0,25.5,459.0,0.48
+GAT_POLY_192,Gat 48,48,569.25,8.52,0.69,5.49,18.0,8.93,29.3,3.44,Moderate Stress (8.0-9.0m May),Sandy Clay Loam,8.07,0.66,181.0,33.9,260.0,0.81
+GAT_POLY_193,Gat 47,47,570.04,11.26,0.75,5.49,18.0,8.93,29.3,3.44,Moderate Stress (8.0-9.0m May),Sandy Clay Loam,8.04,0.57,204.0,32.2,312.0,0.99
+GAT_POLY_194,Gat 43,43,574.0,9.12,0.57,5.53,18.1,8.58,28.1,3.05,Moderate Stress (8.0-9.0m May),Sandy Clay Loam,8.19,0.53,202.0,29.3,401.0,0.67
+GAT_POLY_195,Gat 32,32,567.36,10.67,0.84,4.89,16.0,8.52,28.0,3.63,Moderate Stress (8.0-9.0m May),Sandy Loam,8.33,0.71,122.0,34.7,220.0,0.46
+GAT_POLY_196,Gat 46,46,573.18,8.42,0.38,4.28,14.0,7.76,25.5,3.48,Adequate (<=8.0m May),Sandy Clay Loam,8.12,0.62,210.0,30.5,422.0,0.95
+GAT_POLY_197,Gat 33,33,570.82,9.59,1.05,4.28,14.0,7.76,25.5,3.48,Adequate (<=8.0m May),Sandy Clay Loam,8.23,0.63,162.0,32.6,315.0,0.68
+GAT_POLY_198,Gat 45,45,573.41,8.9,0.7,5.49,18.0,8.58,28.1,3.09,Moderate Stress (8.0-9.0m May),Sandy Clay Loam,8.12,0.61,210.0,30.5,422.0,0.95
+GAT_POLY_199,Gat 44,44,572.54,9.92,0.59,5.49,18.0,8.58,28.1,3.09,Moderate Stress (8.0-9.0m May),Sandy Clay Loam,8.12,0.6,210.0,30.5,422.0,0.95
+GAT_POLY_200,Gat 34,34,572.58,8.26,0.89,4.28,14.0,7.76,25.5,3.48,Adequate (<=8.0m May),Sandy Clay Loam,8.12,0.62,209.0,30.5,421.0,0.95
+GAT_POLY_201,Gat 42,42,570.53,7.51,0.94,5.49,18.0,8.58,28.1,3.09,Moderate Stress (8.0-9.0m May),Sandy Loam,8.33,0.5,184.0,25.2,301.0,0.47
+GAT_POLY_202,Gat 40,40,566.47,7.69,0.78,4.34,14.2,7.79,25.6,3.45,Adequate (<=8.0m May),Sandy Loam,8.33,0.58,184.0,25.2,301.0,0.47
+GAT_POLY_203,Gat 41,41,569.18,11.82,0.93,5.49,18.0,8.58,28.1,3.09,Moderate Stress (8.0-9.0m May),Sandy Clay Loam,8.3,0.57,188.0,26.0,320.0,0.54
+GAT_POLY_204,Gat 39,39,567.14,9.33,1.22,4.28,14.0,7.73,25.4,3.45,Adequate (<=8.0m May),Sandy Clay Loam,8.22,0.62,194.0,25.0,380.0,0.66
+GAT_POLY_205,Gat 39,39,559.63,7.49,1.92,4.19,13.7,7.43,24.4,3.24,Adequate (<=8.0m May),Sandy Clay Loam,8.22,0.62,194.0,25.0,380.0,0.66
+GAT_POLY_206,Gat 38,38,554.53,8.15,0.5,3.13,10.3,6.18,20.3,3.05,Adequate (<=8.0m May),Sandy Clay Loam,8.12,0.62,205.0,19.8,562.0,0.97
+GAT_POLY_207,Gat 37,37,555.48,7.04,1.5,3.36,11.0,6.4,21.0,3.04,Adequate (<=8.0m May),Sandy Clay Loam,8.12,0.62,205.0,19.8,562.0,0.97
+GAT_POLY_208,Gat 35,35,566.78,10.06,0.96,4.28,14.0,7.73,25.4,3.45,Adequate (<=8.0m May),Sandy Clay Loam,8.06,0.63,210.0,24.4,507.0,0.95
+GAT_POLY_209,Gat 28,28,557.69,10.37,0.75,5.26,17.3,7.59,24.9,2.33,Adequate (<=8.0m May),Sandy Clay Loam,8.11,0.65,213.0,28.1,474.0,0.79
+GAT_POLY_210,Gat 26,26,556.1,9.57,1.19,4.81,15.8,7.19,23.6,2.38,Adequate (<=8.0m May),Sandy Clay Loam,8.12,0.64,240.0,30.1,442.0,0.73
+GAT_POLY_211,Gat 25,25,557.59,7.78,0.72,4.43,14.5,7.59,24.9,3.16,Adequate (<=8.0m May),Sandy Clay Loam,8.12,0.64,239.0,29.8,445.0,0.74
+GAT_POLY_212,Gat 23 (Part 2),23,555.1,11.01,1.03,3.98,13.1,7.19,23.6,3.21,Adequate (<=8.0m May),Sandy Clay Loam,8.14,0.62,208.0,27.0,531.0,0.67
+GAT_POLY_213,Gat 19,19,554.4,8.7,0.13,3.75,12.3,6.97,22.9,3.22,Adequate (<=8.0m May),Sandy Clay Loam,8.27,0.52,174.0,19.0,488.0,0.72
+GAT_POLY_214,Gat 20,20,554.13,7.74,0.75,3.75,12.3,6.97,22.9,3.22,Adequate (<=8.0m May),Sandy Clay Loam,8.18,0.57,196.0,20.3,525.0,0.86
+GAT_POLY_215,Gat 21,21,552.87,7.83,0.69,3.75,12.3,6.97,22.9,3.22,Adequate (<=8.0m May),Sandy Clay Loam,8.12,0.59,238.0,29.4,450.0,0.75
+GAT_POLY_216,Gat 222,222,550.84,9.55,1.23,3.75,12.3,6.97,22.9,3.22,Adequate (<=8.0m May),Sandy Clay Loam,8.56,0.52,139.0,20.8,372.0,0.39
+GAT_POLY_217,Polygon 217 (Unassigned Cadastral Parcel),UNASSIGNED,551.0,7.25,2.45,3.75,12.3,6.97,22.9,3.22,Adequate (<=8.0m May),,,,,,,
+GAT_POLY_218,Gat 13,13,550.08,8.31,1.68,5.67,18.6,8.93,29.3,3.26,Moderate Stress (8.0-9.0m May),Sandy Loam,9.0,0.55,184.0,36.2,296.0,0.51
+GAT_POLY_219,Gat 10,10,550.61,7.55,0.9,3.75,12.3,6.97,22.9,3.22,Adequate (<=8.0m May),Sandy Clay Loam,8.54,0.53,137.0,20.2,375.0,0.39
+GAT_POLY_220,Gat 14,14,549.45,12.6,0.42,5.67,18.6,8.93,29.3,3.26,Moderate Stress (8.0-9.0m May),Sandy Loam,8.69,0.52,152.0,25.3,349.0,0.42
+GAT_POLY_221,Gat 15,15,550.99,9.23,0.5,3.75,12.3,6.97,22.9,3.22,Adequate (<=8.0m May),Sandy Clay Loam,8.48,0.51,131.0,17.9,386.0,0.37
+GAT_POLY_222,Gat 16,16,551.75,8.05,1.65,3.75,12.3,6.97,22.9,3.22,Adequate (<=8.0m May),Sandy Clay Loam,8.48,0.5,131.0,17.9,386.0,0.37
+GAT_POLY_223,Gat 18,18,553.36,7.8,0.71,3.13,10.3,6.18,20.3,3.05,Adequate (<=8.0m May),Sandy Clay Loam,8.48,0.51,131.0,17.9,385.0,0.37
+GAT_POLY_224,Gat 17,17,553.31,7.74,0.74,3.75,12.3,6.97,22.9,3.22,Adequate (<=8.0m May),Sandy Clay Loam,8.45,0.51,136.0,18.1,399.0,0.41
+GAT_POLY_225,Gat 218,218,542.32,12.9,0.14,5.51,18.1,9.06,29.7,3.55,High Summer Stress (>9.0m May),Sandy Clay Loam,8.21,0.58,218.0,31.1,571.0,0.49
+GAT_POLY_226,Gat 164,164,544.96,9.12,1.13,5.51,18.1,9.06,29.7,3.55,High Summer Stress (>9.0m May),Sandy Clay Loam,8.22,0.63,222.0,30.2,546.0,0.46
+GAT_POLY_227,Gat 162,162,544.99,11.47,0.28,5.83,19.1,9.12,29.9,3.29,High Summer Stress (>9.0m May),Sandy Clay Loam,8.3,0.65,225.0,25.7,341.0,0.33
+GAT_POLY_228,Gat 161,161,544.44,8.82,1.01,5.51,18.1,9.06,29.7,3.55,High Summer Stress (>9.0m May),Sandy Clay Loam,8.34,0.65,241.0,25.6,371.0,0.29
+GAT_POLY_229,Gat 163,163,544.25,7.61,0.85,5.51,18.1,9.06,29.7,3.55,High Summer Stress (>9.0m May),Sandy Clay Loam,8.26,0.63,228.0,28.7,491.0,0.41
+GAT_POLY_230,Gat 77,77,566.35,8.43,0.75,4.96,16.3,8.58,28.1,3.62,Moderate Stress (8.0-9.0m May),Sandy Clay Loam,8.17,0.62,215.0,34.3,480.0,0.49
+GAT_POLY_231,Gat 78,78,559.77,9.22,1.53,4.67,15.3,7.34,24.1,2.67,Adequate (<=8.0m May),Sandy Clay Loam,8.38,0.6,184.0,27.5,402.0,0.46
+GAT_POLY_232,Polygon 232 (Unassigned Cadastral Parcel),UNASSIGNED,544.68,8.51,0.69,5.51,18.1,9.06,29.7,3.55,High Summer Stress (>9.0m May),,,,,,,
+GAT_POLY_233,Gat 201,201,547.05,8.62,0.62,5.72,18.8,9.14,30.0,3.42,High Summer Stress (>9.0m May),Sandy Clay Loam,8.21,0.6,218.0,31.1,578.0,0.49
+GAT_POLY_234,Gat 68,68,559.23,7.61,1.7,4.18,13.7,7.34,24.1,3.16,Adequate (<=8.0m May),Sandy Clay Loam,8.19,0.61,212.0,34.4,528.0,0.76
+GAT_POLY_235,Gat 63,63,560.74,8.79,0.78,4.3,14.1,7.68,25.2,3.38,Adequate (<=8.0m May),Sandy Clay Loam,8.14,0.63,218.0,35.7,522.0,0.69
+GAT_POLY_236,Gat 64,64,560.6,11.12,0.41,4.3,14.1,7.68,25.2,3.38,Adequate (<=8.0m May),Sandy Clay Loam,8.15,0.62,203.0,35.4,601.0,0.78
+GAT_POLY_237,Gat 67,67,564.34,7.55,0.9,4.32,14.2,7.7,25.3,3.38,Adequate (<=8.0m May),Sandy Clay Loam,8.16,0.62,220.0,34.8,474.0,0.58

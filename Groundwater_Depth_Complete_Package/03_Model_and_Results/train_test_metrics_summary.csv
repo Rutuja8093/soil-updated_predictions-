@@ -1,0 +1,6 @@
+Evaluation,Model,Train_N,Test_N,Train_MAE_m,Train_R2,Test_MAE_m,Test_RMSE_m,Test_R2
+Stratified 80/20 Test (All 2014-2026: CGWB+GSDA25+Tel26),"LightGBM(d=6,n=250,lr=0.04)",896,224,0.89,0.886,1.108,1.729,0.778
+Test Subset (CGWB_GSDA_2014_2024),"LightGBM(d=6,n=250,lr=0.04)",896,120,0.89,0.886,0.632,0.906,0.918
+Test Subset (GSDA_Manual_2025),"LightGBM(d=6,n=250,lr=0.04)",896,9,0.89,0.886,1.14,1.663,0.547
+Test Subset (MahaGW_Telemetry_2026),"LightGBM(d=6,n=250,lr=0.04)",896,95,0.89,0.886,1.706,2.398,0.666
+Unseen Malegaon Khurd Well (Trained on 85 Other Stations 2014-2026),"LightGBM(d=6,n=250,lr=0.04)",1077,43,,,1.795,1.928,0.072

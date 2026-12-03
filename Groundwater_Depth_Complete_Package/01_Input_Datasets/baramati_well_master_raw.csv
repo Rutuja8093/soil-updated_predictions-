@@ -1,0 +1,16 @@
+Well_ID,Station_Name,Village,Latitude,Longitude,Aquifer_Type,Well_Type,Source,Taluka,District,State
+CGWB_MH_PUN_01,Malegaon Khurd Well 1,Malegaon Khurd,18.1558,74.5028,Basalt (Phreatic Weathered),Dug Well,CGWB/GSDA Network,Baramati,Pune,Maharashtra
+CGWB_MH_PUN_02,Malegaon Khurd Piezometer,Malegaon Khurd,18.1625,74.512,Basalt (Vesicular / Fractured),Piezometer / Borewell,GSDA State Network,Baramati,Pune,Maharashtra
+CGWB_MH_PUN_03,Malegaon Budruk Station,Malegaon Budruk,18.1417,74.525,Basalt (Phreatic Weathered),Dug Well,CGWB National Network,Baramati,Pune,Maharashtra
+CGWB_MH_PUN_04,Baramati Town Station,Baramati,18.1517,74.5822,Basalt (Alluvium/Weathered),Dug Well,CGWB National Network,Baramati,Pune,Maharashtra
+CGWB_MH_PUN_05,Vadgaon Nimbalkar Monitoring Well,Vadgaon Nimbalkar,18.125,74.4167,Basalt (Jointed Massive),Dug Well,GSDA State Network,Baramati,Pune,Maharashtra
+CGWB_MH_PUN_06,Morgaon Monitoring Station,Morgaon,18.2764,74.3167,Basalt (Fractured Basalt),Dug Well,CGWB/GSDA Network,Baramati,Pune,Maharashtra
+CGWB_MH_PUN_07,Pandare Station,Pandare,18.1833,74.3833,Basalt (Weathered Zeolitic),Dug Well,GSDA State Network,Baramati,Pune,Maharashtra
+CGWB_MH_PUN_08,Murti Station,Murti,18.2333,74.35,Basalt (Phreatic),Dug Well,CGWB National Network,Baramati,Pune,Maharashtra
+CGWB_MH_PUN_09,Sangavi Station,Sangavi,18.0833,74.4667,Basalt (Weathered),Dug Well,GSDA State Network,Baramati,Pune,Maharashtra
+CGWB_MH_PUN_10,Shirsufal Station,Shirsufal,18.3,74.5667,Basalt (Vesicular),Dug Well,CGWB National Network,Baramati,Pune,Maharashtra
+CGWB_MH_PUN_11,Supe Station,Supe,18.3333,74.3833,Basalt (Fractured),Dug Well,GSDA State Network,Baramati,Pune,Maharashtra
+CGWB_MH_PUN_12,Dhumalwadi Station,Dhumalwadi,18.2167,74.45,Basalt (Weathered),Dug Well,CGWB National Network,Baramati,Pune,Maharashtra
+CGWB_MH_PUN_13,Baburdi Station,Baburdi,18.2667,74.5333,Basalt (Phreatic),Dug Well,GSDA State Network,Baramati,Pune,Maharashtra
+CGWB_MH_PUN_14,Karanje Station,Karanje,18.191,74.485,Basalt (Weathered),Dug Well,GSDA State Network,Baramati,Pune,Maharashtra
+CGWB_MH_PUN_15,Anjangaon Station,Anjangaon,18.175,74.55,Basalt (Phreatic),Dug Well,CGWB/GSDA Network,Baramati,Pune,Maharashtra
